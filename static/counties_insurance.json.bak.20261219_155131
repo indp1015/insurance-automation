@@ -1,0 +1,1 @@
+{"metadata":{"generated_at":"2026-12-19T15:39:18","total_counties":0,"weights_default":{"climate_safety":30,"insurance_affordability":25,"housing_affordability":15,"resilience":10,"social_resilience":10,"stability":10},"data_sources":{"climate":"FEMA NRI","demographics":"Census ACS","premiums":"HearthMap / Census B25141 / Triple-I"}},"counties":{}}
