@@ -251,3 +251,18 @@ select { background: #fff; }
   color: #1a3d5c;
   font-weight: 500;
 }
+/* P1: COUNTY LINKS (similar counties) */
+.county-links {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 22px;
+}
+.county-links li a {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 500;
+}
+.county-links li a:hover { text-decoration: underline; }
