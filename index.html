@@ -5,7 +5,27 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>U.S. Insurance Risk & Climate Data by County | Insurance Data Hub</title>
   <meta name="description" content="Explore county-level insurance risk, climate safety, and housing affordability across 3144 U.S. counties.">
-  
+  <link rel="canonical" href="https://insurance.dataindp.com/">
+  <meta property="og:title" content="U.S. Insurance Risk & Climate Data by County | Insurance Data Hub">
+  <meta property="og:description" content="Explore county-level insurance risk, climate safety, and housing affordability across 3144 U.S. counties.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://insurance.dataindp.com/">
+  <meta property="og:site_name" content="Insurance Data Hub">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Insurance Data Hub",
+  "url": "https://insurance.dataindp.com",
+  "description": "County-level insurance risk, climate vulnerability, and housing affordability data for 3,100+ U.S. counties.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Insurance Data Hub",
+    "url": "https://insurance.dataindp.com"
+  }
+}
+  </script>
+
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231a3d5c'/%3E%3Ctext x='50' y='70' font-size='60' text-anchor='middle' fill='white' font-family='Arial,sans-serif' font-weight='bold'%3EI%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="/static/style.css">
   <!-- AdSense -->
@@ -416,6 +436,28 @@ document.addEventListener("DOMContentLoaded", function() {
 
 <script src="/static/insurance.js"></script>
 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "U.S. County Insurance Risk & Climate Data",
+  "description": "County-level home insurance premium index, climate vulnerability, and underinsurance risk estimates for 3,100+ U.S. counties.",
+  "url": "https://insurance.dataindp.com/",
+  "creator": {
+    "@type": "Organization",
+    "name": "Insurance Data Hub",
+    "url": "https://insurance.dataindp.com"
+  },
+  "spatialCoverage": {
+    "@type": "Place",
+    "name": "United States"
+  },
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "isAccessibleForFree": true,
+  "keywords": ["home insurance", "climate risk", "premium index", "US counties"]
+}
+</script>
+
 </main>
 
 <footer class="site-footer">
@@ -433,7 +475,8 @@ document.addEventListener("DOMContentLoaded", function() {
     <p class="disclaimer" style="font-size: 0.8em; color: #888; margin-top: 20px;">
       Climate data: FEMA National Risk Index (Public Domain).<br>
       Demographics: U.S. Census Bureau ACS 5-Year Estimates (CC0).<br>
-      Insurance premiums: HearthMap / NBER WP 32579 (CC BY 4.0). Fallback: Triple-I / NAIC.
+      Insurance premiums: HearthMap / NBER WP 32579 (CC BY 4.0). Fallback: Triple-I / NAIC.<br>
+      Data collected on 2026-12-20.
     </p>
   </div>
 </footer>
