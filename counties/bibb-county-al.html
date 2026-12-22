@@ -50,6 +50,7 @@
       <a href="/calculator.html">Calculator</a> <!-- 🆕 추가 -->
       <a href="/correlations.html">Correlation Map</a> <!-- 🆕 추가 -->
       <a href="/tax-vs-insurance.html">Insurance vs Tax</a> <!-- 🆕 -->
+      <a href="/gap-index.html">Risk-Premium Gap</a> <!-- 🆕 시그니처 지수 -->
       <a href="/rankings.html">Rankings</a>
       <a href="/rate-filings.html">Rate Filings</a>
       <a href="/underinsurance/index.html">Insurance Guide</a>
@@ -115,19 +116,15 @@
     <div style="font-size: 1.05em; line-height: 1.8; color: #333;">
       
         
-        <p>Bibb County’s FEMA risk score of roughly 32.5 places it in the moderate‑to‑low end of exposure compared with many parts of the Southeast, suggesting that flood, wind and tornado hazards are present but not extreme. The climate safety score of 67.5 reinforces that view: weather‑related threats exist, yet the county’s inland location and relatively flat terrain keep the overall danger below the national average for high‑impact events. Insurers price that risk into the average annual premium of $2,183, a figure that aligns with the modest FEMA rating—higher than a truly low‑risk area but well under the premiums seen in coastal or flood‑prone markets.</p>
+        <p>Bibb County’s community resilience score of 19.8 out of 100 is the single most decisive figure here, signaling a severely limited local capacity to absorb and recover from a major loss event. That fragility sits uncomfortably alongside a FEMA risk index of 32.5, which reflects a tangible history of severe storms and flooding, and a climate safety score of just 67.5. Those physical hazards feed directly into an average annual premium of $2,183, a cost that becomes far more consequential when viewed against the insurance affordability score of 20.9. For many households, that premium likely consumes a disproportionate share of disposable income, creating a structural incentive to underinsure or carry higher deductibles — decisions that only deepen the coverage gap when a catastrophe actually strikes.</p>
         
       
         
-        <p>The insurance affordability score of 20.9 signals a pronounced cost burden. With a price‑to‑income ratio of 2.77, median household earnings are modest, so the $2,183 premium represents a noticeable slice of disposable income. When combined with a housing affordability score of 57.7, the picture sharpens: homes are relatively affordable, yet the insurance expense erodes part of the savings that make those homes attainable. For many residents, the premium may feel like a necessary but heavy line item, especially for renters or first‑time buyers on tighter budgets.</p>
+        <p>The housing affordability picture adds another layer of pressure. A price-to-income ratio of 2.77 and a housing affordability score of 57.7 suggest that buying a home is theoretically within reach, but the math changes once the full cost of ownership is calculated. When insurance consumes a significant slice of the monthly budget, homeowners may defer maintenance on roofs, drainage, or structural hardening — the very upgrades that reduce future claim severity. That dynamic creates a feedback loop: lower resilience leads to higher losses, which drives premiums up further, which further strains the household balance sheet. The county’s low resilience score isn't just a demographic statistic; it is a leading indicator of how claims will be paid, how quickly neighborhoods rebuild, and whether the local tax base can support mitigation infrastructure.</p>
         
       
         
-        <p>A community resilience score of 19.8 is low, indicating limited capacity to bounce back after a disaster. Factors such as fewer emergency resources, limited public‑private partnerships, and a smaller tax base likely contribute to this rating. The county’s ability to recover quickly from a severe storm or flood could be constrained, meaning that any event triggering the FEMA risk could have longer‑lasting economic and social effects than the raw risk numbers alone suggest.</p>
-        
-      
-        
-        <p>Bottom line: Bibb County offers reasonably priced housing, but insurance costs are a material expense relative to local earnings, and the community’s modest resilience capacity adds an extra layer of risk. Prospective homeowners should weigh the affordable purchase price against the ongoing insurance outlay and consider the county’s limited disaster‑recovery infrastructure when evaluating overall affordability and long‑term stability.</p>
+        <p>For a prospective buyer or current resident, the practical takeaway is that the sticker price of a policy tells only half the story. The real exposure lies in the mismatch between the physical risk — quantified by that 32.5 FEMA score — and the community’s ability to withstand the financial shock. Adequate coverage here means looking beyond the minimum lender requirements, evaluating replacement-cost endorsements, and budgeting for deductibles that could run into five figures after a named storm. In a county where the safety net is this thin, the policy you carry is effectively the only backstop you have.</p>
         
       
     </div>
@@ -249,6 +246,41 @@
     </table>
   </div>
 
+  
+  <!-- 🆕 Risk-Premium Gap: 위험 대비 보험료 균형 -->
+  <div class="card" style="margin-top: 20px;">
+    <h2>⚖️ Risk vs. Premium Balance</h2>
+    
+      <p style="font-size: 1.0em; line-height: 1.7;">
+        <span style="background: #2c5f8a; color: #fff; padding: 3px 10px; border-radius: 12px; font-size: 0.85em; font-weight: 700;">OVERPRICED PREMIUM</span>
+        In <strong>Bibb County</strong>, premiums are far higher than the measured risk justifies
+        (gap <strong style="color: #2c5f8a;">-33</strong> percentile points). Competition is often thin in markets like this —
+        <strong>comparing multiple carriers</strong> may reveal significant savings.
+      </p>
+    
+    <div style="margin-top: 14px;">
+      <div style="display: flex; align-items: center; margin-bottom: 8px;">
+        <span style="width: 150px; font-size: 0.85em; color: #555;">Risk percentile</span>
+        <div style="flex: 1; background: #eee; border-radius: 4px; height: 20px;">
+          <div style="width: 24.4%; background: #e67e22; height: 100%; border-radius: 4px;"></div>
+        </div>
+        <span style="width: 45px; text-align: right; font-size: 0.85em;">24</span>
+      </div>
+      <div style="display: flex; align-items: center;">
+        <span style="width: 150px; font-size: 0.85em; color: #555;">Premium percentile</span>
+        <div style="flex: 1; background: #eee; border-radius: 4px; height: 20px;">
+          <div style="width: 57.1%; background: #2c5f8a; height: 100%; border-radius: 4px;"></div>
+        </div>
+        <span style="width: 45px; text-align: right; font-size: 0.85em;">57</span>
+      </div>
+    </div>
+    <p style="font-size: 0.8em; color: #888; margin-top: 12px; margin-bottom: 0;">
+      National percentile ranks across 2624 counties with measured premiums
+      (FEMA NRI × HearthMap). See the <a href="/gap-index.html">Risk-Premium Gap Index</a>.
+    </p>
+  </div>
+  
+
   <!-- 🆕 10년 시계열 차트 -->
   <div class="card" style="margin-top: 20px;">
     <h2>📈 10-Year Trend (2015-2024)</h2>
@@ -302,40 +334,63 @@
     </p>
   </div>
 
-  <!-- 🆕 P1: 자매 사이트 크로스링크 (FIPS 검증) -->
+  
+  <!-- 🆕 2단계: County DNA — 크로스사이트 통합 프로필 (FIPS 조인, 숫자 + 링크) -->
   <div class="card" style="background: #f0f4f8; border-left: 5px solid var(--accent); margin-top: 20px;">
-    <h3>📊 Explore Bibb County Across Our Network</h3>
+    <h3>🧬 Bibb County County DNA</h3>
     <p style="font-size: 0.95em; color: #555; margin-bottom: 15px;">
-      See the complete picture for <strong>Bibb County</strong> —
-      housing prices, mortgage limits, property taxes, living costs, and solar potential.
+      The complete picture for <strong>Bibb County, AL</strong> —
+      key numbers from six datasets across our network, joined by county FIPS.
     </p>
     
-    <a href="https://housing.dataindp.com/counties/bibb-county-alabama.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🏘️ Housing Market in Bibb County →
+    
+    <a href="https://housing.dataindp.com/counties/bibb-county-alabama.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🏠 Housing — $145,700 median home
+       · 2.77× income
+       · 6.0% rental yield →
     </a>
     
-    <a href="https://mortgage.dataindp.com/counties/bibb-county-alabama.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🏦 Mortgage in Bibb County →
+    
+    <a href="https://mortgage.dataindp.com/counties/bibb-county-alabama.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🏦 Mortgage — FHA 1-unit $541,287
+       · conforming $832,750 →
     </a>
     
-    <a href="https://propertytax.dataindp.com/counties/bibb-county-alabama.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🏛️ Property Tax in Bibb County →
+    
+    <a href="https://propertytax.dataindp.com/counties/bibb-county-alabama.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🏛️ Property Tax — 0.2% effective rate
+       · $298/yr median →
     </a>
     
-    <a href="https://costofliving.dataindp.com/county/01007.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🛒 Cost of Living in Bibb County →
+    
+    <a href="https://costofliving.dataindp.com/county/01007.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🛒 Cost of Living — RPP 89.1
+       · $57,456 purchasing power
+       · 18.8% rent burden →
     </a>
     
-    <a href="https://solar.dataindp.com/county/01007.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      ☀️ Solar ROI in Bibb County →
+    
+    <a href="https://solar.dataindp.com/county/01007.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      ☀️ Solar — 10.4-yr payback
+       · 170% 25-yr ROI
+       · $1,063/yr savings →
     </a>
     
+    
+    <a href="/gap-index.html" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🛡️ Insurance (this site) — $2,183 avg premium
+       · FEMA risk 32.5/100
+      
+        · ⚖️ -32.7pp overpriced
+       →
+    </a>
+    
+    <p style="font-size: 0.78em; color: #888; margin-top: 12px; margin-bottom: 0;">
+      Data as of 2026-12-22 · county FIPS 01007 ·
+      Census ACS, FHFA, BEA, NREL, county assessors, FEMA NRI. See <a href="/methodology.html">methodology</a>.
+    </p>
   </div>
+  
 
   <!-- 🆕 P1: 유사 위험 프로필 카운티 (내부링크) -->
   <div class="card" style="margin-top: 20px;">

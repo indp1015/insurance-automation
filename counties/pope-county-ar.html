@@ -50,6 +50,7 @@
       <a href="/calculator.html">Calculator</a> <!-- 🆕 추가 -->
       <a href="/correlations.html">Correlation Map</a> <!-- 🆕 추가 -->
       <a href="/tax-vs-insurance.html">Insurance vs Tax</a> <!-- 🆕 -->
+      <a href="/gap-index.html">Risk-Premium Gap</a> <!-- 🆕 시그니처 지수 -->
       <a href="/rankings.html">Rankings</a>
       <a href="/rate-filings.html">Rate Filings</a>
       <a href="/underinsurance/index.html">Insurance Guide</a>
@@ -115,7 +116,15 @@
     <div style="font-size: 1.05em; line-height: 1.8; color: #333;">
       
         
-        <p>Pope</p>
+        <p>Pope County presents a challenging risk profile, anchored by a FEMA National Risk Index score of 82.9 out of 100 that places it among the higher-risk jurisdictions nationally. That figure, paired with a Climate Safety Score of just 17.1, reflects significant exposure to severe weather—primarily tornadoes, hail, and flash flooding common to the Arkansas River Valley. Insurers price that frequency and severity directly into premiums; the average annual cost of $2,455 runs well above the state mean, effectively acting as a recurring surcharge for living in a high-hazard zone.</p>
+        
+      
+        
+        <p>The financial strain becomes clearer when the Insurance Affordability Score of 18.4 is weighed against local economics. While the Price-to-Income Ratio of 2.97 suggests the housing stock itself is relatively attainable, the ongoing cost of protection consumes a disproportionate share of household budgets. For a median-income family, that premium represents a meaningful slice of disposable income, narrowing the margin for other expenses or savings. Essentially, the lower barrier to entry on the purchase side is partially offset by a higher cost of ownership over time.</p>
+        
+      
+        
+        <p>Community Resilience sits near the midpoint at 49.6, indicating the county possesses baseline emergency management capacity and social cohesion but lacks the deeper redundancy—such as hardened infrastructure or robust mutual-aid networks—that accelerates recovery after a major event. For a prospective buyer or current resident, the takeaway is practical: budget for premiums that will likely trend upward, verify that policy deductibles for wind and hail are manageable, and factor mitigation investments like impact-resistant roofing into the total cost calculus. The numbers don't preclude ownership, but they demand a clear-eyed financial plan.</p>
         
       
     </div>
@@ -237,6 +246,40 @@
     </table>
   </div>
 
+  
+  <!-- 🆕 Risk-Premium Gap: 위험 대비 보험료 균형 -->
+  <div class="card" style="margin-top: 20px;">
+    <h2>⚖️ Risk vs. Premium Balance</h2>
+    
+      <p style="font-size: 1.0em; line-height: 1.7;">
+        <span style="background: #7f8c8d; color: #fff; padding: 3px 10px; border-radius: 12px; font-size: 0.85em; font-weight: 700;">ALIGNED</span>
+        In <strong>Pope County</strong>, premiums broadly track the measured risk
+        (gap <strong>+5</strong> percentile points) — no obvious pricing distortion.
+      </p>
+    
+    <div style="margin-top: 14px;">
+      <div style="display: flex; align-items: center; margin-bottom: 8px;">
+        <span style="width: 150px; font-size: 0.85em; color: #555;">Risk percentile</span>
+        <div style="flex: 1; background: #eee; border-radius: 4px; height: 20px;">
+          <div style="width: 79.7%; background: #e67e22; height: 100%; border-radius: 4px;"></div>
+        </div>
+        <span style="width: 45px; text-align: right; font-size: 0.85em;">80</span>
+      </div>
+      <div style="display: flex; align-items: center;">
+        <span style="width: 150px; font-size: 0.85em; color: #555;">Premium percentile</span>
+        <div style="flex: 1; background: #eee; border-radius: 4px; height: 20px;">
+          <div style="width: 74.9%; background: #2c5f8a; height: 100%; border-radius: 4px;"></div>
+        </div>
+        <span style="width: 45px; text-align: right; font-size: 0.85em;">75</span>
+      </div>
+    </div>
+    <p style="font-size: 0.8em; color: #888; margin-top: 12px; margin-bottom: 0;">
+      National percentile ranks across 2624 counties with measured premiums
+      (FEMA NRI × HearthMap). See the <a href="/gap-index.html">Risk-Premium Gap Index</a>.
+    </p>
+  </div>
+  
+
   <!-- 🆕 10년 시계열 차트 -->
   <div class="card" style="margin-top: 20px;">
     <h2>📈 10-Year Trend (2015-2024)</h2>
@@ -290,40 +333,63 @@
     </p>
   </div>
 
-  <!-- 🆕 P1: 자매 사이트 크로스링크 (FIPS 검증) -->
+  
+  <!-- 🆕 2단계: County DNA — 크로스사이트 통합 프로필 (FIPS 조인, 숫자 + 링크) -->
   <div class="card" style="background: #f0f4f8; border-left: 5px solid var(--accent); margin-top: 20px;">
-    <h3>📊 Explore Pope County Across Our Network</h3>
+    <h3>🧬 Pope County County DNA</h3>
     <p style="font-size: 0.95em; color: #555; margin-bottom: 15px;">
-      See the complete picture for <strong>Pope County</strong> —
-      housing prices, mortgage limits, property taxes, living costs, and solar potential.
+      The complete picture for <strong>Pope County, AR</strong> —
+      key numbers from six datasets across our network, joined by county FIPS.
     </p>
     
-    <a href="https://housing.dataindp.com/counties/pope-county-arkansas.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🏘️ Housing Market in Pope County →
+    
+    <a href="https://housing.dataindp.com/counties/pope-county-arkansas.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🏠 Housing — $170,100 median home
+       · 2.97× income
+       · 6.1% rental yield →
     </a>
     
-    <a href="https://mortgage.dataindp.com/counties/pope-county-arkansas.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🏦 Mortgage in Pope County →
+    
+    <a href="https://mortgage.dataindp.com/counties/pope-county-arkansas.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🏦 Mortgage — FHA 1-unit $541,287
+       · conforming $832,750 →
     </a>
     
-    <a href="https://propertytax.dataindp.com/counties/pope-county-arkansas.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🏛️ Property Tax in Pope County →
+    
+    <a href="https://propertytax.dataindp.com/counties/pope-county-arkansas.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🏛️ Property Tax — 0.56% effective rate
+       · $945/yr median →
     </a>
     
-    <a href="https://costofliving.dataindp.com/county/05115.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🛒 Cost of Living in Pope County →
+    
+    <a href="https://costofliving.dataindp.com/county/05115.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🛒 Cost of Living — RPP 86.9
+       · $62,846 purchasing power
+       · 18.8% rent burden →
     </a>
     
-    <a href="https://solar.dataindp.com/county/05115.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      ☀️ Solar ROI in Pope County →
+    
+    <a href="https://solar.dataindp.com/county/05115.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      ☀️ Solar — 15.0-yr payback
+       · 101% 25-yr ROI
+       · $797/yr savings →
     </a>
     
+    
+    <a href="/gap-index.html" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🛡️ Insurance (this site) — $2,455 avg premium
+       · FEMA risk 82.9/100
+      
+        · ⚖️ +4.8pp aligned
+       →
+    </a>
+    
+    <p style="font-size: 0.78em; color: #888; margin-top: 12px; margin-bottom: 0;">
+      Data as of 2026-12-22 · county FIPS 05115 ·
+      Census ACS, FHFA, BEA, NREL, county assessors, FEMA NRI. See <a href="/methodology.html">methodology</a>.
+    </p>
   </div>
+  
 
   <!-- 🆕 P1: 유사 위험 프로필 카운티 (내부링크) -->
   <div class="card" style="margin-top: 20px;">

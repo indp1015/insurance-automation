@@ -50,6 +50,7 @@
       <a href="/calculator.html">Calculator</a> <!-- 🆕 추가 -->
       <a href="/correlations.html">Correlation Map</a> <!-- 🆕 추가 -->
       <a href="/tax-vs-insurance.html">Insurance vs Tax</a> <!-- 🆕 -->
+      <a href="/gap-index.html">Risk-Premium Gap</a> <!-- 🆕 시그니처 지수 -->
       <a href="/rankings.html">Rankings</a>
       <a href="/rate-filings.html">Rate Filings</a>
       <a href="/underinsurance/index.html">Insurance Guide</a>
@@ -115,19 +116,15 @@
     <div style="font-size: 1.05em; line-height: 1.8; color: #333;">
       
         
-        <p>Autauga County’s FEMA risk score of roughly 49 out of 100 places it in the middle of the national risk spectrum, indicating a moderate likelihood of flood, wind‑storm or other federally‑identified hazards. The climate safety score of 50.7 reinforces that view: the county experiences the typical southeastern mix of severe thunderstorms, occasional tornadoes and periodic heavy rainfall, but it is not a hotspot for hurricanes or chronic flooding. Those moderate physical exposures translate directly into the average homeowner’s insurance bill of $2,040 per year. While the premium is higher than in low‑risk rural markets, it is far below the levels seen in coastal or high‑wind zones where annual costs can exceed $4,000. The pricing reflects insurers’ assessment that loss potential is present but not extreme, and the market remains competitive enough to keep rates within a reasonable band.</p>
+        <p>Autauga County sits at a FEMA risk score of 49.2, placing it squarely in the middle of the national pack for physical hazard exposure. That figure aligns closely with a Climate Safety Score of 50.7, confirming the area faces a tangible, recurring mix of severe thunderstorms, tornado potential, and periodic flooding rather than catastrophic coastal or wildfire threats. The average annual homeowners premium of $2,040 reflects this baseline volatility; insurers are pricing for the cumulative toll of wind and hail claims that drive losses in the Deep South, even absent a major hurricane landfall.</p>
         
       
         
-        <p>The insurance affordability score of 60.3 suggests that, relative to local earnings, the cost of coverage is manageable for most households. With a price‑to‑income ratio of 2.86, the median family earns enough that a $2,040 premium represents roughly 5‑6 % of annual income—a noticeable line item but not a crippling expense. Housing affordability, measured at 53.7, indicates that home prices are modest compared with earnings, which helps offset the insurance outlay. In practice, a family that can comfortably service a mortgage at this price point will typically find the insurance premium to be a secondary, predictable cost rather than a barrier to homeownership.</p>
+        <p>Affordability metrics suggest the cost burden is manageable but tightening. An Insurance Affordability Score of 60.3 indicates premiums consume a moderate slice of local household budgets, while the Price-to-Income Ratio of 2.86 signals that housing itself remains relatively attainable compared to national averages. However, the Housing Affordability Score of 53.7 hints that rising property values and insurance costs are beginning to compress disposable income. For a median earner, the $2,040 premium represents a fixed overhead that scales poorly if carriers continue to adjust rates for convective storm risk, potentially shifting the calculus for marginal buyers.</p>
         
       
         
-        <p>A community resilience score of 51.9 points to average capacity to bounce back after a disaster. The county benefits from established emergency services, a network of local volunteers, and a modestly diversified economy, all of which support recovery efforts. However, the score also signals room for improvement in areas such as public‑private partnership planning and infrastructure hardening.</p>
-        
-      
-        
-        <p>For anyone weighing the overall risk‑cost picture, Autauga County presents a balanced scenario: physical hazards are present but not overwhelming, insurance premiums are proportionate to income, and housing remains affordable. The modest resilience rating suggests that while the community can manage setbacks, prospective residents should still consider standard mitigation measures—elevated foundations, storm‑ready landscaping, and adequate coverage limits—to protect their investment and maintain financial stability.</p>
+        <p>Community resilience offers a stabilizing counterweight. A score of 51.9 suggests Autauga possesses functional emergency management, decent infrastructure redundancy, and a social fabric capable of mobilizing after localized events. This capacity helps contain secondary economic damage — business interruption, population displacement — that often amplifies insurance losses in less organized jurisdictions. For a prospective homeowner, the takeaway is clear: the physical risk is real and priced into the premium, but the underlying economics and local response capability keep the total cost of ownership within a rational band, provided the buyer budgets for the likelihood of gradual premium escalation rather than static rates.</p>
         
       
     </div>
@@ -249,6 +246,40 @@
     </table>
   </div>
 
+  
+  <!-- 🆕 Risk-Premium Gap: 위험 대비 보험료 균형 -->
+  <div class="card" style="margin-top: 20px;">
+    <h2>⚖️ Risk vs. Premium Balance</h2>
+    
+      <p style="font-size: 1.0em; line-height: 1.7;">
+        <span style="background: #7f8c8d; color: #fff; padding: 3px 10px; border-radius: 12px; font-size: 0.85em; font-weight: 700;">ALIGNED</span>
+        In <strong>Autauga County</strong>, premiums broadly track the measured risk
+        (gap <strong>-4</strong> percentile points) — no obvious pricing distortion.
+      </p>
+    
+    <div style="margin-top: 14px;">
+      <div style="display: flex; align-items: center; margin-bottom: 8px;">
+        <span style="width: 150px; font-size: 0.85em; color: #555;">Risk percentile</span>
+        <div style="flex: 1; background: #eee; border-radius: 4px; height: 20px;">
+          <div style="width: 41.4%; background: #e67e22; height: 100%; border-radius: 4px;"></div>
+        </div>
+        <span style="width: 45px; text-align: right; font-size: 0.85em;">41</span>
+      </div>
+      <div style="display: flex; align-items: center;">
+        <span style="width: 150px; font-size: 0.85em; color: #555;">Premium percentile</span>
+        <div style="flex: 1; background: #eee; border-radius: 4px; height: 20px;">
+          <div style="width: 45.7%; background: #2c5f8a; height: 100%; border-radius: 4px;"></div>
+        </div>
+        <span style="width: 45px; text-align: right; font-size: 0.85em;">46</span>
+      </div>
+    </div>
+    <p style="font-size: 0.8em; color: #888; margin-top: 12px; margin-bottom: 0;">
+      National percentile ranks across 2624 counties with measured premiums
+      (FEMA NRI × HearthMap). See the <a href="/gap-index.html">Risk-Premium Gap Index</a>.
+    </p>
+  </div>
+  
+
   <!-- 🆕 10년 시계열 차트 -->
   <div class="card" style="margin-top: 20px;">
     <h2>📈 10-Year Trend (2015-2024)</h2>
@@ -302,40 +333,63 @@
     </p>
   </div>
 
-  <!-- 🆕 P1: 자매 사이트 크로스링크 (FIPS 검증) -->
+  
+  <!-- 🆕 2단계: County DNA — 크로스사이트 통합 프로필 (FIPS 조인, 숫자 + 링크) -->
   <div class="card" style="background: #f0f4f8; border-left: 5px solid var(--accent); margin-top: 20px;">
-    <h3>📊 Explore Autauga County Across Our Network</h3>
+    <h3>🧬 Autauga County County DNA</h3>
     <p style="font-size: 0.95em; color: #555; margin-bottom: 15px;">
-      See the complete picture for <strong>Autauga County</strong> —
-      housing prices, mortgage limits, property taxes, living costs, and solar potential.
+      The complete picture for <strong>Autauga County, AL</strong> —
+      key numbers from six datasets across our network, joined by county FIPS.
     </p>
     
-    <a href="https://housing.dataindp.com/counties/autauga-county-alabama.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🏘️ Housing Market in Autauga County →
+    
+    <a href="https://housing.dataindp.com/counties/autauga-county-alabama.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🏠 Housing — $207,200 median home
+       · 2.86× income
+       · 7.3% rental yield →
     </a>
     
-    <a href="https://mortgage.dataindp.com/counties/autauga-county-alabama.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🏦 Mortgage in Autauga County →
+    
+    <a href="https://mortgage.dataindp.com/counties/autauga-county-alabama.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🏦 Mortgage — FHA 1-unit $541,287
+       · conforming $832,750 →
     </a>
     
-    <a href="https://propertytax.dataindp.com/counties/autauga-county-alabama.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🏛️ Property Tax in Autauga County →
+    
+    <a href="https://propertytax.dataindp.com/counties/autauga-county-alabama.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🏛️ Property Tax — 0.3% effective rate
+       · $627/yr median →
     </a>
     
-    <a href="https://costofliving.dataindp.com/county/01001.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🛒 Cost of Living in Autauga County →
+    
+    <a href="https://costofliving.dataindp.com/county/01001.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🛒 Cost of Living — RPP 89.1
+       · $78,352 purchasing power
+       · 20.6% rent burden →
     </a>
     
-    <a href="https://solar.dataindp.com/county/01001.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      ☀️ Solar ROI in Autauga County →
+    
+    <a href="https://solar.dataindp.com/county/01001.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      ☀️ Solar — 10.2-yr payback
+       · 177% 25-yr ROI
+       · $1,090/yr savings →
     </a>
     
+    
+    <a href="/gap-index.html" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🛡️ Insurance (this site) — $2,040 avg premium
+       · FEMA risk 49.2/100
+      
+        · ⚖️ -4.3pp aligned
+       →
+    </a>
+    
+    <p style="font-size: 0.78em; color: #888; margin-top: 12px; margin-bottom: 0;">
+      Data as of 2026-12-22 · county FIPS 01001 ·
+      Census ACS, FHFA, BEA, NREL, county assessors, FEMA NRI. See <a href="/methodology.html">methodology</a>.
+    </p>
   </div>
+  
 
   <!-- 🆕 P1: 유사 위험 프로필 카운티 (내부링크) -->
   <div class="card" style="margin-top: 20px;">

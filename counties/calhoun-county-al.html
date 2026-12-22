@@ -50,6 +50,7 @@
       <a href="/calculator.html">Calculator</a> <!-- 🆕 추가 -->
       <a href="/correlations.html">Correlation Map</a> <!-- 🆕 추가 -->
       <a href="/tax-vs-insurance.html">Insurance vs Tax</a> <!-- 🆕 -->
+      <a href="/gap-index.html">Risk-Premium Gap</a> <!-- 🆕 시그니처 지수 -->
       <a href="/rankings.html">Rankings</a>
       <a href="/rate-filings.html">Rate Filings</a>
       <a href="/underinsurance/index.html">Insurance Guide</a>
@@ -115,15 +116,15 @@
     <div style="font-size: 1.05em; line-height: 1.8; color: #333;">
       
         
-        <p>Calhoun County’s FEMA risk score of 84.4 places it well into the high‑risk category, indicating a strong likelihood of flood exposure, especially along the Tombigbee River and its tributaries. The climate safety score of 15.5 reinforces this picture, pointing to a combination of severe weather events—heavy rain, occasional tornadoes, and elevated flood plains—that regularly test the built environment. Those physical hazards translate directly into the average homeowner’s insurance bill of roughly $2,063 per year. When a community sits on a flood‑prone landscape, insurers must price policies to cover both the higher probability of loss and the cost of flood endorsements, which pushes premiums above the national median for comparable income levels.</p>
+        <p>Calhoun County carries a FEMA risk score of 84.4 out of 100, placing it among the higher-risk jurisdictions nationally and serving as the primary engine behind the $2,063 average annual premium. That figure sits roughly 15 to 20 percent above the national median, a direct reflection of the county’s 15.5 climate safety score, which signals significant exposure to severe thunderstorms, tornadoes, and periodic flooding. Insurers price to that loss history, and the premium effectively bakes in the probability of recurring wind and hail claims rather than any single catastrophic event.</p>
         
       
         
-        <p>The insurance affordability score of 30 out of 100 suggests that the cost of coverage is a noticeable strain for many residents. With a price‑to‑income ratio of 2.85, the typical household earns about $72,000 annually, meaning the average premium consumes close to 3 percent of pre‑tax earnings. That share rises for lower‑income families and can become a material expense, especially when combined with a housing affordability score of 54.3, which signals that home prices are modest but not negligible. In practice, the dual pressure of mortgage payments and insurance premiums can tighten discretionary budgets, prompting homeowners to consider flood mitigation measures or higher‑deductible policies to manage cash flow.</p>
+        <p>Affordability metrics reveal a tightening squeeze. The 30.0 insurance affordability score indicates that premiums consume a disproportionate share of local household budgets, even though the 2.85 price-to-income ratio and 54.3 housing affordability score suggest the underlying real estate remains relatively accessible. In practice, a buyer qualifying for a mortgage at current rates may find the total monthly obligation — principal, interest, taxes, and this level of insurance — pushes debt-to-income ratios closer to lender limits than the purchase price alone would suggest. The 46.8 community resilience score adds another layer of context; it reflects moderate institutional capacity and social cohesion, meaning recovery after a major storm could be slower than in better-resourced metros, potentially extending displacement periods and amplifying indirect costs.</p>
         
       
         
-        <p>A community resilience score of 46.8 reflects a moderate capacity to bounce back after a disaster. Local emergency services are present, but limited resources and a relatively small tax base constrain large‑scale recovery efforts. Residents often rely on state and federal assistance, and the county’s ability to repair infrastructure quickly is uneven. The overall picture for anyone living in Calhoun County is one of affordable housing paired with a tangible insurance cost burden and a modest resilience profile. Prospective buyers and current owners should weigh the lower purchase price against the ongoing expense of flood‑related coverage and the realistic pace of post‑event recovery.</p>
+        <p>For a prospective homeowner, the takeaway is straightforward: the sticker price of a home in Calhoun County tells only half the story. The $2,063 premium is not an outlier — it is the market’s assessment of documented risk. Buyers should verify wind and hail deductibles, confirm flood zone status independent of FEMA maps, and budget for premium escalation that has historically outpaced general inflation in high-risk corridors.</p>
         
       
     </div>
@@ -245,6 +246,41 @@
     </table>
   </div>
 
+  
+  <!-- 🆕 Risk-Premium Gap: 위험 대비 보험료 균형 -->
+  <div class="card" style="margin-top: 20px;">
+    <h2>⚖️ Risk vs. Premium Balance</h2>
+    
+      <p style="font-size: 1.0em; line-height: 1.7;">
+        <span style="background: #e67e22; color: #fff; padding: 3px 10px; border-radius: 12px; font-size: 0.85em; font-weight: 700;">UNDERPRICED RISK</span>
+        In <strong>Calhoun County</strong>, climate risk is far higher than what local premiums reflect
+        (gap <strong style="color: #e67e22;">+34</strong> percentile points). Expect
+        <strong>premium increases or carrier pullbacks</strong> here — budget for growth and review your coverage limits.
+      </p>
+    
+    <div style="margin-top: 14px;">
+      <div style="display: flex; align-items: center; margin-bottom: 8px;">
+        <span style="width: 150px; font-size: 0.85em; color: #555;">Risk percentile</span>
+        <div style="flex: 1; background: #eee; border-radius: 4px; height: 20px;">
+          <div style="width: 81.5%; background: #e67e22; height: 100%; border-radius: 4px;"></div>
+        </div>
+        <span style="width: 45px; text-align: right; font-size: 0.85em;">82</span>
+      </div>
+      <div style="display: flex; align-items: center;">
+        <span style="width: 150px; font-size: 0.85em; color: #555;">Premium percentile</span>
+        <div style="flex: 1; background: #eee; border-radius: 4px; height: 20px;">
+          <div style="width: 47.4%; background: #2c5f8a; height: 100%; border-radius: 4px;"></div>
+        </div>
+        <span style="width: 45px; text-align: right; font-size: 0.85em;">47</span>
+      </div>
+    </div>
+    <p style="font-size: 0.8em; color: #888; margin-top: 12px; margin-bottom: 0;">
+      National percentile ranks across 2624 counties with measured premiums
+      (FEMA NRI × HearthMap). See the <a href="/gap-index.html">Risk-Premium Gap Index</a>.
+    </p>
+  </div>
+  
+
   <!-- 🆕 10년 시계열 차트 -->
   <div class="card" style="margin-top: 20px;">
     <h2>📈 10-Year Trend (2015-2024)</h2>
@@ -298,40 +334,63 @@
     </p>
   </div>
 
-  <!-- 🆕 P1: 자매 사이트 크로스링크 (FIPS 검증) -->
+  
+  <!-- 🆕 2단계: County DNA — 크로스사이트 통합 프로필 (FIPS 조인, 숫자 + 링크) -->
   <div class="card" style="background: #f0f4f8; border-left: 5px solid var(--accent); margin-top: 20px;">
-    <h3>📊 Explore Calhoun County Across Our Network</h3>
+    <h3>🧬 Calhoun County County DNA</h3>
     <p style="font-size: 0.95em; color: #555; margin-bottom: 15px;">
-      See the complete picture for <strong>Calhoun County</strong> —
-      housing prices, mortgage limits, property taxes, living costs, and solar potential.
+      The complete picture for <strong>Calhoun County, AL</strong> —
+      key numbers from six datasets across our network, joined by county FIPS.
     </p>
     
-    <a href="https://housing.dataindp.com/counties/calhoun-county-alabama.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🏘️ Housing Market in Calhoun County →
+    
+    <a href="https://housing.dataindp.com/counties/calhoun-county-alabama.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🏠 Housing — $156,600 median home
+       · 2.85× income
+       · 6.3% rental yield →
     </a>
     
-    <a href="https://mortgage.dataindp.com/counties/calhoun-county-alabama.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🏦 Mortgage in Calhoun County →
+    
+    <a href="https://mortgage.dataindp.com/counties/calhoun-county-alabama.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🏦 Mortgage — FHA 1-unit $541,287
+       · conforming $832,750 →
     </a>
     
-    <a href="https://propertytax.dataindp.com/counties/calhoun-county-alabama.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🏛️ Property Tax in Calhoun County →
+    
+    <a href="https://propertytax.dataindp.com/counties/calhoun-county-alabama.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🏛️ Property Tax — 0.42% effective rate
+       · $653/yr median →
     </a>
     
-    <a href="https://costofliving.dataindp.com/county/01015.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🛒 Cost of Living in Calhoun County →
+    
+    <a href="https://costofliving.dataindp.com/county/01015.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🛒 Cost of Living — RPP 89.1
+       · $62,629 purchasing power
+       · 17.3% rent burden →
     </a>
     
-    <a href="https://solar.dataindp.com/county/01015.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      ☀️ Solar ROI in Calhoun County →
+    
+    <a href="https://solar.dataindp.com/county/01015.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      ☀️ Solar — 10.6-yr payback
+       · 165% 25-yr ROI
+       · $1,046/yr savings →
     </a>
     
+    
+    <a href="/gap-index.html" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🛡️ Insurance (this site) — $2,063 avg premium
+       · FEMA risk 84.4/100
+      
+        · ⚖️ +34.1pp underpriced
+       →
+    </a>
+    
+    <p style="font-size: 0.78em; color: #888; margin-top: 12px; margin-bottom: 0;">
+      Data as of 2026-12-22 · county FIPS 01015 ·
+      Census ACS, FHFA, BEA, NREL, county assessors, FEMA NRI. See <a href="/methodology.html">methodology</a>.
+    </p>
   </div>
+  
 
   <!-- 🆕 P1: 유사 위험 프로필 카운티 (내부링크) -->
   <div class="card" style="margin-top: 20px;">

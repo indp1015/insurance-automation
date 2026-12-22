@@ -50,6 +50,7 @@
       <a href="/calculator.html">Calculator</a> <!-- 🆕 추가 -->
       <a href="/correlations.html">Correlation Map</a> <!-- 🆕 추가 -->
       <a href="/tax-vs-insurance.html">Insurance vs Tax</a> <!-- 🆕 -->
+      <a href="/gap-index.html">Risk-Premium Gap</a> <!-- 🆕 시그니처 지수 -->
       <a href="/rankings.html">Rankings</a>
       <a href="/rate-filings.html">Rate Filings</a>
       <a href="/underinsurance/index.html">Insurance Guide</a>
@@ -128,6 +129,23 @@
   counties. Ties receive distinct sequential ranks; small differences (±2 ranks)
   are not statistically meaningful.
 </p>
+<h3>Risk-Premium Gap Index</h3>
+<p>
+  The <a href="/gap-index.html">Risk-Premium Gap Index</a> compares
+  how hazardous a county is against what its residents actually pay. We compute
+  national percentile ranks of the FEMA NRI risk score and of the measured
+  county-level premium (HearthMap), then take the difference:
+  <code>gap = risk percentile − premium percentile</code>. Counties are classified
+  as <strong>underpriced risk</strong> (gap ≥ +20 — hazard exceeds price, premium
+  growth pressure) or <strong>overpriced premium</strong> (gap ≤ −20 — price
+  exceeds hazard, shopping opportunity). Only counties with measured
+  county-level premiums are included; state-average fallbacks are excluded
+  because they are derived from risk scores and would create an artificial
+  correlation. Ties share average ranks. A gap is a signal to investigate, not
+  proof that a price is wrong: the NRI does not read carriers' filings, and
+  local factors (hail claim frequency, fire-station distance, market
+  concentration) can legitimately push premiums above NRI levels.
+</p>
 
 <h2>Update Cadence</h2>
 <p>
@@ -144,6 +162,7 @@
   <li>ACS 5-Year estimates are survey-based and carry sampling error, especially in small counties — flagged with a data-reliability notice where applicable.</li>
   <li>FEMA NRI measures natural hazard exposure; it does not capture carrier-specific pricing decisions, underwriting restrictions, or state FAIR-plan availability.</li>
   <li>Composite weights reflect editorial judgment; alternative weightings can change rankings, especially for mid-table counties.</li>
+  <li>Risk-Premium Gap thresholds (±20 percentile points) are editorial choices; counties near the threshold can change tier between refreshes.</li>
 </ul>
 
 <h2>Contact</h2>

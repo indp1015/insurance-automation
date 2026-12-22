@@ -50,6 +50,7 @@
       <a href="/calculator.html">Calculator</a> <!-- 🆕 추가 -->
       <a href="/correlations.html">Correlation Map</a> <!-- 🆕 추가 -->
       <a href="/tax-vs-insurance.html">Insurance vs Tax</a> <!-- 🆕 -->
+      <a href="/gap-index.html">Risk-Premium Gap</a> <!-- 🆕 시그니처 지수 -->
       <a href="/rankings.html">Rankings</a>
       <a href="/rate-filings.html">Rate Filings</a>
       <a href="/underinsurance/index.html">Insurance Guide</a>
@@ -115,7 +116,15 @@
     <div style="font-size: 1.05em; line-height: 1.8; color: #333;">
       
         
-        <p>Mills County, Iowa presents a county insurance and climate profile that reflects moderate physical risk with a</p>
+        <p>Mills County presents a mixed risk picture where moderate physical hazards drive insurance costs above what local incomes comfortably support. The FEMA risk index of 38.8 out of 100 reflects genuine exposure, primarily from the county’s position along the Missouri River floodplain and its susceptibility to severe convective storms, including hail and tornadoes. That physical reality drags the Climate Safety Score down to 61.2, and insurers price accordingly; the average annual premium of $2,790 sits notably higher than the national median for a region with this housing stock. Carriers are clearly factoring in the cumulative loss history from wind and water events, meaning the cost of coverage reflects actual claims experience rather than theoretical modeling alone.</p>
+        
+      
+        
+        <p>The strain shows up sharply in the Insurance Affordability Score of 50.4. With a Price-to-Income ratio of 2.62, housing itself remains relatively attainable compared to national markets, but that advantage erodes once the cost of protection is layered in. For a median-income household, a $2,790 premium represents a meaningful slice of monthly cash flow, effectively raising the true cost of ownership. Buyers who qualify for a mortgage based on principal and interest alone may find the total housing payment—including escrowed insurance—stretches their budget further than anticipated. The gap between the Housing Affordability score of 65.4 and the insurance metric suggests the market hasn't fully repriced to account for rising premium trends.</p>
+        
+      
+        
+        <p>Community Resilience stands out at 86.3, indicating strong institutional capacity, emergency management coordination, and social cohesion. That score implies faster recovery timelines and better access to post-disaster resources, which can mitigate long-term property value volatility. For a prospective buyer, the takeaway is practical: the property may be affordable to purchase, but the ongoing cost of risk transfer is high. Verifying specific flood zone designation, securing a wind mitigation inspection, and shopping carriers aggressively are necessary steps before committing.</p>
         
       
     </div>
@@ -237,6 +246,41 @@
     </table>
   </div>
 
+  
+  <!-- 🆕 Risk-Premium Gap: 위험 대비 보험료 균형 -->
+  <div class="card" style="margin-top: 20px;">
+    <h2>⚖️ Risk vs. Premium Balance</h2>
+    
+      <p style="font-size: 1.0em; line-height: 1.7;">
+        <span style="background: #2c5f8a; color: #fff; padding: 3px 10px; border-radius: 12px; font-size: 0.85em; font-weight: 700;">OVERPRICED PREMIUM</span>
+        In <strong>Mills County</strong>, premiums are far higher than the measured risk justifies
+        (gap <strong style="color: #2c5f8a;">-57</strong> percentile points). Competition is often thin in markets like this —
+        <strong>comparing multiple carriers</strong> may reveal significant savings.
+      </p>
+    
+    <div style="margin-top: 14px;">
+      <div style="display: flex; align-items: center; margin-bottom: 8px;">
+        <span style="width: 150px; font-size: 0.85em; color: #555;">Risk percentile</span>
+        <div style="flex: 1; background: #eee; border-radius: 4px; height: 20px;">
+          <div style="width: 30.6%; background: #e67e22; height: 100%; border-radius: 4px;"></div>
+        </div>
+        <span style="width: 45px; text-align: right; font-size: 0.85em;">31</span>
+      </div>
+      <div style="display: flex; align-items: center;">
+        <span style="width: 150px; font-size: 0.85em; color: #555;">Premium percentile</span>
+        <div style="flex: 1; background: #eee; border-radius: 4px; height: 20px;">
+          <div style="width: 87.3%; background: #2c5f8a; height: 100%; border-radius: 4px;"></div>
+        </div>
+        <span style="width: 45px; text-align: right; font-size: 0.85em;">87</span>
+      </div>
+    </div>
+    <p style="font-size: 0.8em; color: #888; margin-top: 12px; margin-bottom: 0;">
+      National percentile ranks across 2624 counties with measured premiums
+      (FEMA NRI × HearthMap). See the <a href="/gap-index.html">Risk-Premium Gap Index</a>.
+    </p>
+  </div>
+  
+
   <!-- 🆕 10년 시계열 차트 -->
   <div class="card" style="margin-top: 20px;">
     <h2>📈 10-Year Trend (2015-2024)</h2>
@@ -290,40 +334,63 @@
     </p>
   </div>
 
-  <!-- 🆕 P1: 자매 사이트 크로스링크 (FIPS 검증) -->
+  
+  <!-- 🆕 2단계: County DNA — 크로스사이트 통합 프로필 (FIPS 조인, 숫자 + 링크) -->
   <div class="card" style="background: #f0f4f8; border-left: 5px solid var(--accent); margin-top: 20px;">
-    <h3>📊 Explore Mills County Across Our Network</h3>
+    <h3>🧬 Mills County County DNA</h3>
     <p style="font-size: 0.95em; color: #555; margin-bottom: 15px;">
-      See the complete picture for <strong>Mills County</strong> —
-      housing prices, mortgage limits, property taxes, living costs, and solar potential.
+      The complete picture for <strong>Mills County, IA</strong> —
+      key numbers from six datasets across our network, joined by county FIPS.
     </p>
     
-    <a href="https://housing.dataindp.com/counties/mills-county-iowa.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🏘️ Housing Market in Mills County →
+    
+    <a href="https://housing.dataindp.com/counties/mills-county-iowa.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🏠 Housing — $237,800 median home
+       · 2.62× income
+       · 4.8% rental yield →
     </a>
     
-    <a href="https://mortgage.dataindp.com/counties/mills-county-iowa.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🏦 Mortgage in Mills County →
+    
+    <a href="https://mortgage.dataindp.com/counties/mills-county-iowa.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🏦 Mortgage — FHA 1-unit $541,287
+       · conforming $832,750 →
     </a>
     
-    <a href="https://propertytax.dataindp.com/counties/mills-county-iowa.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🏛️ Property Tax in Mills County →
+    
+    <a href="https://propertytax.dataindp.com/counties/mills-county-iowa.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🏛️ Property Tax — 1.47% effective rate
+       · $3,494/yr median →
     </a>
     
-    <a href="https://costofliving.dataindp.com/county/19129.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🛒 Cost of Living in Mills County →
+    
+    <a href="https://costofliving.dataindp.com/county/19129.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🛒 Cost of Living — RPP 88.7
+       · $98,993 purchasing power
+       · 12.1% rent burden →
     </a>
     
-    <a href="https://solar.dataindp.com/county/19129.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      ☀️ Solar ROI in Mills County →
+    
+    <a href="https://solar.dataindp.com/county/19129.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      ☀️ Solar — 14.9-yr payback
+       · 103% 25-yr ROI
+       · $804/yr savings →
     </a>
     
+    
+    <a href="/gap-index.html" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🛡️ Insurance (this site) — $2,790 avg premium
+       · FEMA risk 38.8/100
+      
+        · ⚖️ -56.7pp overpriced
+       →
+    </a>
+    
+    <p style="font-size: 0.78em; color: #888; margin-top: 12px; margin-bottom: 0;">
+      Data as of 2026-12-22 · county FIPS 19129 ·
+      Census ACS, FHFA, BEA, NREL, county assessors, FEMA NRI. See <a href="/methodology.html">methodology</a>.
+    </p>
   </div>
+  
 
   <!-- 🆕 P1: 유사 위험 프로필 카운티 (내부링크) -->
   <div class="card" style="margin-top: 20px;">

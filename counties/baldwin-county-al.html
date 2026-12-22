@@ -50,6 +50,7 @@
       <a href="/calculator.html">Calculator</a> <!-- 🆕 추가 -->
       <a href="/correlations.html">Correlation Map</a> <!-- 🆕 추가 -->
       <a href="/tax-vs-insurance.html">Insurance vs Tax</a> <!-- 🆕 -->
+      <a href="/gap-index.html">Risk-Premium Gap</a> <!-- 🆕 시그니처 지수 -->
       <a href="/rankings.html">Rankings</a>
       <a href="/rate-filings.html">Rate Filings</a>
       <a href="/underinsurance/index.html">Insurance Guide</a>
@@ -115,19 +116,15 @@
     <div style="font-size: 1.05em; line-height: 1.8; color: #333;">
       
         
-        <p>Baldwin County’s FEMA risk score of 97.7 places it among the nation’s most vulnerable jurisdictions, while the climate safety rating of 2.3 underscores a severe exposure to weather‑related hazards such as hurricanes, storm surge, and flooding. Those figures translate directly into the insurance marketplace: an average homeowner pays roughly $3,007 annually for coverage, a level that reflects the insurer’s need to price in frequent, high‑severity loss events. The disparity between the two scores—near‑perfect risk versus almost non‑existent climate safety—means the premium is less a function of luxury and more a cost of protecting against a tangible, recurring threat.</p>
+        <p>Baldwin County sits at the extreme end of the national risk spectrum, posting a FEMA risk index of 97.7 and a climate safety score of just 2.3. That profile places the county squarely in the crosshairs of hurricane wind, storm surge, and flood modeling, a reality that has already reshaped the local insurance market. Carriers are pricing to that tail risk, pushing the average annual premium to $3,007 — a figure that likely understates the true cost for many homeowners once wind deductibles and separate flood policies are factored in. The market has effectively bifurcated: standard carriers are non-renewing or restricting coastal exposure, forcing a growing share of properties into the surplus lines market or the state’s FAIR Plan equivalent, where capacity is tighter and pricing less regulated.</p>
         
       
         
-        <p>The insurance affordability score of 27.9 signals that premiums consume a notable share of household budgets. With a price‑to‑income ratio of 4.02, typical residents earn about $75,000 per year, making the average policy roughly 4 percent of pre‑tax income. That proportion rises sharply for lower‑earning families, especially when combined with a housing affordability score of 17.8, indicating that home prices already strain budgets. In practice, the dual pressure of costly homes and steep insurance bills can limit discretionary spending and affect long‑term financial stability for many households.</p>
+        <p>The affordability metrics confirm the strain. An insurance affordability score of 27.9 and a housing affordability score of 17.8 signal that shelter costs are consuming a disproportionate share of household budgets. With a price-to-income ratio of 4.02, buyers are already stretching to close; adding a $3,000-plus annual premium — often escrowed — pushes debt-to-income ratios toward the edge of qualification thresholds. That dynamic creates a feedback loop: higher carrying costs suppress price appreciation in the riskiest zones, while lenders impose stricter underwriting on properties requiring residual market coverage.</p>
         
       
         
-        <p>A community resilience rating of 86.2 suggests that, despite the high hazard exposure, Baldwin County has strong social and institutional capacities to respond to and recover from disasters. High scores in emergency management, community networks, and rebuilding resources help mitigate the long‑term impact of events that trigger the elevated insurance costs. Residents benefit from organized evacuation plans, robust rebuilding programs, and a civic culture that emphasizes preparedness.</p>
-        
-      
-        
-        <p>Bottom line: Baldwin County presents a classic high‑risk, high‑cost environment for homeowners. The insurance premium is a material expense relative to local earnings, especially when paired with expensive housing. However, the area’s strong resilience infrastructure offers a buffer that can ease recovery after a loss. Prospective buyers and current owners should weigh the ongoing financial commitment against the county’s proven ability to bounce back from storms.</p>
+        <p>Community resilience offers a counterweight, scoring 86.2 on FEMA’s index. That reflects strong building code enforcement, active mitigation grant participation, and a mature emergency management apparatus built through repeated storm cycles. For a prospective buyer, the takeaway is practical: budget for total cost of risk, not just the premium quote. Verify wind mitigation credits, confirm flood zone status with an elevation certificate, and ask the agent for a CLUE report on the specific property. The market here prices risk transparently; the surprise comes only when buyers treat insurance as an afterthought.</p>
         
       
     </div>
@@ -249,6 +246,40 @@
     </table>
   </div>
 
+  
+  <!-- 🆕 Risk-Premium Gap: 위험 대비 보험료 균형 -->
+  <div class="card" style="margin-top: 20px;">
+    <h2>⚖️ Risk vs. Premium Balance</h2>
+    
+      <p style="font-size: 1.0em; line-height: 1.7;">
+        <span style="background: #7f8c8d; color: #fff; padding: 3px 10px; border-radius: 12px; font-size: 0.85em; font-weight: 700;">ALIGNED</span>
+        In <strong>Baldwin County</strong>, premiums broadly track the measured risk
+        (gap <strong>+5</strong> percentile points) — no obvious pricing distortion.
+      </p>
+    
+    <div style="margin-top: 14px;">
+      <div style="display: flex; align-items: center; margin-bottom: 8px;">
+        <span style="width: 150px; font-size: 0.85em; color: #555;">Risk percentile</span>
+        <div style="flex: 1; background: #eee; border-radius: 4px; height: 20px;">
+          <div style="width: 97.3%; background: #e67e22; height: 100%; border-radius: 4px;"></div>
+        </div>
+        <span style="width: 45px; text-align: right; font-size: 0.85em;">97</span>
+      </div>
+      <div style="display: flex; align-items: center;">
+        <span style="width: 150px; font-size: 0.85em; color: #555;">Premium percentile</span>
+        <div style="flex: 1; background: #eee; border-radius: 4px; height: 20px;">
+          <div style="width: 92.0%; background: #2c5f8a; height: 100%; border-radius: 4px;"></div>
+        </div>
+        <span style="width: 45px; text-align: right; font-size: 0.85em;">92</span>
+      </div>
+    </div>
+    <p style="font-size: 0.8em; color: #888; margin-top: 12px; margin-bottom: 0;">
+      National percentile ranks across 2624 counties with measured premiums
+      (FEMA NRI × HearthMap). See the <a href="/gap-index.html">Risk-Premium Gap Index</a>.
+    </p>
+  </div>
+  
+
   <!-- 🆕 10년 시계열 차트 -->
   <div class="card" style="margin-top: 20px;">
     <h2>📈 10-Year Trend (2015-2024)</h2>
@@ -302,40 +333,63 @@
     </p>
   </div>
 
-  <!-- 🆕 P1: 자매 사이트 크로스링크 (FIPS 검증) -->
+  
+  <!-- 🆕 2단계: County DNA — 크로스사이트 통합 프로필 (FIPS 조인, 숫자 + 링크) -->
   <div class="card" style="background: #f0f4f8; border-left: 5px solid var(--accent); margin-top: 20px;">
-    <h3>📊 Explore Baldwin County Across Our Network</h3>
+    <h3>🧬 Baldwin County County DNA</h3>
     <p style="font-size: 0.95em; color: #555; margin-bottom: 15px;">
-      See the complete picture for <strong>Baldwin County</strong> —
-      housing prices, mortgage limits, property taxes, living costs, and solar potential.
+      The complete picture for <strong>Baldwin County, AL</strong> —
+      key numbers from six datasets across our network, joined by county FIPS.
     </p>
     
-    <a href="https://housing.dataindp.com/counties/baldwin-county-alabama.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🏘️ Housing Market in Baldwin County →
+    
+    <a href="https://housing.dataindp.com/counties/baldwin-county-alabama.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🏠 Housing — $316,900 median home
+       · 4.02× income
+       · 4.8% rental yield →
     </a>
     
-    <a href="https://mortgage.dataindp.com/counties/baldwin-county-alabama.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🏦 Mortgage in Baldwin County →
+    
+    <a href="https://mortgage.dataindp.com/counties/baldwin-county-alabama.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🏦 Mortgage — FHA 1-unit $541,287
+       · conforming $832,750 →
     </a>
     
-    <a href="https://propertytax.dataindp.com/counties/baldwin-county-alabama.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🏛️ Property Tax in Baldwin County →
+    
+    <a href="https://propertytax.dataindp.com/counties/baldwin-county-alabama.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🏛️ Property Tax — 0.3% effective rate
+       · $960/yr median →
     </a>
     
-    <a href="https://costofliving.dataindp.com/county/01003.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🛒 Cost of Living in Baldwin County →
+    
+    <a href="https://costofliving.dataindp.com/county/01003.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🛒 Cost of Living — RPP 89.1
+       · $84,162 purchasing power
+       · 19.4% rent burden →
     </a>
     
-    <a href="https://solar.dataindp.com/county/01003.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      ☀️ Solar ROI in Baldwin County →
+    
+    <a href="https://solar.dataindp.com/county/01003.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      ☀️ Solar — 9.8-yr payback
+       · 189% 25-yr ROI
+       · $1,136/yr savings →
     </a>
     
+    
+    <a href="/gap-index.html" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🛡️ Insurance (this site) — $3,007 avg premium
+       · FEMA risk 97.7/100
+      
+        · ⚖️ +5.3pp aligned
+       →
+    </a>
+    
+    <p style="font-size: 0.78em; color: #888; margin-top: 12px; margin-bottom: 0;">
+      Data as of 2026-12-22 · county FIPS 01003 ·
+      Census ACS, FHFA, BEA, NREL, county assessors, FEMA NRI. See <a href="/methodology.html">methodology</a>.
+    </p>
   </div>
+  
 
   <!-- 🆕 P1: 유사 위험 프로필 카운티 (내부링크) -->
   <div class="card" style="margin-top: 20px;">

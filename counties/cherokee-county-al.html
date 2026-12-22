@@ -50,6 +50,7 @@
       <a href="/calculator.html">Calculator</a> <!-- 🆕 추가 -->
       <a href="/correlations.html">Correlation Map</a> <!-- 🆕 추가 -->
       <a href="/tax-vs-insurance.html">Insurance vs Tax</a> <!-- 🆕 -->
+      <a href="/gap-index.html">Risk-Premium Gap</a> <!-- 🆕 시그니처 지수 -->
       <a href="/rankings.html">Rankings</a>
       <a href="/rate-filings.html">Rate Filings</a>
       <a href="/underinsurance/index.html">Insurance Guide</a>
@@ -115,15 +116,15 @@
     <div style="font-size: 1.05em; line-height: 1.8; color: #333;">
       
         
-        <p>Cherokee County’s FEMA risk score of roughly 42 places it in the mid‑range of natural‑hazard exposure, suggesting a moderate likelihood of flood, wind or severe storm events relative to other U.S. jurisdictions. The climate safety score of 57.8 reinforces that view: the county experiences a blend of temperate weather and occasional severe weather episodes, but not the extreme frequency seen in high‑risk coastal or tornado corridors. Those physical realities translate directly into the average homeowner’s insurance bill of $2,208 per year. When the underlying exposure is neither low nor extreme, insurers price policies to cover the expected loss frequency and severity while still maintaining a margin that reflects the uncertainty inherent in mid‑range risk areas. Consequently, the premium sits above the national average for low‑risk markets yet remains below the steepest rates seen in high‑risk zones.</p>
+        <p>Cherokee County’s insurance affordability score of 22.0 out of 100 is the single most decisive figure here, signaling that the average annual premium of $2,208 consumes a disproportionate share of local household budgets. With a price-to-income ratio of 3.34, housing costs already stretch buyers thin, and the insurance burden effectively adds another monthly obligation that many markets would classify as a second mortgage payment. The housing affordability score of 34.5 reflects this squeeze; when premiums run this hot relative to income, the total cost of ownership often disqualifies buyers who technically qualify for the loan itself.</p>
         
       
         
-        <p>The insurance affordability score of 22 signals a relatively heavy cost burden for residents. With a price‑to‑income ratio of 3.34, typical household earnings are modest compared with housing costs, and an annual premium approaching $2,200 represents a noticeable slice of discretionary income. When housing affordability is already strained—reflected in a score of 34.5—adding a sizable insurance expense can tighten budgets further, especially for first‑time buyers or retirees on fixed incomes. The community resilience score of 13.6 is low, indicating limited local capacity to bounce back quickly after a disaster. Factors such as fewer emergency resources, limited mitigation programs, and a smaller tax base contribute to this vulnerability, meaning recovery could be slower and more costly for individual homeowners.</p>
+        <p>The physical risk profile explains the pricing pressure. A FEMA risk score of 42.06 — well above the national median — drives the climate safety score down to 57.8, confirming that wind, hail, and flood exposure are real and recurring underwriting factors rather than theoretical concerns. Carriers are pricing to that loss history, and the community resilience score of 13.6 suggests the local infrastructure and emergency capacity lag behind the hazard level. That gap between risk and readiness tends to widen after major events, slowing claims resolution and keeping upward pressure on renewals.</p>
         
       
         
-        <p>Overall, Cherokee County presents a mixed risk profile: moderate exposure to natural hazards drives insurance costs that are significant relative to local earnings, while the combination of tight housing affordability and low community resilience suggests that residents may face financial strain in the event of a loss. Prospective occupants should weigh the steady premium against their overall budget and consider the county’s limited recovery infrastructure when evaluating long‑term housing stability.</p>
+        <p>For a prospective buyer, the math is straightforward: the sticker price of the home tells only half the story. The combined weight of a 3.34 price-to-income ratio and a $2,208 annual premium pushes the true carrying cost into territory that demands a larger down payment or higher income than the median supports. Current owners should treat that premium as a variable expense likely to outpace wage growth, and budget accordingly for deductibles that often accompany high-risk wind policies.</p>
         
       
     </div>
@@ -245,6 +246,41 @@
     </table>
   </div>
 
+  
+  <!-- 🆕 Risk-Premium Gap: 위험 대비 보험료 균형 -->
+  <div class="card" style="margin-top: 20px;">
+    <h2>⚖️ Risk vs. Premium Balance</h2>
+    
+      <p style="font-size: 1.0em; line-height: 1.7;">
+        <span style="background: #2c5f8a; color: #fff; padding: 3px 10px; border-radius: 12px; font-size: 0.85em; font-weight: 700;">OVERPRICED PREMIUM</span>
+        In <strong>Cherokee County</strong>, premiums are far higher than the measured risk justifies
+        (gap <strong style="color: #2c5f8a;">-26</strong> percentile points). Competition is often thin in markets like this —
+        <strong>comparing multiple carriers</strong> may reveal significant savings.
+      </p>
+    
+    <div style="margin-top: 14px;">
+      <div style="display: flex; align-items: center; margin-bottom: 8px;">
+        <span style="width: 150px; font-size: 0.85em; color: #555;">Risk percentile</span>
+        <div style="flex: 1; background: #eee; border-radius: 4px; height: 20px;">
+          <div style="width: 33.7%; background: #e67e22; height: 100%; border-radius: 4px;"></div>
+        </div>
+        <span style="width: 45px; text-align: right; font-size: 0.85em;">34</span>
+      </div>
+      <div style="display: flex; align-items: center;">
+        <span style="width: 150px; font-size: 0.85em; color: #555;">Premium percentile</span>
+        <div style="flex: 1; background: #eee; border-radius: 4px; height: 20px;">
+          <div style="width: 59.2%; background: #2c5f8a; height: 100%; border-radius: 4px;"></div>
+        </div>
+        <span style="width: 45px; text-align: right; font-size: 0.85em;">59</span>
+      </div>
+    </div>
+    <p style="font-size: 0.8em; color: #888; margin-top: 12px; margin-bottom: 0;">
+      National percentile ranks across 2624 counties with measured premiums
+      (FEMA NRI × HearthMap). See the <a href="/gap-index.html">Risk-Premium Gap Index</a>.
+    </p>
+  </div>
+  
+
   <!-- 🆕 10년 시계열 차트 -->
   <div class="card" style="margin-top: 20px;">
     <h2>📈 10-Year Trend (2015-2024)</h2>
@@ -298,40 +334,63 @@
     </p>
   </div>
 
-  <!-- 🆕 P1: 자매 사이트 크로스링크 (FIPS 검증) -->
+  
+  <!-- 🆕 2단계: County DNA — 크로스사이트 통합 프로필 (FIPS 조인, 숫자 + 링크) -->
   <div class="card" style="background: #f0f4f8; border-left: 5px solid var(--accent); margin-top: 20px;">
-    <h3>📊 Explore Cherokee County Across Our Network</h3>
+    <h3>🧬 Cherokee County County DNA</h3>
     <p style="font-size: 0.95em; color: #555; margin-bottom: 15px;">
-      See the complete picture for <strong>Cherokee County</strong> —
-      housing prices, mortgage limits, property taxes, living costs, and solar potential.
+      The complete picture for <strong>Cherokee County, AL</strong> —
+      key numbers from six datasets across our network, joined by county FIPS.
     </p>
     
-    <a href="https://housing.dataindp.com/counties/cherokee-county-alabama.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🏘️ Housing Market in Cherokee County →
+    
+    <a href="https://housing.dataindp.com/counties/cherokee-county-alabama.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🏠 Housing — $179,700 median home
+       · 3.34× income
+       · 5.1% rental yield →
     </a>
     
-    <a href="https://mortgage.dataindp.com/counties/cherokee-county-alabama.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🏦 Mortgage in Cherokee County →
+    
+    <a href="https://mortgage.dataindp.com/counties/cherokee-county-alabama.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🏦 Mortgage — FHA 1-unit $541,287
+       · conforming $832,750 →
     </a>
     
-    <a href="https://propertytax.dataindp.com/counties/cherokee-county-alabama.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🏛️ Property Tax in Cherokee County →
+    
+    <a href="https://propertytax.dataindp.com/counties/cherokee-county-alabama.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🏛️ Property Tax — 0.38% effective rate
+       · $688/yr median →
     </a>
     
-    <a href="https://costofliving.dataindp.com/county/01019.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🛒 Cost of Living in Cherokee County →
+    
+    <a href="https://costofliving.dataindp.com/county/01019.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🛒 Cost of Living — RPP 89.1
+       · $56,956 purchasing power
+       · 17.7% rent burden →
     </a>
     
-    <a href="https://solar.dataindp.com/county/01019.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      ☀️ Solar ROI in Cherokee County →
+    
+    <a href="https://solar.dataindp.com/county/01019.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      ☀️ Solar — 10.6-yr payback
+       · 165% 25-yr ROI
+       · $1,046/yr savings →
     </a>
     
+    
+    <a href="/gap-index.html" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🛡️ Insurance (this site) — $2,208 avg premium
+       · FEMA risk 42.1/100
+      
+        · ⚖️ -25.5pp overpriced
+       →
+    </a>
+    
+    <p style="font-size: 0.78em; color: #888; margin-top: 12px; margin-bottom: 0;">
+      Data as of 2026-12-22 · county FIPS 01019 ·
+      Census ACS, FHFA, BEA, NREL, county assessors, FEMA NRI. See <a href="/methodology.html">methodology</a>.
+    </p>
   </div>
+  
 
   <!-- 🆕 P1: 유사 위험 프로필 카운티 (내부링크) -->
   <div class="card" style="margin-top: 20px;">

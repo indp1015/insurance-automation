@@ -50,6 +50,7 @@
       <a href="/calculator.html">Calculator</a> <!-- 🆕 추가 -->
       <a href="/correlations.html">Correlation Map</a> <!-- 🆕 추가 -->
       <a href="/tax-vs-insurance.html">Insurance vs Tax</a> <!-- 🆕 -->
+      <a href="/gap-index.html">Risk-Premium Gap</a> <!-- 🆕 시그니처 지수 -->
       <a href="/rankings.html">Rankings</a>
       <a href="/rate-filings.html">Rate Filings</a>
       <a href="/underinsurance/index.html">Insurance Guide</a>
@@ -115,19 +116,15 @@
     <div style="font-size: 1.05em; line-height: 1.8; color: #333;">
       
         
-        <p>Butler County’s FEMA risk score of roughly 54 places it in the mid‑range of hazard exposure, indicating a moderate likelihood of flood, wind, or tornado events compared with other U.S. jurisdictions. The climate safety score of 45.8 reinforces that view: the county experiences enough severe weather to keep risk appreciable, yet it is not among the most vulnerable regions. Those two metrics help explain why the average homeowner pays about $2,025 annually for insurance. The premium reflects the insurer’s need to price in the probability of claim‑generating events, even though the county’s overall risk is not extreme. In practice, the cost sits above the national average for low‑risk areas but remains modest relative to higher‑risk coastal markets.</p>
+        <p>Butler County’s FEMA risk score of 54.1 signals a moderate-to-elevated hazard baseline that carriers are actively pricing into the market, yet the average annual premium sits at $2,025 — a figure that looks manageable in isolation until measured against local earning power. That disconnect drives the county’s insurance affordability score down to 14.8 out of 100, placing it among the more stressed markets in the region. The climate safety score of 45.8 reinforces the physical reality: wind, hail, and flood exposure are frequent enough to keep loss ratios elevated, which in turn prevents carriers from offering meaningful rate relief even as the broader market hardens.</p>
         
       
         
-        <p>The insurance affordability score of 14.8 signals a tight budget squeeze. When the median household income is considered alongside a price‑to‑income ratio of 2.23, the $2,025 premium consumes a noticeable slice of disposable earnings. For many residents, especially those on fixed or lower incomes, that expense can feel burdensome. Housing affordability, however, is a bright spot: an 82.0 score suggests that homes are relatively inexpensive to purchase, easing the overall cost of living. The lower housing price can offset the insurance outlay, but the disparity means that insurance still represents a disproportionate line item for households already stretching to meet mortgage or rent obligations.</p>
+        <p>The burden becomes clearer when the premium is weighed against the housing affordability picture. A price-to-income ratio of 2.23 suggests homes themselves are relatively attainable, and the housing affordability score of 82.0 confirms that purchase prices are not the primary friction point. However, the insurance cost consumes a disproportionate share of the monthly payment, effectively eroding the advantage of a low acquisition cost. For a household earning the area median, that $2,025 premium represents a non-trivial slice of disposable income, and the community resilience score of 39.7 indicates limited local capacity to absorb shocks or advocate for mitigation investments that might lower rates over time.</p>
         
       
         
-        <p>A community resilience score of 39.7 points to limited capacity for rapid recovery after a disaster. The figure implies fewer resources such as emergency services, community shelters, or organized mitigation programs. Residents may rely more heavily on individual preparedness and external aid, which can lengthen the post‑event rebuilding timeline. </p>
-        
-      
-        
-        <p>Bottom line: Butler County offers affordable housing but carries moderate natural‑hazard exposure, reflected in insurance premiums that are sizable relative to local incomes. The modest resilience rating suggests that recovery could be slower after a severe event. Prospective buyers and current owners should factor the insurance cost and the county’s disaster‑response capacity into their overall risk assessment, balancing the low home prices against the ongoing expense and potential recovery challenges.</p>
+        <p>The practical takeaway is that buyers and owners in Butler County are navigating a market where the asset is affordable but the protection is not. Carrier appetite remains constrained by the FEMA risk profile, and without significant mitigation upgrades or a shift in reinsurance capacity, premium pressure is likely to persist. Anyone evaluating a property here should model the total cost of ownership — mortgage, taxes, and insurance — against their cash flow, recognizing that the insurance line item carries more weight than the purchase price might suggest.</p>
         
       
     </div>
@@ -249,6 +246,40 @@
     </table>
   </div>
 
+  
+  <!-- 🆕 Risk-Premium Gap: 위험 대비 보험료 균형 -->
+  <div class="card" style="margin-top: 20px;">
+    <h2>⚖️ Risk vs. Premium Balance</h2>
+    
+      <p style="font-size: 1.0em; line-height: 1.7;">
+        <span style="background: #7f8c8d; color: #fff; padding: 3px 10px; border-radius: 12px; font-size: 0.85em; font-weight: 700;">ALIGNED</span>
+        In <strong>Butler County</strong>, premiums broadly track the measured risk
+        (gap <strong>+2</strong> percentile points) — no obvious pricing distortion.
+      </p>
+    
+    <div style="margin-top: 14px;">
+      <div style="display: flex; align-items: center; margin-bottom: 8px;">
+        <span style="width: 150px; font-size: 0.85em; color: #555;">Risk percentile</span>
+        <div style="flex: 1; background: #eee; border-radius: 4px; height: 20px;">
+          <div style="width: 46.7%; background: #e67e22; height: 100%; border-radius: 4px;"></div>
+        </div>
+        <span style="width: 45px; text-align: right; font-size: 0.85em;">47</span>
+      </div>
+      <div style="display: flex; align-items: center;">
+        <span style="width: 150px; font-size: 0.85em; color: #555;">Premium percentile</span>
+        <div style="flex: 1; background: #eee; border-radius: 4px; height: 20px;">
+          <div style="width: 44.3%; background: #2c5f8a; height: 100%; border-radius: 4px;"></div>
+        </div>
+        <span style="width: 45px; text-align: right; font-size: 0.85em;">44</span>
+      </div>
+    </div>
+    <p style="font-size: 0.8em; color: #888; margin-top: 12px; margin-bottom: 0;">
+      National percentile ranks across 2624 counties with measured premiums
+      (FEMA NRI × HearthMap). See the <a href="/gap-index.html">Risk-Premium Gap Index</a>.
+    </p>
+  </div>
+  
+
   <!-- 🆕 10년 시계열 차트 -->
   <div class="card" style="margin-top: 20px;">
     <h2>📈 10-Year Trend (2015-2024)</h2>
@@ -302,40 +333,63 @@
     </p>
   </div>
 
-  <!-- 🆕 P1: 자매 사이트 크로스링크 (FIPS 검증) -->
+  
+  <!-- 🆕 2단계: County DNA — 크로스사이트 통합 프로필 (FIPS 조인, 숫자 + 링크) -->
   <div class="card" style="background: #f0f4f8; border-left: 5px solid var(--accent); margin-top: 20px;">
-    <h3>📊 Explore Butler County Across Our Network</h3>
+    <h3>🧬 Butler County County DNA</h3>
     <p style="font-size: 0.95em; color: #555; margin-bottom: 15px;">
-      See the complete picture for <strong>Butler County</strong> —
-      housing prices, mortgage limits, property taxes, living costs, and solar potential.
+      The complete picture for <strong>Butler County, AL</strong> —
+      key numbers from six datasets across our network, joined by county FIPS.
     </p>
     
-    <a href="https://housing.dataindp.com/counties/butler-county-alabama.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🏘️ Housing Market in Butler County →
+    
+    <a href="https://housing.dataindp.com/counties/butler-county-alabama.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🏠 Housing — $99,800 median home
+       · 2.23× income
+       · 8.7% rental yield →
     </a>
     
-    <a href="https://mortgage.dataindp.com/counties/butler-county-alabama.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🏦 Mortgage in Butler County →
+    
+    <a href="https://mortgage.dataindp.com/counties/butler-county-alabama.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🏦 Mortgage — FHA 1-unit $541,287
+       · conforming $832,750 →
     </a>
     
-    <a href="https://propertytax.dataindp.com/counties/butler-county-alabama.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🏛️ Property Tax in Butler County →
+    
+    <a href="https://propertytax.dataindp.com/counties/butler-county-alabama.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🏛️ Property Tax — 0.36% effective rate
+       · $362/yr median →
     </a>
     
-    <a href="https://costofliving.dataindp.com/county/01013.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🛒 Cost of Living in Butler County →
+    
+    <a href="https://costofliving.dataindp.com/county/01013.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🛒 Cost of Living — RPP 89.1
+       · $50,351 purchasing power
+       · 19.3% rent burden →
     </a>
     
-    <a href="https://solar.dataindp.com/county/01013.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      ☀️ Solar ROI in Butler County →
+    
+    <a href="https://solar.dataindp.com/county/01013.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      ☀️ Solar — 10.1-yr payback
+       · 180% 25-yr ROI
+       · $1,102/yr savings →
     </a>
     
+    
+    <a href="/gap-index.html" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🛡️ Insurance (this site) — $2,025 avg premium
+       · FEMA risk 54.1/100
+      
+        · ⚖️ +2.4pp aligned
+       →
+    </a>
+    
+    <p style="font-size: 0.78em; color: #888; margin-top: 12px; margin-bottom: 0;">
+      Data as of 2026-12-22 · county FIPS 01013 ·
+      Census ACS, FHFA, BEA, NREL, county assessors, FEMA NRI. See <a href="/methodology.html">methodology</a>.
+    </p>
   </div>
+  
 
   <!-- 🆕 P1: 유사 위험 프로필 카운티 (내부링크) -->
   <div class="card" style="margin-top: 20px;">

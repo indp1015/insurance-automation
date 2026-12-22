@@ -50,6 +50,7 @@
       <a href="/calculator.html">Calculator</a> <!-- 🆕 추가 -->
       <a href="/correlations.html">Correlation Map</a> <!-- 🆕 추가 -->
       <a href="/tax-vs-insurance.html">Insurance vs Tax</a> <!-- 🆕 -->
+      <a href="/gap-index.html">Risk-Premium Gap</a> <!-- 🆕 시그니처 지수 -->
       <a href="/rankings.html">Rankings</a>
       <a href="/rate-filings.html">Rate Filings</a>
       <a href="/underinsurance/index.html">Insurance Guide</a>
@@ -115,19 +116,15 @@
     <div style="font-size: 1.05em; line-height: 1.8; color: #333;">
       
         
-        <p>Barbour County’s FEMA risk score of 56.2 places it in the moderate‑to‑high bracket for natural‑hazard exposure, while the climate safety score of 43.7 signals a relatively low level of protection against weather‑related events such as severe thunderstorms, flooding, and tornadoes that are common in central Alabama. Those two metrics together explain why the average homeowner pays roughly $2,085 a year for insurance. The premium reflects not only the probability of a claim but also the cost of rebuilding in an area where mitigation measures are limited. Compared with counties that score higher on climate safety, Barbour’s insurers must price policies more conservatively to cover potential losses, which pushes the annual cost upward.</p>
+        <p>The average annual homeowners insurance bill of $2,085 sits squarely on a FEMA risk rating of 56.2, indicating a moderate to high exposure to federally identified hazards such as severe storms, flooding, or tornadoes. That exposure is echoed by a climate safety score of 43.7, suggesting that weather‑related threats are more pronounced than in many neighboring jurisdictions. Together, these two metrics drive the premium upward; insurers price policies to reflect the probability and potential severity of loss, and the combination of FEMA‑listed perils and a sub‑par climate safety rating makes the $2,085 figure a realistic reflection of the underlying risk environment.</p>
         
       
         
-        <p>The insurance affordability score of 14.8 underscores that the premium represents a noticeable portion of local disposable income. With a price‑to‑income ratio of 2.45, households are already allocating a sizable share of earnings to housing costs; adding a $2,085 insurance bill can strain budgets, especially for renters or lower‑wage earners. Yet the housing affordability score of 72.8 suggests that home prices themselves are relatively accessible, which may offset the insurance burden for some buyers. In practice, residents who can secure modest mortgages will still need to factor the insurance expense into their monthly outlay, as it can represent 5‑8 % of a typical household’s net income.</p>
+        <p>Affordability, however, is a mixed picture. An insurance affordability score of 14.8 places Barbour County near the bottom of the national spectrum, meaning the cost of coverage consumes a sizable slice of household budgets. With a price‑to‑income ratio of 2.45, local earnings are modest relative to home values, and the $2,085 premium can represent roughly 5‑6 % of median household income, a non‑trivial burden. Housing affordability remains relatively strong at 72.8, indicating that buying a home is still within reach for many residents, but the insurance expense erodes some of that advantage, especially for lower‑income families who may already feel pressure from the modest community resilience score of 6.3. That resilience figure points to limited local capacity—whether through infrastructure, emergency services, or community preparedness—to bounce back quickly after a disaster, potentially lengthening recovery times and inflating out‑of‑pocket costs.</p>
         
       
         
-        <p>A community resilience score of 6.3 paints a picture of limited collective capacity to bounce back after a disaster. Low scores often correlate with fewer emergency services, limited public‑private partnerships, and a smaller tax base for recovery projects. Consequently, residents may experience longer restoration timelines and greater reliance on state or federal assistance when severe events occur.</p>
-        
-      
-        
-        <p>Bottom line: Barbour County offers affordable housing but carries a moderate hazard profile that drives insurance costs higher than the local income picture comfortably supports. Prospective occupants should budget for a premium that could meaningfully affect cash flow and recognize that community resources for post‑event recovery are modest. Understanding these dynamics helps set realistic expectations about total housing expenses and the likely pace of disaster recovery.</p>
+        <p>Bottom line: Barbour County offers reasonably priced homes, yet the insurance landscape is shaped by notable hazard exposure and a climate profile that keeps premiums elevated. Prospective buyers and current owners should factor the $2,085 yearly cost into their budgeting, recognizing that it represents a meaningful share of disposable income in a market where overall financial resilience is low. Understanding these dynamics helps set realistic expectations about total housing costs and the likely financial impact of an adverse weather event.</p>
         
       
     </div>
@@ -249,6 +246,40 @@
     </table>
   </div>
 
+  
+  <!-- 🆕 Risk-Premium Gap: 위험 대비 보험료 균형 -->
+  <div class="card" style="margin-top: 20px;">
+    <h2>⚖️ Risk vs. Premium Balance</h2>
+    
+      <p style="font-size: 1.0em; line-height: 1.7;">
+        <span style="background: #7f8c8d; color: #fff; padding: 3px 10px; border-radius: 12px; font-size: 0.85em; font-weight: 700;">ALIGNED</span>
+        In <strong>Barbour County</strong>, premiums broadly track the measured risk
+        (gap <strong>-0</strong> percentile points) — no obvious pricing distortion.
+      </p>
+    
+    <div style="margin-top: 14px;">
+      <div style="display: flex; align-items: center; margin-bottom: 8px;">
+        <span style="width: 150px; font-size: 0.85em; color: #555;">Risk percentile</span>
+        <div style="flex: 1; background: #eee; border-radius: 4px; height: 20px;">
+          <div style="width: 49.0%; background: #e67e22; height: 100%; border-radius: 4px;"></div>
+        </div>
+        <span style="width: 45px; text-align: right; font-size: 0.85em;">49</span>
+      </div>
+      <div style="display: flex; align-items: center;">
+        <span style="width: 150px; font-size: 0.85em; color: #555;">Premium percentile</span>
+        <div style="flex: 1; background: #eee; border-radius: 4px; height: 20px;">
+          <div style="width: 49.3%; background: #2c5f8a; height: 100%; border-radius: 4px;"></div>
+        </div>
+        <span style="width: 45px; text-align: right; font-size: 0.85em;">49</span>
+      </div>
+    </div>
+    <p style="font-size: 0.8em; color: #888; margin-top: 12px; margin-bottom: 0;">
+      National percentile ranks across 2624 counties with measured premiums
+      (FEMA NRI × HearthMap). See the <a href="/gap-index.html">Risk-Premium Gap Index</a>.
+    </p>
+  </div>
+  
+
   <!-- 🆕 10년 시계열 차트 -->
   <div class="card" style="margin-top: 20px;">
     <h2>📈 10-Year Trend (2015-2024)</h2>
@@ -302,40 +333,63 @@
     </p>
   </div>
 
-  <!-- 🆕 P1: 자매 사이트 크로스링크 (FIPS 검증) -->
+  
+  <!-- 🆕 2단계: County DNA — 크로스사이트 통합 프로필 (FIPS 조인, 숫자 + 링크) -->
   <div class="card" style="background: #f0f4f8; border-left: 5px solid var(--accent); margin-top: 20px;">
-    <h3>📊 Explore Barbour County Across Our Network</h3>
+    <h3>🧬 Barbour County County DNA</h3>
     <p style="font-size: 0.95em; color: #555; margin-bottom: 15px;">
-      See the complete picture for <strong>Barbour County</strong> —
-      housing prices, mortgage limits, property taxes, living costs, and solar potential.
+      The complete picture for <strong>Barbour County, AL</strong> —
+      key numbers from six datasets across our network, joined by county FIPS.
     </p>
     
-    <a href="https://housing.dataindp.com/counties/barbour-county-alabama.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🏘️ Housing Market in Barbour County →
+    
+    <a href="https://housing.dataindp.com/counties/barbour-county-alabama.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🏠 Housing — $112,900 median home
+       · 2.45× income
+       · 7.3% rental yield →
     </a>
     
-    <a href="https://mortgage.dataindp.com/counties/barbour-county-alabama.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🏦 Mortgage in Barbour County →
+    
+    <a href="https://mortgage.dataindp.com/counties/barbour-county-alabama.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🏦 Mortgage — FHA 1-unit $541,287
+       · conforming $832,750 →
     </a>
     
-    <a href="https://propertytax.dataindp.com/counties/barbour-county-alabama.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🏛️ Property Tax in Barbour County →
+    
+    <a href="https://propertytax.dataindp.com/counties/barbour-county-alabama.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🏛️ Property Tax — 0.41% effective rate
+       · $462/yr median →
     </a>
     
-    <a href="https://costofliving.dataindp.com/county/01005.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🛒 Cost of Living in Barbour County →
+    
+    <a href="https://costofliving.dataindp.com/county/01005.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🛒 Cost of Living — RPP 89.1
+       · $49,688 purchasing power
+       · 17.4% rent burden →
     </a>
     
-    <a href="https://solar.dataindp.com/county/01005.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      ☀️ Solar ROI in Barbour County →
+    
+    <a href="https://solar.dataindp.com/county/01005.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      ☀️ Solar — 10.1-yr payback
+       · 182% 25-yr ROI
+       · $1,109/yr savings →
     </a>
     
+    
+    <a href="/gap-index.html" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🛡️ Insurance (this site) — $2,085 avg premium
+       · FEMA risk 56.2/100
+      
+        · ⚖️ -0.3pp aligned
+       →
+    </a>
+    
+    <p style="font-size: 0.78em; color: #888; margin-top: 12px; margin-bottom: 0;">
+      Data as of 2026-12-22 · county FIPS 01005 ·
+      Census ACS, FHFA, BEA, NREL, county assessors, FEMA NRI. See <a href="/methodology.html">methodology</a>.
+    </p>
   </div>
+  
 
   <!-- 🆕 P1: 유사 위험 프로필 카운티 (내부링크) -->
   <div class="card" style="margin-top: 20px;">

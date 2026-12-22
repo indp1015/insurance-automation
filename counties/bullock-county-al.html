@@ -50,6 +50,7 @@
       <a href="/calculator.html">Calculator</a> <!-- 🆕 추가 -->
       <a href="/correlations.html">Correlation Map</a> <!-- 🆕 추가 -->
       <a href="/tax-vs-insurance.html">Insurance vs Tax</a> <!-- 🆕 -->
+      <a href="/gap-index.html">Risk-Premium Gap</a> <!-- 🆕 시그니처 지수 -->
       <a href="/rankings.html">Rankings</a>
       <a href="/rate-filings.html">Rate Filings</a>
       <a href="/underinsurance/index.html">Insurance Guide</a>
@@ -115,19 +116,15 @@
     <div style="font-size: 1.05em; line-height: 1.8; color: #333;">
       
         
-        <p>Bullock County’s FEMA risk score of roughly 32 points places it in the lower‑mid tier of exposure to federally identified hazards. Flood zones, tornado corridors and occasional severe thunderstorms drive that rating, but the climate safety score of 67.5 suggests the county is not among the most climate‑vulnerable areas in the state. The modest risk profile translates into an average annual homeowners insurance premium of $2,509. While the premium is higher than the national median, it reflects the need to cover flood and wind perils that, although not extreme, are present enough to keep insurers cautious.</p>
+        <p>Bullock County carries a FEMA risk score of 32.5 out of 100, a figure that signals elevated physical exposure relative to much of the country and drives the climate safety score down to 67.5. That baseline risk translates directly into an average annual homeowners premium of $2,509, a cost that sits uncomfortably high for a region where the median home sells for just 2.61 times the local median income. While the purchase price looks manageable on paper, the insurance affordability score of 0.5 out of 100 reveals the true strain: the ongoing cost of transferring that climate risk to a carrier consumes a disproportionate share of household budgets, effectively eroding the apparent bargain of the housing market.</p>
         
       
         
-        <p>The insurance affordability score of 0.5 out of 100 signals a severe cost burden for residents. With a price‑to‑income ratio of 2.61, household earnings are modest, and a $2,509 yearly premium can consume a noticeable slice of disposable income. When housing affordability is considered—an index of 65.8, indicating relatively affordable home prices—the insurance expense becomes a more pronounced component of total housing cost. For many families, the premium may rival or exceed the proportion they would allocate to other essential expenses, tightening budgets despite low property prices.</p>
+        <p>The affordability calculus shifts sharply when the premium is weighed against local earning power. A price-to-income ratio of 2.61 suggests the mortgage itself is within reach, but the insurance burden introduces a recurring fixed cost that behaves like a second, non-amortizing mortgage payment. With a community resilience score of only 18.0 out of 100, the county’s capacity to absorb and recover from a major wind or flood event is limited, a structural weakness that insurers price into every policy. Low resilience often correlates with slower claims resolution and longer displacement periods, adding hidden financial risk that never appears on a premium notice.</p>
         
       
         
-        <p>A community resilience score of 18 points paints a picture of limited capacity to bounce back after a disaster. Low scores typically correlate with fewer resources for emergency response, limited local government funding, and a smaller pool of private mitigation initiatives. Consequently, residents may experience longer recovery times and greater reliance on external assistance when severe weather strikes.</p>
-        
-      
-        
-        <p>For anyone weighing a move to or staying in Bullock County, the data suggest that while homes are relatively affordable, insurance costs are disproportionately high relative to local incomes, and the community’s ability to recover from a disaster is modest. Prospective residents should factor the insurance expense and potential recovery challenges into their overall cost‑of‑living calculations, recognizing that the low hazard rating does not fully offset the financial strain imposed by premiums.</p>
+        <p>For a prospective buyer, the takeaway is straightforward: the sticker price of the home is only the entry fee. The real cost of ownership in Bullock County is anchored by a $2,509 annual premium that the market has deemed barely affordable, backed by a FEMA risk profile of 32.5 and a resilience floor of 18.0. Any ownership plan needs to stress-test cash flow against that premium trajectory and factor in the very real possibility that the next renewal brings another double-digit increase.</p>
         
       
     </div>
@@ -249,6 +246,41 @@
     </table>
   </div>
 
+  
+  <!-- 🆕 Risk-Premium Gap: 위험 대비 보험료 균형 -->
+  <div class="card" style="margin-top: 20px;">
+    <h2>⚖️ Risk vs. Premium Balance</h2>
+    
+      <p style="font-size: 1.0em; line-height: 1.7;">
+        <span style="background: #2c5f8a; color: #fff; padding: 3px 10px; border-radius: 12px; font-size: 0.85em; font-weight: 700;">OVERPRICED PREMIUM</span>
+        In <strong>Bullock County</strong>, premiums are far higher than the measured risk justifies
+        (gap <strong style="color: #2c5f8a;">-53</strong> percentile points). Competition is often thin in markets like this —
+        <strong>comparing multiple carriers</strong> may reveal significant savings.
+      </p>
+    
+    <div style="margin-top: 14px;">
+      <div style="display: flex; align-items: center; margin-bottom: 8px;">
+        <span style="width: 150px; font-size: 0.85em; color: #555;">Risk percentile</span>
+        <div style="flex: 1; background: #eee; border-radius: 4px; height: 20px;">
+          <div style="width: 24.3%; background: #e67e22; height: 100%; border-radius: 4px;"></div>
+        </div>
+        <span style="width: 45px; text-align: right; font-size: 0.85em;">24</span>
+      </div>
+      <div style="display: flex; align-items: center;">
+        <span style="width: 150px; font-size: 0.85em; color: #555;">Premium percentile</span>
+        <div style="flex: 1; background: #eee; border-radius: 4px; height: 20px;">
+          <div style="width: 77.7%; background: #2c5f8a; height: 100%; border-radius: 4px;"></div>
+        </div>
+        <span style="width: 45px; text-align: right; font-size: 0.85em;">78</span>
+      </div>
+    </div>
+    <p style="font-size: 0.8em; color: #888; margin-top: 12px; margin-bottom: 0;">
+      National percentile ranks across 2624 counties with measured premiums
+      (FEMA NRI × HearthMap). See the <a href="/gap-index.html">Risk-Premium Gap Index</a>.
+    </p>
+  </div>
+  
+
   <!-- 🆕 10년 시계열 차트 -->
   <div class="card" style="margin-top: 20px;">
     <h2>📈 10-Year Trend (2015-2024)</h2>
@@ -302,40 +334,63 @@
     </p>
   </div>
 
-  <!-- 🆕 P1: 자매 사이트 크로스링크 (FIPS 검증) -->
+  
+  <!-- 🆕 2단계: County DNA — 크로스사이트 통합 프로필 (FIPS 조인, 숫자 + 링크) -->
   <div class="card" style="background: #f0f4f8; border-left: 5px solid var(--accent); margin-top: 20px;">
-    <h3>📊 Explore Bullock County Across Our Network</h3>
+    <h3>🧬 Bullock County County DNA</h3>
     <p style="font-size: 0.95em; color: #555; margin-bottom: 15px;">
-      See the complete picture for <strong>Bullock County</strong> —
-      housing prices, mortgage limits, property taxes, living costs, and solar potential.
+      The complete picture for <strong>Bullock County, AL</strong> —
+      key numbers from six datasets across our network, joined by county FIPS.
     </p>
     
-    <a href="https://housing.dataindp.com/counties/bullock-county-alabama.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🏘️ Housing Market in Bullock County →
+    
+    <a href="https://housing.dataindp.com/counties/bullock-county-alabama.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🏠 Housing — $81,700 median home
+       · 2.61× income
+       · 8.2% rental yield →
     </a>
     
-    <a href="https://mortgage.dataindp.com/counties/bullock-county-alabama.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🏦 Mortgage in Bullock County →
+    
+    <a href="https://mortgage.dataindp.com/counties/bullock-county-alabama.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🏦 Mortgage — FHA 1-unit $541,287
+       · conforming $832,750 →
     </a>
     
-    <a href="https://propertytax.dataindp.com/counties/bullock-county-alabama.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🏛️ Property Tax in Bullock County →
+    
+    <a href="https://propertytax.dataindp.com/counties/bullock-county-alabama.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🏛️ Property Tax — 0.41% effective rate
+       · $332/yr median →
     </a>
     
-    <a href="https://costofliving.dataindp.com/county/01011.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🛒 Cost of Living in Bullock County →
+    
+    <a href="https://costofliving.dataindp.com/county/01011.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🛒 Cost of Living — RPP 89.1
+       · $41,198 purchasing power
+       · 20.7% rent burden →
     </a>
     
-    <a href="https://solar.dataindp.com/county/01011.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      ☀️ Solar ROI in Bullock County →
+    
+    <a href="https://solar.dataindp.com/county/01011.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      ☀️ Solar — 10.0-yr payback
+       · 183% 25-yr ROI
+       · $1,115/yr savings →
     </a>
     
+    
+    <a href="/gap-index.html" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🛡️ Insurance (this site) — $2,509 avg premium
+       · FEMA risk 32.5/100
+      
+        · ⚖️ -53.4pp overpriced
+       →
+    </a>
+    
+    <p style="font-size: 0.78em; color: #888; margin-top: 12px; margin-bottom: 0;">
+      Data as of 2026-12-22 · county FIPS 01011 ·
+      Census ACS, FHFA, BEA, NREL, county assessors, FEMA NRI. See <a href="/methodology.html">methodology</a>.
+    </p>
   </div>
+  
 
   <!-- 🆕 P1: 유사 위험 프로필 카운티 (내부링크) -->
   <div class="card" style="margin-top: 20px;">

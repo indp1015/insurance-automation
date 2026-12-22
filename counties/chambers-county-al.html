@@ -50,6 +50,7 @@
       <a href="/calculator.html">Calculator</a> <!-- 🆕 추가 -->
       <a href="/correlations.html">Correlation Map</a> <!-- 🆕 추가 -->
       <a href="/tax-vs-insurance.html">Insurance vs Tax</a> <!-- 🆕 -->
+      <a href="/gap-index.html">Risk-Premium Gap</a> <!-- 🆕 시그니처 지수 -->
       <a href="/rankings.html">Rankings</a>
       <a href="/rate-filings.html">Rate Filings</a>
       <a href="/underinsurance/index.html">Insurance Guide</a>
@@ -115,19 +116,15 @@
     <div style="font-size: 1.05em; line-height: 1.8; color: #333;">
       
         
-        <p>The FEMA risk score of roughly 42 points places Chambers County in the mid‑range of national hazard exposure. Floodplain maps show a modest concentration of low‑lying areas along the Mobile River and its tributaries, while tornado activity tracks slightly above the state average. The climate safety score of 57.6 reinforces that picture: weather‑related threats are present but not extreme. Those underlying hazards translate into an average annual homeowner’s insurance premium of $1,773, a figure that sits comfortably above the national median yet remains manageable for most policyholders because the underlying exposure is not among the highest in the region.</p>
+        <p>Chambers County carries a FEMA risk score of 42.3, placing it in the upper tier of national hazard exposure and signaling that standard policy forms will face frequent, meaningful stress tests. That physical reality compresses the climate safety score to 57.6 and helps explain why the average annual premium sits at $1,773 — a figure that consumes a disproportionate slice of household budgets in a market where the price-to-income ratio is 2.73. The insurance affordability score of 34.9 confirms the strain: even though homes themselves appear attainable on paper, the recurring cost of transferring risk to a carrier creates a silent affordability crisis that many buyers do not model at closing.</p>
         
       
         
-        <p>Affordability is a mixed signal. An insurance affordability score of 34.9 signals that premiums consume a larger slice of disposable income than in many neighboring counties. When the price‑to‑income ratio is 2.73, a typical household earns about $65,000 annually, meaning the $1,773 premium represents roughly 2.7 % of pre‑tax earnings. For families on tighter budgets, that percentage can feel noticeable, especially when combined with other essential costs. Housing affordability, however, is relatively stronger at 59.8, indicating that home prices are more in line with local earnings. The combination suggests that while buying a home is not prohibitive, the insurance bill adds a modest but real layer of expense that should be factored into overall budgeting.</p>
+        <p>Coverage adequacy becomes the central question when the community resilience score reads 40.2. That number reflects limited local mitigation infrastructure, thinner emergency management resources, and a housing stock that may not meet modern wind or flood standards. In practical terms, a homeowner suffering a total or major partial loss will likely encounter longer claims cycles, contractor shortages, and potential ordinance-or-law gaps that a basic HO-3 policy does not address. The gap between the premium paid and the protection actually delivered widens when the surrounding community lacks the capacity to rebuild quickly, turning an insured loss into a prolonged displacement event.</p>
         
       
         
-        <p>The community resilience score of 40.2 points to a moderate capacity to bounce back after a disaster. The county benefits from a modestly sized emergency management office, volunteer fire departments, and regional mutual‑aid agreements, yet limited fiscal resources and a smaller tax base constrain large‑scale recovery initiatives. Residents can expect reasonable first‑response services, but prolonged rebuilding may rely on state or federal assistance.</p>
-        
-      
-        
-        <p>Bottom line: Chambers County offers affordable housing relative to income, but insurance costs are higher than the most favorable markets and represent a noticeable portion of household budgets. The moderate hazard exposure and resilience capacity mean that homeowners should budget for insurance and consider supplemental flood coverage, while recognizing that the overall cost of living remains competitive for the area.</p>
+        <p>For a prospective buyer or current resident, the takeaway is straightforward: the sticker price of the house tells only half the story. Budget for the $1,773 premium, but more importantly, audit the policy for extended replacement cost, law-and-ordinance endorsements, and a deductible structure that matches the 42.3 FEMA risk profile. Housing affordability at 59.8 looks reasonable until the next severe weather event exposes the difference between having a policy and having enough coverage to actually recover.</p>
         
       
     </div>
@@ -249,6 +246,40 @@
     </table>
   </div>
 
+  
+  <!-- 🆕 Risk-Premium Gap: 위험 대비 보험료 균형 -->
+  <div class="card" style="margin-top: 20px;">
+    <h2>⚖️ Risk vs. Premium Balance</h2>
+    
+      <p style="font-size: 1.0em; line-height: 1.7;">
+        <span style="background: #7f8c8d; color: #fff; padding: 3px 10px; border-radius: 12px; font-size: 0.85em; font-weight: 700;">ALIGNED</span>
+        In <strong>Chambers County</strong>, premiums broadly track the measured risk
+        (gap <strong>+7</strong> percentile points) — no obvious pricing distortion.
+      </p>
+    
+    <div style="margin-top: 14px;">
+      <div style="display: flex; align-items: center; margin-bottom: 8px;">
+        <span style="width: 150px; font-size: 0.85em; color: #555;">Risk percentile</span>
+        <div style="flex: 1; background: #eee; border-radius: 4px; height: 20px;">
+          <div style="width: 34.0%; background: #e67e22; height: 100%; border-radius: 4px;"></div>
+        </div>
+        <span style="width: 45px; text-align: right; font-size: 0.85em;">34</span>
+      </div>
+      <div style="display: flex; align-items: center;">
+        <span style="width: 150px; font-size: 0.85em; color: #555;">Premium percentile</span>
+        <div style="flex: 1; background: #eee; border-radius: 4px; height: 20px;">
+          <div style="width: 26.8%; background: #2c5f8a; height: 100%; border-radius: 4px;"></div>
+        </div>
+        <span style="width: 45px; text-align: right; font-size: 0.85em;">27</span>
+      </div>
+    </div>
+    <p style="font-size: 0.8em; color: #888; margin-top: 12px; margin-bottom: 0;">
+      National percentile ranks across 2624 counties with measured premiums
+      (FEMA NRI × HearthMap). See the <a href="/gap-index.html">Risk-Premium Gap Index</a>.
+    </p>
+  </div>
+  
+
   <!-- 🆕 10년 시계열 차트 -->
   <div class="card" style="margin-top: 20px;">
     <h2>📈 10-Year Trend (2015-2024)</h2>
@@ -302,40 +333,63 @@
     </p>
   </div>
 
-  <!-- 🆕 P1: 자매 사이트 크로스링크 (FIPS 검증) -->
+  
+  <!-- 🆕 2단계: County DNA — 크로스사이트 통합 프로필 (FIPS 조인, 숫자 + 링크) -->
   <div class="card" style="background: #f0f4f8; border-left: 5px solid var(--accent); margin-top: 20px;">
-    <h3>📊 Explore Chambers County Across Our Network</h3>
+    <h3>🧬 Chambers County County DNA</h3>
     <p style="font-size: 0.95em; color: #555; margin-bottom: 15px;">
-      See the complete picture for <strong>Chambers County</strong> —
-      housing prices, mortgage limits, property taxes, living costs, and solar potential.
+      The complete picture for <strong>Chambers County, AL</strong> —
+      key numbers from six datasets across our network, joined by county FIPS.
     </p>
     
-    <a href="https://housing.dataindp.com/counties/chambers-county-alabama.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🏘️ Housing Market in Chambers County →
+    
+    <a href="https://housing.dataindp.com/counties/chambers-county-alabama.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🏠 Housing — $135,800 median home
+       · 2.73× income
+       · 7.7% rental yield →
     </a>
     
-    <a href="https://mortgage.dataindp.com/counties/chambers-county-alabama.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🏦 Mortgage in Chambers County →
+    
+    <a href="https://mortgage.dataindp.com/counties/chambers-county-alabama.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🏦 Mortgage — FHA 1-unit $541,287
+       · conforming $832,750 →
     </a>
     
-    <a href="https://propertytax.dataindp.com/counties/chambers-county-alabama.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🏛️ Property Tax in Chambers County →
+    
+    <a href="https://propertytax.dataindp.com/counties/chambers-county-alabama.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🏛️ Property Tax — 0.39% effective rate
+       · $523/yr median →
     </a>
     
-    <a href="https://costofliving.dataindp.com/county/01017.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🛒 Cost of Living in Chambers County →
+    
+    <a href="https://costofliving.dataindp.com/county/01017.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🛒 Cost of Living — RPP 89.1
+       · $55,302 purchasing power
+       · 20.7% rent burden →
     </a>
     
-    <a href="https://solar.dataindp.com/county/01017.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      ☀️ Solar ROI in Chambers County →
+    
+    <a href="https://solar.dataindp.com/county/01017.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      ☀️ Solar — 10.3-yr payback
+       · 175% 25-yr ROI
+       · $1,084/yr savings →
     </a>
     
+    
+    <a href="/gap-index.html" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🛡️ Insurance (this site) — $1,773 avg premium
+       · FEMA risk 42.3/100
+      
+        · ⚖️ +7.2pp aligned
+       →
+    </a>
+    
+    <p style="font-size: 0.78em; color: #888; margin-top: 12px; margin-bottom: 0;">
+      Data as of 2026-12-22 · county FIPS 01017 ·
+      Census ACS, FHFA, BEA, NREL, county assessors, FEMA NRI. See <a href="/methodology.html">methodology</a>.
+    </p>
   </div>
+  
 
   <!-- 🆕 P1: 유사 위험 프로필 카운티 (내부링크) -->
   <div class="card" style="margin-top: 20px;">

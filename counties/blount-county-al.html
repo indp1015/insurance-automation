@@ -50,6 +50,7 @@
       <a href="/calculator.html">Calculator</a> <!-- 🆕 추가 -->
       <a href="/correlations.html">Correlation Map</a> <!-- 🆕 추가 -->
       <a href="/tax-vs-insurance.html">Insurance vs Tax</a> <!-- 🆕 -->
+      <a href="/gap-index.html">Risk-Premium Gap</a> <!-- 🆕 시그니처 지수 -->
       <a href="/rankings.html">Rankings</a>
       <a href="/rate-filings.html">Rate Filings</a>
       <a href="/underinsurance/index.html">Insurance Guide</a>
@@ -115,19 +116,15 @@
     <div style="font-size: 1.05em; line-height: 1.8; color: #333;">
       
         
-        <p>The FEMA risk score of roughly 65 places Blount County well above the national median for natural‑hazard exposure, signaling a tangible probability of flood, severe storm or tornado events. Coupled with a climate safety score in the mid‑30s, the data suggest that while the county does not sit on the most volatile climate corridor, it still contends with weather‑related threats that are more pronounced than many neighboring jurisdictions. Insurers factor these probabilities into underwriting, which is reflected in the average annual premium of $2,234. The premium sits at the higher end of the regional spectrum, a direct consequence of the elevated hazard rating rather than an arbitrary pricing decision.</p>
+        <p>Blount County’s insurance affordability score of 37.2 out of 100 is the decisive metric for anyone evaluating the true cost of homeownership here. The average annual premium of $2,234 sits heavy against a price-to-income ratio of 2.73, meaning insurance alone can consume a significant slice of a household budget already stretched by mortgage payments. While the housing affordability score of 60.1 suggests the purchase price is relatively accessible compared to national markets, that advantage erodes quickly when the recurring cost of coverage is factored into the monthly nut.</p>
         
       
         
-        <p>An insurance affordability score of 37 indicates that the cost of coverage consumes a noticeable slice of household budgets. With a price‑to‑income ratio of 2.73, typical family earnings are modest enough that a $2,200 yearly premium represents roughly 5‑6 % of pre‑tax income for a median household. That share is not trivial, especially when juxtaposed with a housing affordability score of 60, which points to relatively reasonable home prices. The combination means that while a buyer may find a home within reach, the ongoing insurance expense adds a layer of financial pressure that can affect cash flow and long‑term budgeting.</p>
+        <p>That premium is not arbitrary; it reflects a FEMA risk score of 65.1 and a climate safety score of just 34.7, signaling a history of severe weather events — primarily wind, hail, and tornado exposure — that insurers price directly into policies. Carriers are not speculating on future climate scenarios; they are rating based on established loss histories in this part of Dixie Alley. The result is a market where coverage is available but expensive, and the gap between the sticker price of a home and the all-in carrying cost is wider than the raw housing numbers imply.</p>
         
       
         
-        <p>Community resilience registers at 22.9, a figure that trails both the national average and many peer counties. This low score suggests limited local capacity to bounce back quickly after a disaster—fewer resources for emergency response, less robust infrastructure, and potentially slower recovery for property owners. The modest resilience rating compounds the risk exposure, as residents may face longer periods of disruption and higher out‑of‑pocket costs following an event.</p>
-        
-      
-        
-        <p>For anyone weighing a move to or staying in Blount County, the picture is clear: homes are affordable, but the insurance bill is comparatively steep, and the community’s ability to recover from severe weather is constrained. Prospective residents should factor the premium into their overall cost of living calculations and consider the implications of a lower resilience profile when planning for emergency preparedness and long‑term financial stability.</p>
+        <p>Recovery capacity adds another layer of friction. A community resilience score of 22.9 indicates limited local infrastructure, emergency management depth, and economic redundancy to absorb a major shock. For a buyer, the takeaway is practical: qualify for the mortgage at the full PITI including that $2,234 premium, verify wind and hail deductibles — often 1% to 2% of dwelling value — and confirm the roof meets current FORTIFIED standards to access any available credits. The numbers show a county where the house is affordable, but the risk transfer is not.</p>
         
       
     </div>
@@ -249,6 +246,40 @@
     </table>
   </div>
 
+  
+  <!-- 🆕 Risk-Premium Gap: 위험 대비 보험료 균형 -->
+  <div class="card" style="margin-top: 20px;">
+    <h2>⚖️ Risk vs. Premium Balance</h2>
+    
+      <p style="font-size: 1.0em; line-height: 1.7;">
+        <span style="background: #7f8c8d; color: #fff; padding: 3px 10px; border-radius: 12px; font-size: 0.85em; font-weight: 700;">ALIGNED</span>
+        In <strong>Blount County</strong>, premiums broadly track the measured risk
+        (gap <strong>-2</strong> percentile points) — no obvious pricing distortion.
+      </p>
+    
+    <div style="margin-top: 14px;">
+      <div style="display: flex; align-items: center; margin-bottom: 8px;">
+        <span style="width: 150px; font-size: 0.85em; color: #555;">Risk percentile</span>
+        <div style="flex: 1; background: #eee; border-radius: 4px; height: 20px;">
+          <div style="width: 59.2%; background: #e67e22; height: 100%; border-radius: 4px;"></div>
+        </div>
+        <span style="width: 45px; text-align: right; font-size: 0.85em;">59</span>
+      </div>
+      <div style="display: flex; align-items: center;">
+        <span style="width: 150px; font-size: 0.85em; color: #555;">Premium percentile</span>
+        <div style="flex: 1; background: #eee; border-radius: 4px; height: 20px;">
+          <div style="width: 60.9%; background: #2c5f8a; height: 100%; border-radius: 4px;"></div>
+        </div>
+        <span style="width: 45px; text-align: right; font-size: 0.85em;">61</span>
+      </div>
+    </div>
+    <p style="font-size: 0.8em; color: #888; margin-top: 12px; margin-bottom: 0;">
+      National percentile ranks across 2624 counties with measured premiums
+      (FEMA NRI × HearthMap). See the <a href="/gap-index.html">Risk-Premium Gap Index</a>.
+    </p>
+  </div>
+  
+
   <!-- 🆕 10년 시계열 차트 -->
   <div class="card" style="margin-top: 20px;">
     <h2>📈 10-Year Trend (2015-2024)</h2>
@@ -302,40 +333,63 @@
     </p>
   </div>
 
-  <!-- 🆕 P1: 자매 사이트 크로스링크 (FIPS 검증) -->
+  
+  <!-- 🆕 2단계: County DNA — 크로스사이트 통합 프로필 (FIPS 조인, 숫자 + 링크) -->
   <div class="card" style="background: #f0f4f8; border-left: 5px solid var(--accent); margin-top: 20px;">
-    <h3>📊 Explore Blount County Across Our Network</h3>
+    <h3>🧬 Blount County County DNA</h3>
     <p style="font-size: 0.95em; color: #555; margin-bottom: 15px;">
-      See the complete picture for <strong>Blount County</strong> —
-      housing prices, mortgage limits, property taxes, living costs, and solar potential.
+      The complete picture for <strong>Blount County, AL</strong> —
+      key numbers from six datasets across our network, joined by county FIPS.
     </p>
     
-    <a href="https://housing.dataindp.com/counties/blount-county-alabama.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🏘️ Housing Market in Blount County →
+    
+    <a href="https://housing.dataindp.com/counties/blount-county-alabama.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🏠 Housing — $175,200 median home
+       · 2.73× income
+       · 5.3% rental yield →
     </a>
     
-    <a href="https://mortgage.dataindp.com/counties/blount-county-alabama.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🏦 Mortgage in Blount County →
+    
+    <a href="https://mortgage.dataindp.com/counties/blount-county-alabama.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🏦 Mortgage — FHA 1-unit $541,287
+       · conforming $832,750 →
     </a>
     
-    <a href="https://propertytax.dataindp.com/counties/blount-county-alabama.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🏛️ Property Tax in Blount County →
+    
+    <a href="https://propertytax.dataindp.com/counties/blount-county-alabama.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🏛️ Property Tax — 0.3% effective rate
+       · $523/yr median →
     </a>
     
-    <a href="https://costofliving.dataindp.com/county/01009.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      🛒 Cost of Living in Blount County →
+    
+    <a href="https://costofliving.dataindp.com/county/01009.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🛒 Cost of Living — RPP 89.1
+       · $68,542 purchasing power
+       · 14.6% rent burden →
     </a>
     
-    <a href="https://solar.dataindp.com/county/01009.html" target="_blank" rel="noopener"
-       style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
-      ☀️ Solar ROI in Blount County →
+    
+    <a href="https://solar.dataindp.com/county/01009.html" target="_blank" rel="noopener" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      ☀️ Solar — 10.6-yr payback
+       · 165% 25-yr ROI
+       · $1,045/yr savings →
     </a>
     
+    
+    <a href="/gap-index.html" style="display: block; margin-bottom: 10px; padding: 14px 16px; background: #fff; color: var(--primary); font-weight: 600; text-decoration: none; border-radius: 6px; border: 1px solid var(--border);">
+      🛡️ Insurance (this site) — $2,234 avg premium
+       · FEMA risk 65.1/100
+      
+        · ⚖️ -1.7pp aligned
+       →
+    </a>
+    
+    <p style="font-size: 0.78em; color: #888; margin-top: 12px; margin-bottom: 0;">
+      Data as of 2026-12-22 · county FIPS 01009 ·
+      Census ACS, FHFA, BEA, NREL, county assessors, FEMA NRI. See <a href="/methodology.html">methodology</a>.
+    </p>
   </div>
+  
 
   <!-- 🆕 P1: 유사 위험 프로필 카운티 (내부링크) -->
   <div class="card" style="margin-top: 20px;">

@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Risk-Premium Gap Index — Where Insurance Prices Diverge From Risk | Insurance Data Hub</title>
+  <meta name="description" content="The only county-level index comparing FEMA climate risk to actual homeowners insurance premiums. Find counties where risk is underpriced (premiums likely to rise) or overpriced (you may be overpaying).">
+  
+  <link rel="canonical" href="https://insurance.dataindp.com/gap-index.html">
+  <meta property="og:title" content="Risk-Premium Gap Index — Where Insurance Prices Diverge From Risk | Insurance Data Hub">
+  <meta property="og:description" content="The only county-level index comparing FEMA climate risk to actual homeowners insurance premiums. Find counties where risk is underpriced (premiums likely to rise) or overpriced (you may be overpaying).">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://insurance.dataindp.com/gap-index.html">
+  <meta property="og:site_name" content="Insurance Data Hub">
+  <meta property="og:image" content="https://insurance.dataindp.com/static/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Insurance Data Hub",
+  "url": "https://insurance.dataindp.com",
+  "description": "County-level insurance risk, climate vulnerability, and housing affordability data for 3,100+ U.S. counties.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Insurance Data Hub",
+    "url": "https://insurance.dataindp.com"
+  }
+}
+  </script>
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231a3d5c'/%3E%3Ctext x='50' y='70' font-size='60' text-anchor='middle' fill='white' font-family='Arial,sans-serif' font-weight='bold'%3EI%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/style.css">
+  <!-- AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2850461542641038" crossorigin="anonymous"></script>
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RPS0MR3SX5"></script>
+  <!-- 🆕 Chart.js 차트 라이브러리 추가 -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <div class="header-top">
+      <a href="/" class="logo">Insurance Data Hub</a>
+      <a href="https://dataindp.com" class="hub-btn">Go Data in DP ↗</a>
+    </div>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/calculator.html">Calculator</a> <!-- 🆕 추가 -->
+      <a href="/correlations.html">Correlation Map</a> <!-- 🆕 추가 -->
+      <a href="/tax-vs-insurance.html">Insurance vs Tax</a> <!-- 🆕 -->
+      <a href="/gap-index.html">Risk-Premium Gap</a> <!-- 🆕 시그니처 지수 -->
+      <a href="/rankings.html">Rankings</a>
+      <a href="/rate-filings.html">Rate Filings</a>
+      <a href="/underinsurance/index.html">Insurance Guide</a>
+      <a href="/blog/index.html">Blog</a>
+      <a href="/about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+<div class="hero" style="margin-bottom: 20px;">
+  <h1>Risk-Premium Gap Index</h1>
+  <p>Where homeowners insurance prices <strong>diverge from actual climate risk</strong> — measured for every U.S. county with real premium data.</p>
+</div>
+
+<div class="card" style="background: #f0f4f8; border-left: 5px solid var(--primary); margin-bottom: 20px;">
+  <h2 style="margin-top: 0; color: var(--primary);">💡 What does this index tell you?</h2>
+  <p>We rank every county twice: once by <strong>FEMA's National Risk Index</strong> (how hazardous the area is) and once by <strong>actual county-level premiums</strong> (HearthMap / NBER WP 32579). The gap between the two reveals pricing distortion:</p>
+  <ul style="line-height: 1.9;">
+    <li>🔴 <strong>Underpriced risk (gap ≥ +20)</strong> — risk is high, but premiums don't reflect it yet. Historically these areas face <strong>steep premium increases or carrier pullbacks</strong> (watch for non-renewals and shrinking coverage).</li>
+    <li>🔵 <strong>Overpriced premiums (gap ≤ −20)</strong> — you're paying far more than the risk justifies. <strong>Shopping around</strong> (or checking state-run insurers) may save you hundreds per year.</li>
+    <li>⚪ <strong>Aligned</strong> — premiums broadly track risk. No obvious signal.</li>
+  </ul>
+  <p style="font-size: 0.85em; color: #666; margin-bottom: 0;">
+    <em>No other publisher computes this cross at the county level: FEMA publishes risk, NBER publishes premiums — the join is ours. Gap values are editorial analysis, not predictions or advice.</em>
+  </p>
+</div>
+
+
+<div class="card" style="margin-bottom: 20px;">
+  <h2>📊 National Snapshot</h2>
+  <div style="display: flex; flex-wrap: wrap; gap: 16px; margin-top: 10px;">
+    <div style="flex: 1; min-width: 150px; background: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 14px; text-align: center;">
+      <div style="font-size: 1.6em; font-weight: 700; color: var(--primary);">2,624</div>
+      <div style="font-size: 0.85em; color: #666;">counties with real premium data</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; background: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 14px; text-align: center;">
+      <div style="font-size: 1.6em; font-weight: 700; color: #e67e22;">756</div>
+      <div style="font-size: 0.85em; color: #666;">underpriced-risk counties</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; background: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 14px; text-align: center;">
+      <div style="font-size: 1.6em; font-weight: 700; color: #2c5f8a;">758</div>
+      <div style="font-size: 0.85em; color: #666;">overpriced-premium counties</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; background: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 14px; text-align: center;">
+      <div style="font-size: 1.6em; font-weight: 700; color: #c0392b;">+43%</div>
+      <div style="font-size: 0.85em; color: #666;">national premium inflation since 2015 (FRED PPI)</div>
+    </div>
+  </div>
+</div>
+
+
+<!-- 🆕 전국 보험료 추이 (시간에 따른 변화) -->
+<div class="card" style="margin-bottom: 20px;">
+  <h2>📈 How We Got Here: U.S. Insurance Premium Cost Trend</h2>
+  <p style="font-size: 0.9em; color: #666;">
+    Monthly Producer Price Index for insurance carriers (FRED series PCU524126524126). Whatever your county's gap is, the whole market shifted under it —
+    premiums rose <strong>43%</strong> since 2015 while wages and home values moved differently.
+  </p>
+  <div style="position: relative; height: 340px; width: 100%;">
+    <canvas id="ppiChart"></canvas>
+  </div>
+</div>
+
+<!-- 🆕 시그니처 산점도 -->
+<div class="card" style="margin-bottom: 20px;">
+  <h2>🗺️ The Gap Map: Risk vs. Price</h2>
+  <p style="font-size: 0.9em; color: #666;">
+    Each dot is a county. Above the diagonal = risk exceeds price (underpriced). Below = price exceeds risk (overpriced).
+  </p>
+  <div style="position: relative; height: 520px; width: 100%;">
+    <canvas id="gapChart"></canvas>
+  </div>
+  <p style="font-size: 0.85em; color: #666; margin-top: 15px; text-align: center;">
+    * Axes are national percentiles (0–100). Hover a dot for the county name and its gap score.
+  </p>
+</div>
+
+
+<div class="card" style="margin-bottom: 20px;">
+  <h2>🔴 Top 25 Underpriced-Risk Counties</h2>
+  <p style="font-size: 0.9em; color: #666;">High FEMA risk, relatively low premiums. If you own or plan to buy here, budget for premium growth and verify your coverage limits.</p>
+  <div style="overflow-x: auto;">
+  <table class="data-table">
+    <thead>
+      <tr><th>#</th><th>County</th><th>Gap</th><th>FEMA Risk</th><th>Premium</th><th>Risk %ile</th><th>Premium %ile</th></tr>
+    </thead>
+    <tbody>
+      
+      <tr>
+        <td>1</td>
+        <td><a href="/counties/multnomah-county-or.html">Multnomah County, OR</a></td>
+        <td><strong style="color: #e67e22;">+95</strong></td>
+        <td>98.6</td>
+        <td>$1,277</td>
+        <td>98</td>
+        <td>3</td>
+      </tr>
+      
+      <tr>
+        <td>2</td>
+        <td><a href="/counties/lane-county-or.html">Lane County, OR</a></td>
+        <td><strong style="color: #e67e22;">+94</strong></td>
+        <td>96.8</td>
+        <td>$1,188</td>
+        <td>96</td>
+        <td>2</td>
+      </tr>
+      
+      <tr>
+        <td>3</td>
+        <td><a href="/counties/clark-county-nv.html">Clark County, NV</a></td>
+        <td><strong style="color: #e67e22;">+94</strong></td>
+        <td>99.3</td>
+        <td>$1,333</td>
+        <td>99</td>
+        <td>5</td>
+      </tr>
+      
+      <tr>
+        <td>4</td>
+        <td><a href="/counties/marion-county-or.html">Marion County, OR</a></td>
+        <td><strong style="color: #e67e22;">+93</strong></td>
+        <td>96.8</td>
+        <td>$1,250</td>
+        <td>96</td>
+        <td>3</td>
+      </tr>
+      
+      <tr>
+        <td>5</td>
+        <td><a href="/counties/washoe-county-nv.html">Washoe County, NV</a></td>
+        <td><strong style="color: #e67e22;">+93</strong></td>
+        <td>98.6</td>
+        <td>$1,333</td>
+        <td>98</td>
+        <td>5</td>
+      </tr>
+      
+      <tr>
+        <td>6</td>
+        <td><a href="/counties/washington-county-or.html">Washington County, OR</a></td>
+        <td><strong style="color: #e67e22;">+93</strong></td>
+        <td>97.5</td>
+        <td>$1,308</td>
+        <td>97</td>
+        <td>4</td>
+      </tr>
+      
+      <tr>
+        <td>7</td>
+        <td><a href="/counties/tulare-county-ca.html">Tulare County, CA</a></td>
+        <td><strong style="color: #e67e22;">+92</strong></td>
+        <td>95.8</td>
+        <td>$1,255</td>
+        <td>95</td>
+        <td>3</td>
+      </tr>
+      
+      <tr>
+        <td>8</td>
+        <td><a href="/counties/washington-county-ut.html">Washington County, UT</a></td>
+        <td><strong style="color: #e67e22;">+91</strong></td>
+        <td>95.7</td>
+        <td>$1,306</td>
+        <td>95</td>
+        <td>4</td>
+      </tr>
+      
+      <tr>
+        <td>9</td>
+        <td><a href="/counties/merced-county-ca.html">Merced County, CA</a></td>
+        <td><strong style="color: #e67e22;">+90</strong></td>
+        <td>95.3</td>
+        <td>$1,308</td>
+        <td>94</td>
+        <td>4</td>
+      </tr>
+      
+      <tr>
+        <td>10</td>
+        <td><a href="/counties/jackson-county-or.html">Jackson County, OR</a></td>
+        <td><strong style="color: #e67e22;">+90</strong></td>
+        <td>93.2</td>
+        <td>$1,237</td>
+        <td>92</td>
+        <td>2</td>
+      </tr>
+      
+      <tr>
+        <td>11</td>
+        <td><a href="/counties/linn-county-or.html">Linn County, OR</a></td>
+        <td><strong style="color: #e67e22;">+90</strong></td>
+        <td>91.9</td>
+        <td>$1,113</td>
+        <td>90</td>
+        <td>1</td>
+      </tr>
+      
+      <tr>
+        <td>12</td>
+        <td><a href="/counties/santa-barbara-county-ca.html">Santa Barbara County, CA</a></td>
+        <td><strong style="color: #e67e22;">+89</strong></td>
+        <td>99.4</td>
+        <td>$1,454</td>
+        <td>99</td>
+        <td>10</td>
+      </tr>
+      
+      <tr>
+        <td>13</td>
+        <td><a href="/counties/stanislaus-county-ca.html">Stanislaus County, CA</a></td>
+        <td><strong style="color: #e67e22;">+89</strong></td>
+        <td>95.8</td>
+        <td>$1,350</td>
+        <td>95</td>
+        <td>6</td>
+      </tr>
+      
+      <tr>
+        <td>14</td>
+        <td><a href="/counties/salt-lake-county-ut.html">Salt Lake County, UT</a></td>
+        <td><strong style="color: #e67e22;">+89</strong></td>
+        <td>99.0</td>
+        <td>$1,445</td>
+        <td>99</td>
+        <td>10</td>
+      </tr>
+      
+      <tr>
+        <td>15</td>
+        <td><a href="/counties/utah-county-ut.html">Utah County, UT</a></td>
+        <td><strong style="color: #e67e22;">+89</strong></td>
+        <td>96.8</td>
+        <td>$1,396</td>
+        <td>96</td>
+        <td>7</td>
+      </tr>
+      
+      <tr>
+        <td>16</td>
+        <td><a href="/counties/coos-county-or.html">Coos County, OR</a></td>
+        <td><strong style="color: #e67e22;">+89</strong></td>
+        <td>95.0</td>
+        <td>$1,336</td>
+        <td>94</td>
+        <td>6</td>
+      </tr>
+      
+      <tr>
+        <td>17</td>
+        <td><a href="/counties/fresno-county-ca.html">Fresno County, CA</a></td>
+        <td><strong style="color: #e67e22;">+88</strong></td>
+        <td>98.1</td>
+        <td>$1,439</td>
+        <td>98</td>
+        <td>9</td>
+      </tr>
+      
+      <tr>
+        <td>18</td>
+        <td><a href="/counties/douglas-county-or.html">Douglas County, OR</a></td>
+        <td><strong style="color: #e67e22;">+88</strong></td>
+        <td>92.9</td>
+        <td>$1,272</td>
+        <td>92</td>
+        <td>3</td>
+      </tr>
+      
+      <tr>
+        <td>19</td>
+        <td><a href="/counties/humboldt-county-ca.html">Humboldt County, CA</a></td>
+        <td><strong style="color: #e67e22;">+88</strong></td>
+        <td>97.0</td>
+        <td>$1,412</td>
+        <td>96</td>
+        <td>8</td>
+      </tr>
+      
+      <tr>
+        <td>20</td>
+        <td><a href="/counties/kings-county-ca.html">Kings County, CA</a></td>
+        <td><strong style="color: #e67e22;">+88</strong></td>
+        <td>91.1</td>
+        <td>$1,189</td>
+        <td>89</td>
+        <td>2</td>
+      </tr>
+      
+      <tr>
+        <td>21</td>
+        <td><a href="/counties/san-joaquin-county-ca.html">San Joaquin County, CA</a></td>
+        <td><strong style="color: #e67e22;">+88</strong></td>
+        <td>97.8</td>
+        <td>$1,450</td>
+        <td>97</td>
+        <td>10</td>
+      </tr>
+      
+      <tr>
+        <td>22</td>
+        <td><a href="/counties/benton-county-or.html">Benton County, OR</a></td>
+        <td><strong style="color: #e67e22;">+88</strong></td>
+        <td>91.3</td>
+        <td>$1,228</td>
+        <td>90</td>
+        <td>2</td>
+      </tr>
+      
+      <tr>
+        <td>23</td>
+        <td><a href="/counties/kern-county-ca.html">Kern County, CA</a></td>
+        <td><strong style="color: #e67e22;">+87</strong></td>
+        <td>99.0</td>
+        <td>$1,491</td>
+        <td>99</td>
+        <td>11</td>
+      </tr>
+      
+      <tr>
+        <td>24</td>
+        <td><a href="/counties/philadelphia-county-pa.html">Philadelphia County, PA</a></td>
+        <td><strong style="color: #e67e22;">+86</strong></td>
+        <td>98.2</td>
+        <td>$1,500</td>
+        <td>98</td>
+        <td>12</td>
+      </tr>
+      
+      <tr>
+        <td>25</td>
+        <td><a href="/counties/yuma-county-az.html">Yuma County, AZ</a></td>
+        <td><strong style="color: #e67e22;">+86</strong></td>
+        <td>91.7</td>
+        <td>$1,310</td>
+        <td>90</td>
+        <td>4</td>
+      </tr>
+      
+    </tbody>
+  </table>
+  </div>
+</div>
+
+<div class="card" style="margin-bottom: 20px;">
+  <h2>🔵 Top 25 Overpriced-Premium Counties</h2>
+  <p style="font-size: 0.9em; color: #666;">Low FEMA risk, relatively high premiums. Competition is thin in many of these rural markets — quotes from multiple carriers or a state FAIR plan can reveal big savings.</p>
+  <div style="overflow-x: auto;">
+  <table class="data-table">
+    <thead>
+      <tr><th>#</th><th>County</th><th>Gap</th><th>FEMA Risk</th><th>Premium</th><th>Risk %ile</th><th>Premium %ile</th></tr>
+    </thead>
+    <tbody>
+      
+      <tr>
+        <td>1</td>
+        <td><a href="/counties/union-county-nm.html">Union County, NM</a></td>
+        <td><strong style="color: #2c5f8a;">-94</strong></td>
+        <td>5.6</td>
+        <td>$3,418</td>
+        <td>2</td>
+        <td>96</td>
+      </tr>
+      
+      <tr>
+        <td>2</td>
+        <td><a href="/counties/stanley-county-sd.html">Stanley County, SD</a></td>
+        <td><strong style="color: #2c5f8a;">-93</strong></td>
+        <td>5.5</td>
+        <td>$3,342</td>
+        <td>2</td>
+        <td>96</td>
+      </tr>
+      
+      <tr>
+        <td>3</td>
+        <td><a href="/counties/fallon-county-mt.html">Fallon County, MT</a></td>
+        <td><strong style="color: #2c5f8a;">-91</strong></td>
+        <td>3.4</td>
+        <td>$3,012</td>
+        <td>1</td>
+        <td>92</td>
+      </tr>
+      
+      <tr>
+        <td>4</td>
+        <td><a href="/counties/routt-county-co.html">Routt County, CO</a></td>
+        <td><strong style="color: #2c5f8a;">-91</strong></td>
+        <td>8.2</td>
+        <td>$3,319</td>
+        <td>4</td>
+        <td>95</td>
+      </tr>
+      
+      <tr>
+        <td>5</td>
+        <td><a href="/counties/lake-county-mn.html">Lake County, MN</a></td>
+        <td><strong style="color: #2c5f8a;">-90</strong></td>
+        <td>2.0</td>
+        <td>$2,945</td>
+        <td>1</td>
+        <td>91</td>
+      </tr>
+      
+      <tr>
+        <td>6</td>
+        <td><a href="/counties/lincoln-county-co.html">Lincoln County, CO</a></td>
+        <td><strong style="color: #2c5f8a;">-90</strong></td>
+        <td>11.4</td>
+        <td>$3,573</td>
+        <td>7</td>
+        <td>97</td>
+      </tr>
+      
+      <tr>
+        <td>7</td>
+        <td><a href="/counties/gilpin-county-co.html">Gilpin County, CO</a></td>
+        <td><strong style="color: #2c5f8a;">-89</strong></td>
+        <td>14.2</td>
+        <td>$3,644</td>
+        <td>9</td>
+        <td>98</td>
+      </tr>
+      
+      <tr>
+        <td>8</td>
+        <td><a href="/counties/kimball-county-ne.html">Kimball County, NE</a></td>
+        <td><strong style="color: #2c5f8a;">-88</strong></td>
+        <td>10.9</td>
+        <td>$3,296</td>
+        <td>7</td>
+        <td>95</td>
+      </tr>
+      
+      <tr>
+        <td>9</td>
+        <td><a href="/counties/johnson-county-ne.html">Johnson County, NE</a></td>
+        <td><strong style="color: #2c5f8a;">-88</strong></td>
+        <td>13.6</td>
+        <td>$3,415</td>
+        <td>8</td>
+        <td>96</td>
+      </tr>
+      
+      <tr>
+        <td>10</td>
+        <td><a href="/counties/dawes-county-ne.html">Dawes County, NE</a></td>
+        <td><strong style="color: #2c5f8a;">-87</strong></td>
+        <td>10.6</td>
+        <td>$3,158</td>
+        <td>6</td>
+        <td>94</td>
+      </tr>
+      
+      <tr>
+        <td>11</td>
+        <td><a href="/counties/carroll-county-ms.html">Carroll County, MS</a></td>
+        <td><strong style="color: #2c5f8a;">-87</strong></td>
+        <td>16.1</td>
+        <td>$3,584</td>
+        <td>10</td>
+        <td>97</td>
+      </tr>
+      
+      <tr>
+        <td>12</td>
+        <td><a href="/counties/mahnomen-county-mn.html">Mahnomen County, MN</a></td>
+        <td><strong style="color: #2c5f8a;">-87</strong></td>
+        <td>6.9</td>
+        <td>$2,907</td>
+        <td>4</td>
+        <td>90</td>
+      </tr>
+      
+      <tr>
+        <td>13</td>
+        <td><a href="/counties/falls-church-city-va.html">Falls Church city, VA</a></td>
+        <td><strong style="color: #2c5f8a;">-86</strong></td>
+        <td>15.5</td>
+        <td>$3,331</td>
+        <td>10</td>
+        <td>95</td>
+      </tr>
+      
+      <tr>
+        <td>14</td>
+        <td><a href="/counties/chippewa-county-mi.html">Chippewa County, MI</a></td>
+        <td><strong style="color: #2c5f8a;">-86</strong></td>
+        <td>5.9</td>
+        <td>$2,830</td>
+        <td>3</td>
+        <td>88</td>
+      </tr>
+      
+      <tr>
+        <td>15</td>
+        <td><a href="/counties/stanton-county-ne.html">Stanton County, NE</a></td>
+        <td><strong style="color: #2c5f8a;">-85</strong></td>
+        <td>17.0</td>
+        <td>$3,412</td>
+        <td>11</td>
+        <td>96</td>
+      </tr>
+      
+      <tr>
+        <td>16</td>
+        <td><a href="/counties/lake-county-co.html">Lake County, CO</a></td>
+        <td><strong style="color: #2c5f8a;">-85</strong></td>
+        <td>4.1</td>
+        <td>$2,762</td>
+        <td>2</td>
+        <td>87</td>
+      </tr>
+      
+      <tr>
+        <td>17</td>
+        <td><a href="/counties/custer-county-co.html">Custer County, CO</a></td>
+        <td><strong style="color: #2c5f8a;">-85</strong></td>
+        <td>7.1</td>
+        <td>$2,845</td>
+        <td>4</td>
+        <td>89</td>
+      </tr>
+      
+      <tr>
+        <td>18</td>
+        <td><a href="/counties/rosebud-county-mt.html">Rosebud County, MT</a></td>
+        <td><strong style="color: #2c5f8a;">-84</strong></td>
+        <td>7.0</td>
+        <td>$2,825</td>
+        <td>4</td>
+        <td>88</td>
+      </tr>
+      
+      <tr>
+        <td>19</td>
+        <td><a href="/counties/grant-county-mn.html">Grant County, MN</a></td>
+        <td><strong style="color: #2c5f8a;">-84</strong></td>
+        <td>8.0</td>
+        <td>$2,832</td>
+        <td>4</td>
+        <td>88</td>
+      </tr>
+      
+      <tr>
+        <td>20</td>
+        <td><a href="/counties/lake-of-the-woods-county-mn.html">Lake of the Woods County, MN</a></td>
+        <td><strong style="color: #2c5f8a;">-84</strong></td>
+        <td>2.4</td>
+        <td>$2,688</td>
+        <td>1</td>
+        <td>84</td>
+      </tr>
+      
+      <tr>
+        <td>21</td>
+        <td><a href="/counties/elbert-county-co.html">Elbert County, CO</a></td>
+        <td><strong style="color: #2c5f8a;">-83</strong></td>
+        <td>23.4</td>
+        <td>$4,760</td>
+        <td>16</td>
+        <td>100</td>
+      </tr>
+      
+      <tr>
+        <td>22</td>
+        <td><a href="/counties/platte-county-wy.html">Platte County, WY</a></td>
+        <td><strong style="color: #2c5f8a;">-83</strong></td>
+        <td>9.7</td>
+        <td>$2,864</td>
+        <td>6</td>
+        <td>89</td>
+      </tr>
+      
+      <tr>
+        <td>23</td>
+        <td><a href="/counties/cotton-county-ok.html">Cotton County, OK</a></td>
+        <td><strong style="color: #2c5f8a;">-83</strong></td>
+        <td>17.6</td>
+        <td>$3,273</td>
+        <td>12</td>
+        <td>95</td>
+      </tr>
+      
+      <tr>
+        <td>24</td>
+        <td><a href="/counties/sheridan-county-mt.html">Sheridan County, MT</a></td>
+        <td><strong style="color: #2c5f8a;">-83</strong></td>
+        <td>8.1</td>
+        <td>$2,799</td>
+        <td>4</td>
+        <td>88</td>
+      </tr>
+      
+      <tr>
+        <td>25</td>
+        <td><a href="/counties/lac-qui-parle-county-mn.html">Lac qui Parle County, MN</a></td>
+        <td><strong style="color: #2c5f8a;">-83</strong></td>
+        <td>14.8</td>
+        <td>$2,994</td>
+        <td>9</td>
+        <td>92</td>
+      </tr>
+      
+    </tbody>
+  </table>
+  </div>
+</div>
+
+
+<div class="card" style="background: #f0f4f8; border-left: 5px solid var(--border);">
+  <h2>📐 How It's Calculated</h2>
+  <p style="line-height: 1.8;">
+    For every county with a <strong>measured county-level premium</strong> (HearthMap, NBER WP 32579 — state-average fallbacks are excluded because they are
+    derived from risk and would fake a correlation), we compute national percentiles of <strong>FEMA NRI risk score</strong> and <strong>annual premium</strong>,
+    then take the difference: <code>gap = risk percentile − premium percentile</code>. Ties share average ranks. |gap| ≥ 20 percentile points flags a county
+    underpriced or overpriced. Full details on the <a href="/methodology.html">methodology page</a>.
+  </p>
+  <p style="font-size: 0.85em; color: #666; margin-bottom: 0;">
+    <em>Limits: FEMA NRI is a hazard-exposure composite — it does not read carriers' filings. A large gap is a signal to investigate, not proof a price is wrong.
+    Premiums reflect 2024 averages for owner-occupied homes with mortgages; your quote will differ. Not insurance advice.</em>
+  </p>
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", async function() {
+  try {
+    const res = await fetch('/static/gap_index.json');
+    const data = await res.json();
+
+    // ── 1. 전국 보험료 PPI 추이 (2015 → 최신, 월별) ──
+    const ppi = data.ppi || { dates: [], values: [] };
+    new Chart(document.getElementById('ppiChart').getContext('2d'), {
+      type: 'line',
+      data: {
+        labels: ppi.dates,
+        datasets: [{
+          label: 'Insurance carriers PPI (index)',
+          data: ppi.values,
+          borderColor: '#c0392b',
+          backgroundColor: 'rgba(192, 57, 43, 0.08)',
+          fill: true,
+          pointRadius: 0,
+          borderWidth: 2,
+          tension: 0.15
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        animation: false,
+        plugins: {
+          legend: { display: false },
+          tooltip: {
+            callbacks: { label: (c) => `Index: ${c.parsed.y.toFixed(1)}` }
+          }
+        },
+        scales: {
+          x: { ticks: { maxTicksLimit: 10, autoSkip: true } },
+          y: { title: { display: true, text: 'PPI (2015 ≈ 196)' } }
+        }
+      }
+    });
+
+    // ── 2. 갭 산점도 (risk percentile vs premium percentile) ──
+    const tierColors = {
+      underpriced: { bg: 'rgba(230, 126, 34, 0.75)', border: 'rgba(230, 126, 34, 1)' },
+      overpriced:  { bg: 'rgba(44, 95, 138, 0.75)',  border: 'rgba(44, 95, 138, 1)' },
+      aligned:     { bg: 'rgba(160, 160, 160, 0.35)', border: 'rgba(160, 160, 160, 0.6)' }
+    };
+    const datasets = ['underpriced', 'overpriced', 'aligned'].map(tier => ({
+      label: tier === 'underpriced' ? 'Underpriced risk (gap ≥ +20)'
+           : tier === 'overpriced' ? 'Overpriced premium (gap ≤ −20)'
+           : 'Aligned',
+      data: Object.values(data.counties || {}).filter(e => e.tier === tier).map(e => ({
+        x: e.risk_pct, y: e.premium_pct,
+        name: `${e.county_name}, ${e.state_abbr}`,
+        gap: e.gap, premium: e.annual_premium, slug: e.slug
+      })),
+      backgroundColor: tierColors[tier].bg,
+      borderColor: tierColors[tier].border,
+      pointRadius: tier === 'aligned' ? 2 : 3.5,
+      pointHoverRadius: 6
+    }));
+    // 대각선(y=x) 기준선
+    datasets.push({
+      label: 'Risk = Price',
+      data: [{ x: 0, y: 0 }, { x: 100, y: 100 }],
+      type: 'line',
+      borderColor: '#999',
+      borderWidth: 1.5,
+      borderDash: [6, 6],
+      pointRadius: 0,
+      fill: false
+    });
+    new Chart(document.getElementById('gapChart').getContext('2d'), {
+      type: 'scatter',
+      data: { datasets },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        animation: false,
+        plugins: {
+          legend: { position: 'top' },
+          tooltip: {
+            callbacks: {
+              label: (c) => {
+                const p = c.raw;
+                if (p.name === undefined) return '';
+                return [p.name, `Gap: ${p.gap > 0 ? '+' : ''}${p.gap.toFixed(0)}`,
+                        `Premium: $${Math.round(p.premium).toLocaleString()}`];
+              }
+            }
+          }
+        },
+        scales: {
+          x: { min: 0, max: 100, title: { display: true, text: 'FEMA Risk Percentile (higher = riskier)' } },
+          y: { min: 0, max: 100, title: { display: true, text: 'Premium Percentile (higher = pricier)' } }
+        }
+      }
+    });
+  } catch(e) {
+    console.error("Failed to load gap index data", e);
+  }
+});
+</script>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 Insurance Data Hub. All rights reserved.</p>
+    
+    <!-- 🆕 법적 고지 페이지 네비게이션 추가 -->
+    <p style="margin: 15px 0; font-size: 1em;">
+      <a href="/about.html" style="color: var(--primary); text-decoration: none; margin: 0 10px; font-weight: bold;">About</a> |
+      <a href="/methodology.html" style="color: var(--primary); text-decoration: none; margin: 0 10px; font-weight: bold;">Methodology</a> |
+      <a href="/privacy.html" style="color: var(--primary); text-decoration: none; margin: 0 10px; font-weight: bold;">Privacy Policy</a> |
+      <a href="/terms.html" style="color: var(--primary); text-decoration: none; margin: 0 10px; font-weight: bold;">Terms of Service</a> |
+      <a href="/contact.html" style="color: var(--primary); text-decoration: none; margin: 0 10px; font-weight: bold;">Contact Us</a>
+    </p>
+
+    <!-- 데이터 네트워크: 허브 링크만 유지 (P0: 푸터 일괄 링크 제거) -->
+    <p style="margin: 15px 0; font-size: 0.9em;">
+      Part of the <a href="https://dataindp.com" style="color: var(--primary); text-decoration: none; font-weight: bold;">DataINDP</a> data network.
+    </p>
+
+    <p class="disclaimer" style="font-size: 0.8em; color: #888; margin-top: 20px;">
+      Climate data: FEMA National Risk Index (Public Domain).<br>
+      Demographics: U.S. Census Bureau ACS 5-Year Estimates (CC0).<br>
+      Insurance premiums: HearthMap / NBER WP 32579 (CC BY 4.0). Fallback: Triple-I / NAIC.<br>
+      Data collected on 2026-12-22.
+    </p>
+  </div>
+</footer>
+</body>
+</html>
