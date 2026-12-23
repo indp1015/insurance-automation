@@ -52,6 +52,7 @@
       <a href="/tax-vs-insurance.html">Insurance vs Tax</a> <!-- 🆕 -->
       <a href="/gap-index.html">Risk-Premium Gap</a> <!-- 🆕 시그니처 지수 -->
       <a href="/rankings.html">Rankings</a>
+      <a href="/top100.html">Top 100</a> <!-- 🆕 연간 에디션 랭킹 -->
       <a href="/rate-filings.html">Rate Filings</a>
       <a href="/underinsurance/index.html">Insurance Guide</a>
       <a href="/blog/index.html">Blog</a>
@@ -62,6 +63,28 @@
 
 <main class="container">
 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Risk-Premium Gap Index \u2014 U.S. County Insurance Risk vs. Premium Pricing, 2026-12-23",
+  "description": "County-level dataset comparing FEMA National Risk Index hazard percentiles with actual measured homeowners insurance premiums (HearthMap, NBER WP 32579) for 2624 U.S. counties. The gap between the two percentiles flags counties where risk is underpriced or premiums are overpriced.",
+  "url": "https://insurance.dataindp.com/gap-index.html",
+  "creator": {"@type": "Organization", "name": "Insurance Data Hub", "url": "https://insurance.dataindp.com"},
+  "temporalCoverage": "2026-12-23",
+  "spatialCoverage": "United States (county level)",
+  "isAccessibleForFree": true,
+  "isBasedOn": "FEMA National Risk Index (public domain); Keys & Mulder, NBER Working Paper 32579 — HearthMap county premiums (CC BY 4.0)",
+  "variableMeasured": [
+    "Risk-Premium Gap (percentile points)",
+    "FEMA NRI Risk Percentile (0-100)",
+    "County Insurance Premium Percentile (0-100)",
+    "Annual Homeowners Insurance Premium (USD)",
+    "FEMA NRI Risk Score",
+    "Pricing Tier (underpriced / aligned / overpriced)"
+  ]
+}
+</script>
 <div class="hero" style="margin-bottom: 20px;">
   <h1>Risk-Premium Gap Index</h1>
   <p>Where homeowners insurance prices <strong>diverge from actual climate risk</strong> — measured for every U.S. county with real premium data.</p>
@@ -803,7 +826,7 @@ document.addEventListener("DOMContentLoaded", async function() {
       Climate data: FEMA National Risk Index (Public Domain).<br>
       Demographics: U.S. Census Bureau ACS 5-Year Estimates (CC0).<br>
       Insurance premiums: HearthMap / NBER WP 32579 (CC BY 4.0). Fallback: Triple-I / NAIC.<br>
-      Data collected on 2026-12-22.
+      Data collected on 2026-12-23.
     </p>
   </div>
 </footer>

@@ -52,6 +52,7 @@
       <a href="/tax-vs-insurance.html">Insurance vs Tax</a> <!-- 🆕 -->
       <a href="/gap-index.html">Risk-Premium Gap</a> <!-- 🆕 시그니처 지수 -->
       <a href="/rankings.html">Rankings</a>
+      <a href="/top100.html">Top 100</a> <!-- 🆕 연간 에디션 랭킹 -->
       <a href="/rate-filings.html">Rate Filings</a>
       <a href="/underinsurance/index.html">Insurance Guide</a>
       <a href="/blog/index.html">Blog</a>
@@ -103,6 +104,26 @@
       <td>Texas Department of Insurance (TDI) public rate filings</td>
       <td>Public record</td>
     </tr>
+    <tr>
+      <td>County DNA — mortgage loan limits</td>
+      <td>FHFA / FHA county loan limits (conforming &amp; FHA 1-unit)</td>
+      <td>Public domain</td>
+    </tr>
+    <tr>
+      <td>County DNA — cost of living</td>
+      <td>BEA Regional Price Parities (RPP) &amp; purchasing power</td>
+      <td>Public domain</td>
+    </tr>
+    <tr>
+      <td>County DNA — solar economics</td>
+      <td>NREL / utility rate data (payback, 25-year ROI)</td>
+      <td>Public domain</td>
+    </tr>
+    <tr>
+      <td>County DNA — property tax</td>
+      <td>County tax assessor data (median tax, effective rate)</td>
+      <td>Public record</td>
+    </tr>
   </tbody>
 </table>
 
@@ -144,16 +165,41 @@
   correlation. Ties share average ranks. A gap is a signal to investigate, not
   proof that a price is wrong: the NRI does not read carriers' filings, and
   local factors (hail claim frequency, fire-station distance, market
-  concentration) can legitimately push premiums above NRI levels.
+  concentration) can legitimately push premiums above NRI levels. The annual
+  <a href="/top100.html">Top 100 most underpriced / overpriced
+  counties</a> ranking is generated from this index and refreshed with each
+  edition year.
+</p>
+<h3>County DNA (Cross-Site Data)</h3>
+<p>
+  Every county page also carries a <strong>County DNA</strong> panel: the five
+  sister sites — housing, mortgage, property tax, cost of living, and solar —
+  are joined to this site's insurance data on the <strong>five-digit county
+  FIPS code</strong>, so a single page shows the same county's median home
+  value, FHA/conforming loan limits, effective property-tax rate, purchasing
+  power, solar payback, and insurance metrics side by side. All figures come
+  from the published sources listed above; numbers are passed through
+  unmodified from each source site. The Risk-Premium Gap tier is part of the
+  DNA, so the same gap value shown on the
+  <a href="/gap-index.html">index page</a> appears on the county
+  page. A county receives a DNA panel only when at least three sister sites
+  have data for it; otherwise the page falls back to plain links to the
+  sister sites.
 </p>
 
 <h2>Update Cadence</h2>
 <p>
-  Data pipeline refreshed 2026-12-22. FEMA NRI updates annually;
+  Data pipeline refreshed 2026-12-23. The whole site regenerates
+  daily on a schedule: the <strong>Risk-Premium Gap Index</strong> and
+  <strong>County DNA</strong> panels are recomputed every day from the latest
+  inputs, and the annual <a href="/top100.html">Top 100</a>
+  edition is rebuilt with each run, carrying its publication year. Underlying
+  sources update on their own cycles — FEMA NRI updates annually;
   ACS 5-Year estimates are released each December (covering the prior five
-  years); HearthMap premiums reflect 2024 county-level costs. Every page
-  displays its coverage period explicitly — currently
-  <strong>Data through 2024</strong> for Census variables.
+  years); HearthMap premiums reflect 2024 county-level costs; the FRED PPI
+  series updates monthly. Every page displays its coverage period explicitly —
+  currently <strong>Data through 2024</strong> for Census
+  variables.
 </p>
 
 <h2>Known Limitations</h2>
@@ -163,6 +209,7 @@
   <li>FEMA NRI measures natural hazard exposure; it does not capture carrier-specific pricing decisions, underwriting restrictions, or state FAIR-plan availability.</li>
   <li>Composite weights reflect editorial judgment; alternative weightings can change rankings, especially for mid-table counties.</li>
   <li>Risk-Premium Gap thresholds (±20 percentile points) are editorial choices; counties near the threshold can change tier between refreshes.</li>
+  <li>County DNA panels appear only where at least three sister sites have county data; other counties show plain sister-site links instead. The cross-site join uses five-digit FIPS codes, so a county with sparse sister-site coverage may lack a panel.</li>
 </ul>
 
 <h2>Contact</h2>
@@ -203,7 +250,7 @@
       Climate data: FEMA National Risk Index (Public Domain).<br>
       Demographics: U.S. Census Bureau ACS 5-Year Estimates (CC0).<br>
       Insurance premiums: HearthMap / NBER WP 32579 (CC BY 4.0). Fallback: Triple-I / NAIC.<br>
-      Data collected on 2026-12-22.
+      Data collected on 2026-12-23.
     </p>
   </div>
 </footer>
