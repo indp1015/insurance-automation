@@ -35,7 +35,7 @@
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2850461542641038" crossorigin="anonymous"></script>
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-RPS0MR3SX5"></script>
-  <!-- 🆕 Chart.js 차트 라이브러리 추가 -->
+  <!-- 🆕 Chart.js library added -->
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
 </head>
 <body>
@@ -47,12 +47,12 @@
     </div>
     <nav>
       <a href="/">Home</a>
-      <a href="/calculator.html">Calculator</a> <!-- 🆕 추가 -->
-      <a href="/correlations.html">Correlation Map</a> <!-- 🆕 추가 -->
+      <a href="/calculator.html">Calculator</a> <!-- 🆕 added -->
+      <a href="/correlations.html">Correlation Map</a> <!-- 🆕 added -->
       <a href="/tax-vs-insurance.html">Insurance vs Tax</a> <!-- 🆕 -->
-      <a href="/gap-index.html">Risk-Premium Gap</a> <!-- 🆕 시그니처 지수 -->
+      <a href="/gap-index.html">Risk-Premium Gap</a> <!-- 🆕 signature index -->
       <a href="/rankings.html">Rankings</a>
-      <a href="/top100.html">Top 100</a> <!-- 🆕 연간 에디션 랭킹 -->
+      <a href="/top100.html">Top 100</a> <!-- 🆕 annual edition ranking -->
       <a href="/rate-filings.html">Rate Filings</a>
       <a href="/underinsurance/index.html">Insurance Guide</a>
       <a href="/blog/index.html">Blog</a>
@@ -67,11 +67,11 @@
 {
   "@context": "https://schema.org",
   "@type": "Dataset",
-  "name": "Risk-Premium Gap Index \u2014 U.S. County Insurance Risk vs. Premium Pricing, 2026-12-23",
+  "name": "Risk-Premium Gap Index \u2014 U.S. County Insurance Risk vs. Premium Pricing, 2026-12-24",
   "description": "County-level dataset comparing FEMA National Risk Index hazard percentiles with actual measured homeowners insurance premiums (HearthMap, NBER WP 32579) for 2624 U.S. counties. The gap between the two percentiles flags counties where risk is underpriced or premiums are overpriced.",
   "url": "https://insurance.dataindp.com/gap-index.html",
   "creator": {"@type": "Organization", "name": "Insurance Data Hub", "url": "https://insurance.dataindp.com"},
-  "temporalCoverage": "2026-12-23",
+  "temporalCoverage": "2026-12-24",
   "spatialCoverage": "United States (county level)",
   "isAccessibleForFree": true,
   "isBasedOn": "FEMA National Risk Index (public domain); Keys & Mulder, NBER Working Paper 32579 — HearthMap county premiums (CC BY 4.0)",
@@ -127,7 +127,7 @@
 </div>
 
 
-<!-- 🆕 전국 보험료 추이 (시간에 따른 변화) -->
+<!-- 🆕 National premium trend (change over time) -->
 <div class="card" style="margin-bottom: 20px;">
   <h2>📈 How We Got Here: U.S. Insurance Premium Cost Trend</h2>
   <p style="font-size: 0.9em; color: #666;">
@@ -139,7 +139,7 @@
   </div>
 </div>
 
-<!-- 🆕 시그니처 산점도 -->
+<!-- 🆕 Signature scatter plot -->
 <div class="card" style="margin-bottom: 20px;">
   <h2>🗺️ The Gap Map: Risk vs. Price</h2>
   <p style="font-size: 0.9em; color: #666;">
@@ -705,7 +705,7 @@ document.addEventListener("DOMContentLoaded", async function() {
     const res = await fetch('/static/gap_index.json');
     const data = await res.json();
 
-    // ── 1. 전국 보험료 PPI 추이 (2015 → 최신, 월별) ──
+    // ── 1. National premium PPI trend (2015 → latest, monthly) ──
     const ppi = data.ppi || { dates: [], values: [] };
     new Chart(document.getElementById('ppiChart').getContext('2d'), {
       type: 'line',
@@ -739,7 +739,7 @@ document.addEventListener("DOMContentLoaded", async function() {
       }
     });
 
-    // ── 2. 갭 산점도 (risk percentile vs premium percentile) ──
+    // ── 2. Gap scatter (risk percentile vs premium percentile) ──
     const tierColors = {
       underpriced: { bg: 'rgba(230, 126, 34, 0.75)', border: 'rgba(230, 126, 34, 1)' },
       overpriced:  { bg: 'rgba(44, 95, 138, 0.75)',  border: 'rgba(44, 95, 138, 1)' },
@@ -759,7 +759,7 @@ document.addEventListener("DOMContentLoaded", async function() {
       pointRadius: tier === 'aligned' ? 2 : 3.5,
       pointHoverRadius: 6
     }));
-    // 대각선(y=x) 기준선
+    // diagonal (y=x) baseline
     datasets.push({
       label: 'Risk = Price',
       data: [{ x: 0, y: 0 }, { x: 100, y: 100 }],
@@ -808,7 +808,7 @@ document.addEventListener("DOMContentLoaded", async function() {
   <div class="container">
     <p>&copy; 2026 Insurance Data Hub. All rights reserved.</p>
     
-    <!-- 🆕 법적 고지 페이지 네비게이션 추가 -->
+    <!-- 🆕 Add legal notices navigation -->
     <p style="margin: 15px 0; font-size: 1em;">
       <a href="/about.html" style="color: var(--primary); text-decoration: none; margin: 0 10px; font-weight: bold;">About</a> |
       <a href="/methodology.html" style="color: var(--primary); text-decoration: none; margin: 0 10px; font-weight: bold;">Methodology</a> |
@@ -817,7 +817,7 @@ document.addEventListener("DOMContentLoaded", async function() {
       <a href="/contact.html" style="color: var(--primary); text-decoration: none; margin: 0 10px; font-weight: bold;">Contact Us</a>
     </p>
 
-    <!-- 데이터 네트워크: 허브 링크만 유지 (P0: 푸터 일괄 링크 제거) -->
+    <!-- Data network: hub links only (P0: bulk footer link removal) -->
     <p style="margin: 15px 0; font-size: 0.9em;">
       Part of the <a href="https://dataindp.com" style="color: var(--primary); text-decoration: none; font-weight: bold;">DataINDP</a> data network.
     </p>
@@ -826,7 +826,7 @@ document.addEventListener("DOMContentLoaded", async function() {
       Climate data: FEMA National Risk Index (Public Domain).<br>
       Demographics: U.S. Census Bureau ACS 5-Year Estimates (CC0).<br>
       Insurance premiums: HearthMap / NBER WP 32579 (CC BY 4.0). Fallback: Triple-I / NAIC.<br>
-      Data collected on 2026-12-23.
+      Data collected on 2026-12-24.
     </p>
   </div>
 </footer>

@@ -35,7 +35,7 @@
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2850461542641038" crossorigin="anonymous"></script>
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-RPS0MR3SX5"></script>
-  <!-- 🆕 Chart.js 차트 라이브러리 추가 -->
+  <!-- 🆕 Chart.js library added -->
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
 </head>
 <body>
@@ -47,12 +47,12 @@
     </div>
     <nav>
       <a href="/">Home</a>
-      <a href="/calculator.html">Calculator</a> <!-- 🆕 추가 -->
-      <a href="/correlations.html">Correlation Map</a> <!-- 🆕 추가 -->
+      <a href="/calculator.html">Calculator</a> <!-- 🆕 added -->
+      <a href="/correlations.html">Correlation Map</a> <!-- 🆕 added -->
       <a href="/tax-vs-insurance.html">Insurance vs Tax</a> <!-- 🆕 -->
-      <a href="/gap-index.html">Risk-Premium Gap</a> <!-- 🆕 시그니처 지수 -->
+      <a href="/gap-index.html">Risk-Premium Gap</a> <!-- 🆕 signature index -->
       <a href="/rankings.html">Rankings</a>
-      <a href="/top100.html">Top 100</a> <!-- 🆕 연간 에디션 랭킹 -->
+      <a href="/top100.html">Top 100</a> <!-- 🆕 annual edition ranking -->
       <a href="/rate-filings.html">Rate Filings</a>
       <a href="/underinsurance/index.html">Insurance Guide</a>
       <a href="/blog/index.html">Blog</a>
@@ -69,7 +69,7 @@
 </div>
 
 <div class="interactive-grid">
-  <!-- 입력 영역 -->
+  <!-- Input area -->
   <div class="card">
     <h2>1. Financial Details</h2>
     
@@ -18897,7 +18897,7 @@
     </button>
   </div>
 
-  <!-- 결과 영역 -->
+  <!-- Result area -->
   <div class="card" id="resultCard" style="display: none; background: #f0f4f8; border-top: 5px solid var(--primary);">
     <h2>2. Monthly Breakdown</h2>
     
@@ -18906,7 +18906,7 @@
       <h3 id="resCountyName" style="margin: 5px 0 0 0; color: var(--primary);">-</h3>
     </div>
 
-    <!-- 🆕 경고창 (보험료 > 재산세일 때) -->
+    <!-- 🆕 Warning box (when premium > property tax) -->
     <div id="warningBox" style="display: none; background: #fff3cd; color: #856404; padding: 10px; border-radius: 6px; margin-bottom: 15px; font-size: 0.9em; border-left: 4px solid #ffc107;">
       ⚠️ <strong>Warning:</strong> Insurance costs are higher than property taxes in this county!
     </div>
@@ -18929,12 +18929,12 @@
       <strong id="resTotal" style="font-size: 1.5em; color: var(--accent);">$0</strong>
     </div>
 
-    <!-- 🆕 차트 시각화 -->
+    <!-- 🆕 Chart visualization -->
     <div style="position: relative; height: 200px; width: 100%;">
       <canvas id="costChart"></canvas>
     </div>
     
-        <!-- 🆕 교차 링크 -->
+        <!-- 🆕 Cross links -->
     <div style="margin-top: 20px; padding-top: 15px; border-top: 1px dashed #ccc;">
       <p style="font-size: 0.9em; margin-bottom: 10px; color: #666;">Continue your research:</p>
       <a id="mortgageLink" href="#"
@@ -18978,18 +18978,18 @@ function calculateCosts() {
     return;
   }
 
-  // 데이터 추출
+  // Extract data
   let taxRate = parseFloat(selectedOption.getAttribute('data-tax')) || 0;
   let basePremium = parseFloat(selectedOption.getAttribute('data-premium')) || 0;
-  if (taxRate > 0.1) taxRate = taxRate / 100; // % -> 소수점 변환
+  if (taxRate > 0.1) taxRate = taxRate / 100; // % -> decimal conversion
 
-  // 🆕 보험료 자기부담금 할인 로직 (Deductible이 높을수록 보험료 낮아짐)
+  // 🆕 Premium deductible discount logic (higher deductible = lower premium)
   let premiumMultiplier = 1.0;
   if (deductible === 2000) premiumMultiplier = 0.92;
   if (deductible === 5000) premiumMultiplier = 0.82;
   const annualPremium = basePremium * premiumMultiplier;
 
-  // 월별 계산
+  // Monthly calculation
   const loanAmount = homePrice * (1 - downPct / 100);
   const monthlyRate = (rate / 100) / 12;
   const numPayments = 30 * 12;
@@ -19005,23 +19005,23 @@ function calculateCosts() {
   const monthlyIns = annualPremium / 12;
   const totalMonthly = pi + monthlyTax + monthlyIns;
 
-  // 결과 표시
+  // Display results
   document.getElementById('resCountyName').textContent = input;
   document.getElementById('resMortgage').textContent = '$' + Math.round(pi).toLocaleString();
   document.getElementById('resTax').textContent = '$' + Math.round(monthlyTax).toLocaleString();
   document.getElementById('resInsurance').textContent = '$' + Math.round(monthlyIns).toLocaleString();
   document.getElementById('resTotal').textContent = '$' + Math.round(totalMonthly).toLocaleString();
-    // 🆕 선택된 카운티의 FIPS / 주 약자 추출
+    // 🆕 Extract selected county FIPS / state abbr
   const selectedFips  = selectedOption.getAttribute('data-fips')  || '';
   const selectedState = selectedOption.getAttribute('data-state') || '';
 
-  // 🆕 교차 링크 URL 생성 (모기지 계산기)
+  // 🆕 Build cross-link URLs (mortgage calculator)
   const mortgageUrl =
     `https://mortgage.dataindp.com/calculator.html?state=${encodeURIComponent(selectedState)}` +
     `&county=${encodeURIComponent(selectedFips)}` +
     `&price=${encodeURIComponent(homePrice)}`;
 
-  // 🆕 재산세 계산기 URL — 아래 도메인은 실제 URL로 교체 필요
+  // 🆕 Property tax calculator URL — replace domain below with real URL
   const taxUrl =
     `https://propertytax.dataindp.com/calculator.html?state=${encodeURIComponent(selectedState)}` +
     `&county=${encodeURIComponent(selectedFips)}` +
@@ -19032,7 +19032,7 @@ function calculateCosts() {
   if (mortgageLinkEl) mortgageLinkEl.href = mortgageUrl;
   if (taxLinkEl)      taxLinkEl.href      = taxUrl;
   
-  // 🆕 경고창 표시
+  // 🆕 Show warning box
   const warningBox = document.getElementById('warningBox');
   if (annualPremium > annualTax) {
     warningBox.style.display = 'block';
@@ -19042,8 +19042,8 @@ function calculateCosts() {
   
   document.getElementById('resultCard').style.display = 'block';
 
-  // 🆕 차트 렌더링 (Doughnut Chart)
-  if (chartInstance) chartInstance.destroy(); // 기존 차트 삭제
+  // 🆕 Render chart (Doughnut Chart)
+  if (chartInstance) chartInstance.destroy(); // destroy existing chart
   const ctx = document.getElementById('costChart').getContext('2d');
   chartInstance = new Chart(ctx, {
     type: 'doughnut',
@@ -19079,7 +19079,7 @@ function calculateCosts() {
   <div class="container">
     <p>&copy; 2026 Insurance Data Hub. All rights reserved.</p>
     
-    <!-- 🆕 법적 고지 페이지 네비게이션 추가 -->
+    <!-- 🆕 Add legal notices navigation -->
     <p style="margin: 15px 0; font-size: 1em;">
       <a href="/about.html" style="color: var(--primary); text-decoration: none; margin: 0 10px; font-weight: bold;">About</a> |
       <a href="/methodology.html" style="color: var(--primary); text-decoration: none; margin: 0 10px; font-weight: bold;">Methodology</a> |
@@ -19088,7 +19088,7 @@ function calculateCosts() {
       <a href="/contact.html" style="color: var(--primary); text-decoration: none; margin: 0 10px; font-weight: bold;">Contact Us</a>
     </p>
 
-    <!-- 데이터 네트워크: 허브 링크만 유지 (P0: 푸터 일괄 링크 제거) -->
+    <!-- Data network: hub links only (P0: bulk footer link removal) -->
     <p style="margin: 15px 0; font-size: 0.9em;">
       Part of the <a href="https://dataindp.com" style="color: var(--primary); text-decoration: none; font-weight: bold;">DataINDP</a> data network.
     </p>
@@ -19097,7 +19097,7 @@ function calculateCosts() {
       Climate data: FEMA National Risk Index (Public Domain).<br>
       Demographics: U.S. Census Bureau ACS 5-Year Estimates (CC0).<br>
       Insurance premiums: HearthMap / NBER WP 32579 (CC BY 4.0). Fallback: Triple-I / NAIC.<br>
-      Data collected on 2026-12-23.
+      Data collected on 2026-12-24.
     </p>
   </div>
 </footer>

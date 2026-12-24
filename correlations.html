@@ -35,7 +35,7 @@
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2850461542641038" crossorigin="anonymous"></script>
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-RPS0MR3SX5"></script>
-  <!-- 🆕 Chart.js 차트 라이브러리 추가 -->
+  <!-- 🆕 Chart.js library added -->
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
 </head>
 <body>
@@ -47,12 +47,12 @@
     </div>
     <nav>
       <a href="/">Home</a>
-      <a href="/calculator.html">Calculator</a> <!-- 🆕 추가 -->
-      <a href="/correlations.html">Correlation Map</a> <!-- 🆕 추가 -->
+      <a href="/calculator.html">Calculator</a> <!-- 🆕 added -->
+      <a href="/correlations.html">Correlation Map</a> <!-- 🆕 added -->
       <a href="/tax-vs-insurance.html">Insurance vs Tax</a> <!-- 🆕 -->
-      <a href="/gap-index.html">Risk-Premium Gap</a> <!-- 🆕 시그니처 지수 -->
+      <a href="/gap-index.html">Risk-Premium Gap</a> <!-- 🆕 signature index -->
       <a href="/rankings.html">Rankings</a>
-      <a href="/top100.html">Top 100</a> <!-- 🆕 연간 에디션 랭킹 -->
+      <a href="/top100.html">Top 100</a> <!-- 🆕 annual edition ranking -->
       <a href="/rate-filings.html">Rate Filings</a>
       <a href="/underinsurance/index.html">Insurance Guide</a>
       <a href="/blog/index.html">Blog</a>
@@ -68,7 +68,7 @@
   <p>Does higher climate risk lead to higher insurance burdens?</p>
 </div>
 
-<!-- 🆕 인사이트 카드 (일반인용 해석) -->
+<!-- 🆕 Insight card (plain-language interpretation) -->
 <div class="card" style="background: #f0f4f8; border-left: 5px solid var(--primary); margin-bottom: 20px;">
   <h2 style="margin-top: 0; color: var(--primary);">💡 What does this chart tell us?</h2>
   <p>Counties in the <strong>top-right corner</strong> face a <strong>"double threat"</strong>: high climate risk and a high insurance burden. Notice the dense cluster of large bubbles (high population) in this zone—particularly in states like <strong>Florida and Louisiana</strong>—indicating that millions of Americans are facing rising insurance costs due to climate risks.</p>
@@ -78,12 +78,12 @@
 </div>
 
 <div class="card">
-  <!-- 🆕 주(State) 하이라이트 필터 -->
+  <!-- 🆕 State highlight filter -->
   <div style="display: flex; justify-content: center; align-items: center; margin-bottom: 20px; gap: 10px;">
     <label for="stateFilter" style="font-weight: bold; color: var(--primary);">Highlight a State:</label>
     <select id="stateFilter" style="padding: 8px 12px; border-radius: 6px; border: 1px solid #ccc; font-size: 1em; cursor: pointer;">
       <option value="ALL">Show All Counties</option>
-      <!-- 🆕 나머지 주(State)는 JavaScript가 자동으로 채웁니다 -->
+      <!-- 🆕 Remaining states auto-filled by JavaScript -->
     </select>
   </div>
 
@@ -115,20 +115,20 @@ document.addEventListener("DOMContentLoaded", async function() {
           y: c.raw.insurance_burden * 100, 
           r: Math.max(3, Math.min(radius, 30)),
           name: `${c.county_name}, ${c.state_abbr}`,
-          state_abbr: c.state_abbr, // 🆕 주 필터링용 데이터 추가
+          state_abbr: c.state_abbr, // 🆕 add state for filtering
           pop: c.raw.population ? c.raw.population.toLocaleString() : 'N/A',
         });
       }
     });
 
-    // 🆕 1. 데이터에서 고유한 주(State) 목록 추출 및 정렬
+    // 🆕 1. Extract and sort unique states from data
     const uniqueStates = new Set();
     Object.values(data.counties).forEach(c => {
       if (c.state_abbr) uniqueStates.add(c.state_abbr);
     });
     const sortedStates = Array.from(uniqueStates).sort();
 
-    // 🆕 2. 주 이름 전체 이름 매핑 (알파벳 약자 -> 전체 이름)
+    // 🆕 2. Map state abbreviations -> full names
     const stateNames = {
       "AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California",
       "CO": "Colorado", "CT": "Connecticut", "DE": "Delaware", "FL": "Florida", "GA": "Georgia",
@@ -143,14 +143,14 @@ document.addEventListener("DOMContentLoaded", async function() {
       "DC": "District of Columbia", "PR": "Puerto Rico"
     };
 
-    // 🆕 3. 드롭다운 메뉴에 주(State) 옵션 동적 추가
+    // 🆕 3. Dynamically add state options to dropdown
     const selectEl = document.getElementById('stateFilter');
     sortedStates.forEach(stateAbbr => {
       const option = document.createElement('option');
       option.value = stateAbbr;
       option.textContent = stateNames[stateAbbr] || stateAbbr;
       
-      // 만약 하이라이트하고 싶은 주요 주가 있다면 여기서 스타일을 다르게 줄 수 있습니다.
+      // Style key states differently here if desired.
       if (stateAbbr === 'FL') option.textContent += ' (High Risk)';
       
       selectEl.appendChild(option);
@@ -164,7 +164,7 @@ document.addEventListener("DOMContentLoaded", async function() {
         datasets: [{
           label: 'U.S. Counties',
           data: points,
-          backgroundColor: 'rgba(26, 61, 92, 0.4)', // 기본: 반투명 네이비
+          backgroundColor: 'rgba(26, 61, 92, 0.4)', // default: semi-transparent navy
           borderColor: 'rgba(26, 61, 92, 0.8)',
           borderWidth: 1
         }]
@@ -202,17 +202,17 @@ document.addEventListener("DOMContentLoaded", async function() {
       }
     });
 
-    // 🆕 필터 이벤트 리스너 추가
+    // 🆕 add filter event listener
     document.getElementById('stateFilter').addEventListener('change', function(e) {
       const selectedState = e.target.value;
       const dataset = chartInstance.data.datasets[0];
       
-      // 점들의 색상을 상태에 따라 변경
+      // Change point colors by selection
       dataset.backgroundColor = dataset.data.map(p => {
-        if (selectedState === 'ALL') return 'rgba(26, 61, 92, 0.4)'; // 전체보기
-        return p.state_abbr === selectedState 
-          ? 'rgba(230, 126, 34, 0.8)' // 선택된 주: 진한 오렌지색
-          : 'rgba(200, 200, 200, 0.1)'; // 나머지: 투명한 회색
+        if (selectedState === 'ALL') return 'rgba(26, 61, 92, 0.4)'; // show all
+        return p.state_abbr === selectedState
+          ? 'rgba(230, 126, 34, 0.8)' // selected state: strong orange
+          : 'rgba(200, 200, 200, 0.1)'; // rest: transparent gray
       });
 
       dataset.borderColor = dataset.data.map(p => {
@@ -237,7 +237,7 @@ document.addEventListener("DOMContentLoaded", async function() {
   <div class="container">
     <p>&copy; 2026 Insurance Data Hub. All rights reserved.</p>
     
-    <!-- 🆕 법적 고지 페이지 네비게이션 추가 -->
+    <!-- 🆕 Add legal notices navigation -->
     <p style="margin: 15px 0; font-size: 1em;">
       <a href="/about.html" style="color: var(--primary); text-decoration: none; margin: 0 10px; font-weight: bold;">About</a> |
       <a href="/methodology.html" style="color: var(--primary); text-decoration: none; margin: 0 10px; font-weight: bold;">Methodology</a> |
@@ -246,7 +246,7 @@ document.addEventListener("DOMContentLoaded", async function() {
       <a href="/contact.html" style="color: var(--primary); text-decoration: none; margin: 0 10px; font-weight: bold;">Contact Us</a>
     </p>
 
-    <!-- 데이터 네트워크: 허브 링크만 유지 (P0: 푸터 일괄 링크 제거) -->
+    <!-- Data network: hub links only (P0: bulk footer link removal) -->
     <p style="margin: 15px 0; font-size: 0.9em;">
       Part of the <a href="https://dataindp.com" style="color: var(--primary); text-decoration: none; font-weight: bold;">DataINDP</a> data network.
     </p>
@@ -255,7 +255,7 @@ document.addEventListener("DOMContentLoaded", async function() {
       Climate data: FEMA National Risk Index (Public Domain).<br>
       Demographics: U.S. Census Bureau ACS 5-Year Estimates (CC0).<br>
       Insurance premiums: HearthMap / NBER WP 32579 (CC BY 4.0). Fallback: Triple-I / NAIC.<br>
-      Data collected on 2026-12-23.
+      Data collected on 2026-12-24.
     </p>
   </div>
 </footer>

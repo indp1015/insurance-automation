@@ -138,7 +138,7 @@ nav a:hover {
 }
 
 /* ==========================================
-   모바일 화면 최적화 (Mobile Responsive)
+   Mobile responsive optimization
    ========================================== */
 @media (max-width: 768px) {
   .site-header .container { padding: 10px 15px; }
@@ -176,9 +176,9 @@ nav a:hover {
 }
 
 /* ==========================================
-   ✅ 계산기 입력 폼 (통합 정의)
-   - 기존 파일의 중복 .input-row 정의 4개를 여기 1개로 통합
-   - flex + min-width:0 + box-sizing 으로 모바일 겹침/라인 어긋남 원천 차단
+   ✅ Calculator input form (unified definition)
+   - Consolidated 4 duplicate .input-row definitions into one
+   - flex + min-width:0 + box-sizing prevents mobile overlap/misalignment
    ========================================== */
 .input-row {
   display: flex;
@@ -187,13 +187,13 @@ nav a:hover {
   margin-bottom: 20px;
 }
 
-/* 각 입력 그룹이 동일 비율을 갖고, 콘텐츠가 넘칠 때 축소되도록 */
+/* Each input group gets equal share and shrinks on overflow */
 .input-row > * {
   flex: 1 1 0;
-  min-width: 0;          /* flex 자식의 min-width:auto 기본값 차단 */
+  min-width: 0;          /* block flex child default min-width:auto */
 }
 
-/* 입력창 자체가 부모 폭을 넘지 않도록 통일 */
+/* Keep inputs from exceeding parent width */
 input[type="text"],
 input[type="number"],
 input[type="email"],
@@ -211,21 +211,21 @@ textarea {
 }
 select { background: #fff; }
 
-/* 라벨은 일관되게 블록 + 하단 여백 */
+/* Labels: consistent block + bottom margin */
 .input-row label {
   display: block;
   font-weight: bold;
   margin-bottom: 5px;
 }
 
-/* 모바일(≤600px): 1열 스택 */
+/* Mobile (≤600px): single-column stack */
 @media (max-width: 600px) {
   .input-row {
     flex-direction: column;
     gap: 15px;
   }
 }
-/* 🆕 Underinsurance 체크리스트 */
+/* 🆕 Underinsurance checklist */
 .risk-check-item {
   display: flex;
   align-items: flex-start;

@@ -35,7 +35,7 @@
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2850461542641038" crossorigin="anonymous"></script>
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-RPS0MR3SX5"></script>
-  <!-- 🆕 Chart.js 차트 라이브러리 추가 -->
+  <!-- 🆕 Chart.js library added -->
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
 </head>
 <body>
@@ -47,12 +47,12 @@
     </div>
     <nav>
       <a href="/">Home</a>
-      <a href="/calculator.html">Calculator</a> <!-- 🆕 추가 -->
-      <a href="/correlations.html">Correlation Map</a> <!-- 🆕 추가 -->
+      <a href="/calculator.html">Calculator</a> <!-- 🆕 added -->
+      <a href="/correlations.html">Correlation Map</a> <!-- 🆕 added -->
       <a href="/tax-vs-insurance.html">Insurance vs Tax</a> <!-- 🆕 -->
-      <a href="/gap-index.html">Risk-Premium Gap</a> <!-- 🆕 시그니처 지수 -->
+      <a href="/gap-index.html">Risk-Premium Gap</a> <!-- 🆕 signature index -->
       <a href="/rankings.html">Rankings</a>
-      <a href="/top100.html">Top 100</a> <!-- 🆕 연간 에디션 랭킹 -->
+      <a href="/top100.html">Top 100</a> <!-- 🆕 annual edition ranking -->
       <a href="/rate-filings.html">Rate Filings</a>
       <a href="/underinsurance/index.html">Insurance Guide</a>
       <a href="/blog/index.html">Blog</a>
@@ -68,7 +68,7 @@
   <p>Explore county-level climate hazards, insurance affordability, and housing resilience across 3,100+ U.S. counties.</p>
 </div>
 
-<!-- 🆕 검색 및 위치 기능 (콤보박스 포함) -->
+<!-- 🆕 Search and location features (incl. combobox) -->
 <div class="card" style="margin-bottom: 20px; background: #f8f9fa;">
   <h2 style="font-size: 1.2em; margin-top: 0; color: var(--primary);">🔍 Find Insurance Risk for Your Area</h2>
   
@@ -97,7 +97,7 @@
       📍 Use my location
     </span>
     <span style="color: #ccc;">|</span>
-    <!-- 동적 인기 카운티 링크 (JS로 채워짐) -->
+    <!-- Dynamic popular county links (filled by JS) -->
     <span id="popularLinks">Popular: Loading...</span>
   </div>
   <div id="searchError" style="color: #c0392b; margin-top: 10px; font-size: 0.9em; display: none;"></div>
@@ -114,7 +114,7 @@
   </div>
 </div>
 
-<!-- 🆕 슬라이더 컨트롤 패널 -->
+<!-- 🆕 Slider control panel -->
 <div class="card" style="margin-bottom: 20px;">
   <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:15px;">
     <h2 style="margin:0;">Customize Weights</h2>
@@ -215,7 +215,7 @@
   </div>
 </div>
 
-<!-- 🆕 애드센스 승인을 위한 텍스트 보강 (Thin Content 해결) -->
+<!-- 🆕 Text enrichment for AdSense approval (fixes Thin Content) -->
 <div class="card" style="margin-top: 30px; background: #fff;">
   <h2 style="color: var(--primary); font-size: 1.4em; border-bottom: 2px solid var(--border); padding-bottom: 10px;">Understanding U.S. Insurance Risk & Climate Data</h2>
   
@@ -242,7 +242,7 @@
   </p>
 </div>
 
-<!-- 🆕 검색, 인기 링크, 위치 기능을 위한 통합 스크립트 -->
+<!-- 🆕 Unified script for search, popular links, and location -->
 <script>
 document.addEventListener("DOMContentLoaded", function() {
     const searchInput = document.getElementById('searchInput');
@@ -255,7 +255,7 @@ document.addEventListener("DOMContentLoaded", function() {
     let allCounties = [];
     let isDataLoaded = false;
 
-    // 1. 카운티 메타데이터 로드
+    // 1. Load county metadata
     fetch("/static/counties_metadata.json")
         .then(res => res.json())
         .then(data => {
@@ -263,7 +263,7 @@ document.addEventListener("DOMContentLoaded", function() {
                 allCounties = Object.values(data.counties);
                 isDataLoaded = true;
                 
-                // 인기 카운티 링크 동적 생성 (LA, Harris, Miami-Dade)
+                // Generate popular county links dynamically (LA, Harris, Miami-Dade)
                 const targets = [
                     { name: "Los Angeles", state: "CA" },
                     { name: "Harris", state: "TX" },
@@ -290,7 +290,7 @@ document.addEventListener("DOMContentLoaded", function() {
             popularLinks.innerHTML = "Popular: Data unavailable";
         });
 
-    // 2. 자동완성(콤보박스) 기능
+    // 2. Autocomplete (combobox) feature
     searchInput.addEventListener('input', function() {
         const query = this.value.toLowerCase().trim();
         suggestionsBox.innerHTML = '';
@@ -302,11 +302,11 @@ document.addEventListener("DOMContentLoaded", function() {
 
         if (!isDataLoaded) return;
 
-        // 이름이나 주(State)로 검색
+        // Search by name or state
         const matches = allCounties.filter(c => 
             c.name.toLowerCase().includes(query) || 
             `${c.name}, ${c.state}`.toLowerCase().includes(query)
-        ).slice(0, 10); // 최대 10개
+        ).slice(0, 10); // max 10
 
         if (matches.length > 0) {
             matches.forEach(match => {
@@ -314,7 +314,7 @@ document.addEventListener("DOMContentLoaded", function() {
                 div.className = 'suggestion-item';
                 div.innerHTML = `<strong>${match.name}</strong>, ${match.state}`;
                 div.onclick = () => {
-                    window.location.href = match.url; // JSON에 있는 정확한 URL 사용
+                    window.location.href = match.url; // Use exact URL from JSON
                 };
                 suggestionsBox.appendChild(div);
             });
@@ -324,14 +324,14 @@ document.addEventListener("DOMContentLoaded", function() {
         }
     });
 
-    // 외부 클릭 시 콤보박스 닫기
+    // Close combobox on outside click
     document.addEventListener('click', function(e) {
         if (e.target !== searchInput && !suggestionsBox.contains(e.target)) {
             suggestionsBox.style.display = 'none';
         }
     });
 
-    // 3. Find 버튼 클릭 (엔터키 포함)
+    // 3. Find button click (incl. Enter key)
     searchBtn.addEventListener('click', function() {
         const query = searchInput.value.toLowerCase().trim();
         if (!query) {
@@ -346,13 +346,13 @@ document.addEventListener("DOMContentLoaded", function() {
             return;
         }
 
-        // 정확히 일치하는 카운티 찾기
+        // Find exact county match
         let match = allCounties.find(c => 
             c.name.toLowerCase() === query || 
             `${c.name}, ${c.state}`.toLowerCase() === query
         );
         
-        // 없으면 부분 일치하는 첫 번째 카운티
+        // Otherwise, first partial match
         if (!match) {
             match = allCounties.find(c => 
                 c.name.toLowerCase().includes(query) || 
@@ -398,7 +398,7 @@ document.addEventListener("DOMContentLoaded", function() {
                             const county = data.address.county || data.address.city || '';
                             const state = data.address.state || '';
                             
-                            // "County" 단어 제거
+                            // Strip "County" suffix
                             const cleanCounty = county.replace(/ County$/i, '').trim();
                             
                             if (!cleanCounty) {
@@ -415,7 +415,7 @@ document.addEventListener("DOMContentLoaded", function() {
                             if (match) {
                                 window.location.href = match.url;
                             } else {
-                                // 못 찾으면 검색창에 입력
+                                // If not found, fill the search input
                                 searchInput.value = `${cleanCounty}, ${state}`;
                                 searchError.textContent = `Found ${cleanCounty}, ${state}. Press "Find" to search.`;
                                 searchError.style.color = '#28a745';
@@ -472,7 +472,7 @@ document.addEventListener("DOMContentLoaded", function() {
   <div class="container">
     <p>&copy; 2026 Insurance Data Hub. All rights reserved.</p>
     
-    <!-- 🆕 법적 고지 페이지 네비게이션 추가 -->
+    <!-- 🆕 Add legal notices navigation -->
     <p style="margin: 15px 0; font-size: 1em;">
       <a href="/about.html" style="color: var(--primary); text-decoration: none; margin: 0 10px; font-weight: bold;">About</a> |
       <a href="/methodology.html" style="color: var(--primary); text-decoration: none; margin: 0 10px; font-weight: bold;">Methodology</a> |
@@ -481,7 +481,7 @@ document.addEventListener("DOMContentLoaded", function() {
       <a href="/contact.html" style="color: var(--primary); text-decoration: none; margin: 0 10px; font-weight: bold;">Contact Us</a>
     </p>
 
-    <!-- 데이터 네트워크: 허브 링크만 유지 (P0: 푸터 일괄 링크 제거) -->
+    <!-- Data network: hub links only (P0: bulk footer link removal) -->
     <p style="margin: 15px 0; font-size: 0.9em;">
       Part of the <a href="https://dataindp.com" style="color: var(--primary); text-decoration: none; font-weight: bold;">DataINDP</a> data network.
     </p>
@@ -490,7 +490,7 @@ document.addEventListener("DOMContentLoaded", function() {
       Climate data: FEMA National Risk Index (Public Domain).<br>
       Demographics: U.S. Census Bureau ACS 5-Year Estimates (CC0).<br>
       Insurance premiums: HearthMap / NBER WP 32579 (CC BY 4.0). Fallback: Triple-I / NAIC.<br>
-      Data collected on 2026-12-23.
+      Data collected on 2026-12-24.
     </p>
   </div>
 </footer>
