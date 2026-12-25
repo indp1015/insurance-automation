@@ -251,6 +251,35 @@ select { background: #fff; }
   color: #1a3d5c;
   font-weight: 500;
 }
+/* P1-4: "Data as of" freshness badge in the footer (light footer theme) */
+.data-as-of {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 10px;
+  background: rgba(39, 174, 96, 0.14);
+  color: #1e8449;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+/* P1-5: dataset download block on the About page */
+.dataset-download {
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: 6px;
+  background: var(--primary);
+  color: #ffffff !important;
+  font-weight: 600;
+  text-decoration: none;
+}
+.dataset-download:hover {
+  background: #244f78;
+}
+.dataset-note {
+  display: block;
+  margin-top: 6px;
+  font-size: 0.85rem;
+  color: #667;
+}
 /* P1: COUNTY LINKS (similar counties) */
 .county-links {
   list-style: none;

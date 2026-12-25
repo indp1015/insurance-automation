@@ -1,0 +1,2625 @@
+county_fips,county_name,state,avg_annual_premium_2024
+01001,Autauga,Alabama,2040.0
+01003,Baldwin,Alabama,3007.0
+01005,Barbour,Alabama,2085.0
+01007,Bibb,Alabama,2183.0
+01009,Blount,Alabama,2234.0
+01011,Bullock,Alabama,2509.0
+01013,Butler,Alabama,2025.0
+01015,Calhoun,Alabama,2063.0
+01017,Chambers,Alabama,1773.0
+01019,Cherokee,Alabama,2208.0
+01021,Chilton,Alabama,2261.0
+01023,Choctaw,Alabama,2506.0
+01025,Clarke,Alabama,2659.0
+01027,Clay,Alabama,2213.0
+01029,Cleburne,Alabama,2263.0
+01031,Coffee,Alabama,2308.0
+01033,Colbert,Alabama,2086.0
+01035,Conecuh,Alabama,2491.0
+01037,Coosa,Alabama,2284.0
+01039,Covington,Alabama,2358.0
+01041,Crenshaw,Alabama,2151.0
+01043,Cullman,Alabama,2171.0
+01045,Dale,Alabama,2212.0
+01047,Dallas,Alabama,2269.0
+01049,DeKalb,Alabama,2187.0
+01051,Elmore,Alabama,2070.0
+01053,Escambia,Alabama,2293.0
+01055,Etowah,Alabama,2151.0
+01057,Fayette,Alabama,2505.0
+01059,Franklin,Alabama,2166.0
+01061,Geneva,Alabama,2292.0
+01065,Hale,Alabama,2054.0
+01067,Henry,Alabama,2187.0
+01069,Houston,Alabama,2191.0
+01071,Jackson,Alabama,2135.0
+01073,Jefferson,Alabama,2331.0
+01075,Lamar,Alabama,1982.0
+01077,Lauderdale,Alabama,2322.0
+01079,Lawrence,Alabama,2207.0
+01081,Lee,Alabama,2024.0
+01083,Limestone,Alabama,2397.0
+01085,Lowndes,Alabama,2599.0
+01087,Macon,Alabama,2161.0
+01089,Madison,Alabama,2590.0
+01091,Marengo,Alabama,2262.0
+01093,Marion,Alabama,2342.0
+01095,Marshall,Alabama,2148.0
+01097,Mobile,Alabama,2582.0
+01099,Monroe,Alabama,2421.0
+01101,Montgomery,Alabama,2287.0
+01103,Morgan,Alabama,2090.0
+01107,Pickens,Alabama,2110.0
+01109,Pike,Alabama,1938.0
+01111,Randolph,Alabama,2433.0
+01113,Russell,Alabama,1987.0
+01115,St. Clair,Alabama,2318.0
+01117,Shelby,Alabama,2299.0
+01119,Sumter,Alabama,2573.0
+01121,Talladega,Alabama,2128.0
+01123,Tallapoosa,Alabama,2070.0
+01125,Tuscaloosa,Alabama,2095.0
+01127,Walker,Alabama,2353.0
+01129,Washington,Alabama,2886.0
+01131,Wilcox,Alabama,2528.0
+01133,Winston,Alabama,2688.0
+02020,Anchorage,Alaska,1705.0
+02090,Fairbanks North Star,Alaska,2015.0
+02110,Juneau,Alaska,1409.0
+02122,Kenai Peninsula,Alaska,1850.0
+02130,Ketchikan Gateway,Alaska,1759.0
+02150,Kodiak Island,Alaska,1607.0
+02170,Matanuska-Susitna,Alaska,1908.0
+04001,Apache,Arizona,1776.0
+04003,Cochise,Arizona,1702.0
+04005,Coconino,Arizona,2002.0
+04007,Gila,Arizona,1813.0
+04009,Graham,Arizona,1712.0
+04012,La Paz,Arizona,1897.0
+04013,Maricopa,Arizona,1793.0
+04015,Mohave,Arizona,1380.0
+04017,Navajo,Arizona,1914.0
+04019,Pima,Arizona,1526.0
+04021,Pinal,Arizona,1555.0
+04023,Santa Cruz,Arizona,1616.0
+04025,Yavapai,Arizona,1637.0
+04027,Yuma,Arizona,1310.0
+05001,Arkansas,Arkansas,2389.0
+05003,Ashley,Arkansas,2472.0
+05005,Baxter,Arkansas,2131.0
+05007,Benton,Arkansas,2523.0
+05009,Boone,Arkansas,2315.0
+05011,Bradley,Arkansas,2134.0
+05015,Carroll,Arkansas,2444.0
+05017,Chicot,Arkansas,3081.0
+05019,Clark,Arkansas,2414.0
+05021,Clay,Arkansas,1956.0
+05023,Cleburne,Arkansas,2288.0
+05025,Cleveland,Arkansas,2452.0
+05027,Columbia,Arkansas,2792.0
+05029,Conway,Arkansas,2603.0
+05031,Craighead,Arkansas,2234.0
+05033,Crawford,Arkansas,2405.0
+05035,Crittenden,Arkansas,2370.0
+05037,Cross,Arkansas,2393.0
+05039,Dallas,Arkansas,2561.0
+05041,Desha,Arkansas,2370.0
+05043,Drew,Arkansas,2540.0
+05045,Faulkner,Arkansas,2339.0
+05047,Franklin,Arkansas,2369.0
+05049,Fulton,Arkansas,2488.0
+05051,Garland,Arkansas,2165.0
+05053,Grant,Arkansas,2430.0
+05055,Greene,Arkansas,2321.0
+05057,Hempstead,Arkansas,2475.0
+05059,Hot Spring,Arkansas,2506.0
+05061,Howard,Arkansas,2574.0
+05063,Independence,Arkansas,2317.0
+05065,Izard,Arkansas,2423.0
+05067,Jackson,Arkansas,2230.0
+05069,Jefferson,Arkansas,2412.0
+05071,Johnson,Arkansas,2350.0
+05075,Lawrence,Arkansas,2183.0
+05079,Lincoln,Arkansas,2376.0
+05081,Little River,Arkansas,2503.0
+05083,Logan,Arkansas,2325.0
+05085,Lonoke,Arkansas,2405.0
+05087,Madison,Arkansas,2513.0
+05089,Marion,Arkansas,2308.0
+05091,Miller,Arkansas,2364.0
+05097,Montgomery,Arkansas,2505.0
+05099,Nevada,Arkansas,2192.0
+05103,Ouachita,Arkansas,2412.0
+05105,Perry,Arkansas,2541.0
+05107,Phillips,Arkansas,2422.0
+05109,Pike,Arkansas,2338.0
+05111,Poinsett,Arkansas,2281.0
+05113,Polk,Arkansas,2413.0
+05115,Pope,Arkansas,2455.0
+05117,Prairie,Arkansas,2575.0
+05119,Pulaski,Arkansas,2440.0
+05121,Randolph,Arkansas,2489.0
+05123,St. Francis,Arkansas,2270.0
+05125,Saline,Arkansas,2351.0
+05127,Scott,Arkansas,2351.0
+05129,Searcy,Arkansas,2630.0
+05131,Sebastian,Arkansas,2281.0
+05133,Sevier,Arkansas,2724.0
+05135,Sharp,Arkansas,2145.0
+05137,Stone,Arkansas,2594.0
+05139,Union,Arkansas,2364.0
+05141,Van Buren,Arkansas,2342.0
+05143,Washington,Arkansas,2556.0
+05145,White,Arkansas,2300.0
+05149,Yell,Arkansas,2439.0
+06001,Alameda,California,1784.0
+06005,Amador,California,2837.0
+06007,Butte,California,1914.0
+06009,Calaveras,California,3342.0
+06011,Colusa,California,1489.0
+06013,Contra Costa,California,1759.0
+06015,Del Norte,California,1677.0
+06017,El Dorado,California,3319.0
+06019,Fresno,California,1439.0
+06021,Glenn,California,1485.0
+06023,Humboldt,California,1412.0
+06025,Imperial,California,1621.0
+06027,Inyo,California,1774.0
+06029,Kern,California,1491.0
+06031,Kings,California,1189.0
+06033,Lake,California,2559.0
+06035,Lassen,California,2365.0
+06037,Los Angeles,California,1698.0
+06039,Madera,California,1811.0
+06041,Marin,California,2658.0
+06043,Mariposa,California,3713.0
+06045,Mendocino,California,2342.0
+06047,Merced,California,1308.0
+06049,Modoc,California,2035.0
+06051,Mono,California,3051.0
+06053,Monterey,California,1537.0
+06055,Napa,California,1851.0
+06057,Nevada,California,3898.0
+06059,Orange,California,1824.0
+06061,Placer,California,1784.0
+06063,Plumas,California,2372.0
+06065,Riverside,California,1917.0
+06067,Sacramento,California,1499.0
+06069,San Benito,California,1874.0
+06071,San Bernardino,California,1793.0
+06073,San Diego,California,1906.0
+06075,San Francisco,California,1889.0
+06077,San Joaquin,California,1450.0
+06079,San Luis Obispo,California,1589.0
+06081,San Mateo,California,1809.0
+06083,Santa Barbara,California,1454.0
+06085,Santa Clara,California,1566.0
+06087,Santa Cruz,California,2172.0
+06089,Shasta,California,2369.0
+06091,Sierra,California,2469.0
+06093,Siskiyou,California,2234.0
+06095,Solano,California,1654.0
+06097,Sonoma,California,1834.0
+06099,Stanislaus,California,1350.0
+06101,Sutter,California,1547.0
+06103,Tehama,California,1999.0
+06105,Trinity,California,2685.0
+06107,Tulare,California,1255.0
+06109,Tuolumne,California,3388.0
+06111,Ventura,California,1879.0
+06113,Yolo,California,1546.0
+06115,Yuba,California,1513.0
+08001,Adams,Colorado,3412.0
+08003,Alamosa,Colorado,1954.0
+08005,Arapahoe,Colorado,4179.0
+08007,Archuleta,Colorado,2524.0
+08013,Boulder,Colorado,4093.0
+08014,Broomfield,Colorado,3798.0
+08015,Chaffee,Colorado,2563.0
+08019,Clear Creek,Colorado,3622.0
+08021,Conejos,Colorado,1908.0
+08027,Custer,Colorado,2845.0
+08029,Delta,Colorado,1781.0
+08031,Denver,Colorado,3577.0
+08035,Douglas,Colorado,5037.0
+08037,Eagle,Colorado,3578.0
+08039,Elbert,Colorado,4760.0
+08041,El Paso,Colorado,3786.0
+08043,Fremont,Colorado,2495.0
+08045,Garfield,Colorado,2467.0
+08047,Gilpin,Colorado,3644.0
+08049,Grand,Colorado,3590.0
+08051,Gunnison,Colorado,2568.0
+08055,Huerfano,Colorado,2967.0
+08059,Jefferson,Colorado,4002.0
+08063,Kit Carson,Colorado,3681.0
+08065,Lake,Colorado,2762.0
+08067,La Plata,Colorado,2305.0
+08069,Larimer,Colorado,3181.0
+08071,Las Animas,Colorado,3299.0
+08073,Lincoln,Colorado,3573.0
+08075,Logan,Colorado,3660.0
+08077,Mesa,Colorado,1581.0
+08081,Moffat,Colorado,1684.0
+08083,Montezuma,Colorado,1687.0
+08085,Montrose,Colorado,1665.0
+08087,Morgan,Colorado,4012.0
+08089,Otero,Colorado,3079.0
+08091,Ouray,Colorado,2591.0
+08093,Park,Colorado,3472.0
+08095,Phillips,Colorado,4274.0
+08097,Pitkin,Colorado,5520.0
+08099,Prowers,Colorado,2796.0
+08101,Pueblo,Colorado,3126.0
+08103,Rio Blanco,Colorado,1644.0
+08105,Rio Grande,Colorado,1874.0
+08107,Routt,Colorado,3319.0
+08109,Saguache,Colorado,2605.0
+08113,San Miguel,Colorado,2808.0
+08117,Summit,Colorado,4181.0
+08119,Teller,Colorado,3531.0
+08123,Weld,Colorado,3219.0
+08125,Yuma,Colorado,3817.0
+10001,Kent,Delaware,1779.0
+10003,New Castle,Delaware,1631.0
+10005,Sussex,Delaware,1633.0
+11001,District of Columbia,District of Columbia,2154.0
+12001,Alachua,Florida,2610.0
+12003,Baker,Florida,2253.0
+12005,Bay,Florida,3519.0
+12007,Bradford,Florida,3009.0
+12009,Brevard,Florida,3478.0
+12011,Broward,Florida,6075.0
+12013,Calhoun,Florida,3456.0
+12015,Charlotte,Florida,3872.0
+12017,Citrus,Florida,2612.0
+12019,Clay,Florida,2898.0
+12021,Collier,Florida,4431.0
+12023,Columbia,Florida,2787.0
+12027,DeSoto,Florida,3430.0
+12029,Dixie,Florida,2879.0
+12031,Duval,Florida,2899.0
+12033,Escambia,Florida,3509.0
+12035,Flagler,Florida,2700.0
+12037,Franklin,Florida,5628.0
+12039,Gadsden,Florida,2735.0
+12041,Gilchrist,Florida,2505.0
+12043,Glades,Florida,3807.0
+12045,Gulf,Florida,4226.0
+12047,Hamilton,Florida,3246.0
+12049,Hardee,Florida,3327.0
+12051,Hendry,Florida,3401.0
+12053,Hernando,Florida,2416.0
+12055,Highlands,Florida,2779.0
+12057,Hillsborough,Florida,3489.0
+12059,Holmes,Florida,3253.0
+12061,Indian River,Florida,3776.0
+12063,Jackson,Florida,2956.0
+12065,Jefferson,Florida,2872.0
+12069,Lake,Florida,2721.0
+12071,Lee,Florida,3701.0
+12073,Leon,Florida,2581.0
+12075,Levy,Florida,2880.0
+12077,Liberty,Florida,3628.0
+12079,Madison,Florida,2797.0
+12081,Manatee,Florida,3362.0
+12083,Marion,Florida,2440.0
+12085,Martin,Florida,5361.0
+12086,Miami-Dade,Florida,5493.0
+12087,Monroe,Florida,8402.0
+12089,Nassau,Florida,3158.0
+12091,Okaloosa,Florida,3644.0
+12093,Okeechobee,Florida,3619.0
+12095,Orange,Florida,3366.0
+12097,Osceola,Florida,3013.0
+12099,Palm Beach,Florida,5482.0
+12101,Pasco,Florida,3188.0
+12103,Pinellas,Florida,3899.0
+12105,Polk,Florida,2880.0
+12107,Putnam,Florida,2760.0
+12109,St. Johns,Florida,2875.0
+12111,St. Lucie,Florida,3640.0
+12113,Santa Rosa,Florida,3389.0
+12115,Sarasota,Florida,3474.0
+12117,Seminole,Florida,3299.0
+12119,Sumter,Florida,2310.0
+12121,Suwannee,Florida,2863.0
+12123,Taylor,Florida,2980.0
+12125,Union,Florida,2493.0
+12127,Volusia,Florida,2825.0
+12129,Wakulla,Florida,2578.0
+12131,Walton,Florida,3930.0
+12133,Washington,Florida,3153.0
+13001,Appling,Georgia,2213.0
+13005,Bacon,Georgia,2183.0
+13009,Baldwin,Georgia,1901.0
+13011,Banks,Georgia,1955.0
+13013,Barrow,Georgia,1852.0
+13015,Bartow,Georgia,2053.0
+13017,Ben Hill,Georgia,1970.0
+13019,Berrien,Georgia,1794.0
+13021,Bibb,Georgia,1728.0
+13023,Bleckley,Georgia,2289.0
+13025,Brantley,Georgia,2264.0
+13027,Brooks,Georgia,1895.0
+13029,Bryan,Georgia,2434.0
+13031,Bulloch,Georgia,2403.0
+13033,Burke,Georgia,2089.0
+13035,Butts,Georgia,1999.0
+13039,Camden,Georgia,2371.0
+13043,Candler,Georgia,2412.0
+13045,Carroll,Georgia,1965.0
+13047,Catoosa,Georgia,1822.0
+13049,Charlton,Georgia,1983.0
+13051,Chatham,Georgia,2840.0
+13053,Chattahoochee,Georgia,2138.0
+13055,Chattooga,Georgia,2022.0
+13057,Cherokee,Georgia,2448.0
+13059,Clarke,Georgia,1942.0
+13063,Clayton,Georgia,2166.0
+13065,Clinch,Georgia,2345.0
+13067,Cobb,Georgia,2670.0
+13069,Coffee,Georgia,1919.0
+13071,Colquitt,Georgia,1873.0
+13073,Columbia,Georgia,2037.0
+13075,Cook,Georgia,1758.0
+13077,Coweta,Georgia,2093.0
+13079,Crawford,Georgia,2192.0
+13081,Crisp,Georgia,2401.0
+13083,Dade,Georgia,2034.0
+13085,Dawson,Georgia,1984.0
+13087,Decatur,Georgia,1880.0
+13089,DeKalb,Georgia,2454.0
+13091,Dodge,Georgia,2145.0
+13093,Dooly,Georgia,2776.0
+13095,Dougherty,Georgia,1762.0
+13097,Douglas,Georgia,2076.0
+13099,Early,Georgia,2468.0
+13101,Echols,Georgia,2115.0
+13103,Effingham,Georgia,2077.0
+13105,Elbert,Georgia,2127.0
+13107,Emanuel,Georgia,2299.0
+13109,Evans,Georgia,1893.0
+13111,Fannin,Georgia,2196.0
+13113,Fayette,Georgia,2535.0
+13115,Floyd,Georgia,1899.0
+13117,Forsyth,Georgia,2604.0
+13119,Franklin,Georgia,1855.0
+13121,Fulton,Georgia,3143.0
+13123,Gilmer,Georgia,2131.0
+13127,Glynn,Georgia,2292.0
+13129,Gordon,Georgia,1726.0
+13131,Grady,Georgia,1955.0
+13133,Greene,Georgia,2351.0
+13135,Gwinnett,Georgia,2470.0
+13137,Habersham,Georgia,2154.0
+13139,Hall,Georgia,2403.0
+13141,Hancock,Georgia,2069.0
+13143,Haralson,Georgia,2355.0
+13145,Harris,Georgia,2180.0
+13147,Hart,Georgia,1938.0
+13149,Heard,Georgia,2127.0
+13151,Henry,Georgia,2349.0
+13153,Houston,Georgia,2513.0
+13155,Irwin,Georgia,2170.0
+13157,Jackson,Georgia,2052.0
+13159,Jasper,Georgia,1954.0
+13161,Jeff Davis,Georgia,1905.0
+13163,Jefferson,Georgia,2140.0
+13165,Jenkins,Georgia,2805.0
+13167,Johnson,Georgia,1706.0
+13169,Jones,Georgia,1962.0
+13171,Lamar,Georgia,1868.0
+13173,Lanier,Georgia,1754.0
+13175,Laurens,Georgia,2013.0
+13177,Lee,Georgia,1767.0
+13179,Liberty,Georgia,2791.0
+13181,Lincoln,Georgia,2323.0
+13183,Long,Georgia,2101.0
+13185,Lowndes,Georgia,1765.0
+13187,Lumpkin,Georgia,2003.0
+13189,McDuffie,Georgia,1854.0
+13191,McIntosh,Georgia,2344.0
+13193,Macon,Georgia,2438.0
+13195,Madison,Georgia,1984.0
+13197,Marion,Georgia,2180.0
+13199,Meriwether,Georgia,2006.0
+13201,Miller,Georgia,2790.0
+13205,Mitchell,Georgia,2363.0
+13207,Monroe,Georgia,1998.0
+13209,Montgomery,Georgia,2265.0
+13211,Morgan,Georgia,2066.0
+13213,Murray,Georgia,1739.0
+13215,Muscogee,Georgia,1754.0
+13217,Newton,Georgia,2036.0
+13219,Oconee,Georgia,2020.0
+13221,Oglethorpe,Georgia,2091.0
+13223,Paulding,Georgia,2018.0
+13225,Peach,Georgia,2256.0
+13227,Pickens,Georgia,2030.0
+13229,Pierce,Georgia,1856.0
+13231,Pike,Georgia,2205.0
+13233,Polk,Georgia,1945.0
+13235,Pulaski,Georgia,2023.0
+13237,Putnam,Georgia,1986.0
+13241,Rabun,Georgia,2115.0
+13245,Richmond,Georgia,1868.0
+13247,Rockdale,Georgia,2309.0
+13249,Schley,Georgia,1980.0
+13251,Screven,Georgia,2165.0
+13253,Seminole,Georgia,2566.0
+13255,Spalding,Georgia,1919.0
+13257,Stephens,Georgia,1886.0
+13261,Sumter,Georgia,1814.0
+13263,Talbot,Georgia,2018.0
+13267,Tattnall,Georgia,2161.0
+13269,Taylor,Georgia,2165.0
+13271,Telfair,Georgia,2267.0
+13273,Terrell,Georgia,1887.0
+13275,Thomas,Georgia,2279.0
+13277,Tift,Georgia,1816.0
+13279,Toombs,Georgia,2439.0
+13281,Towns,Georgia,2018.0
+13285,Troup,Georgia,1865.0
+13287,Turner,Georgia,2381.0
+13289,Twiggs,Georgia,1878.0
+13291,Union,Georgia,1997.0
+13293,Upson,Georgia,1847.0
+13295,Walker,Georgia,1870.0
+13297,Walton,Georgia,2162.0
+13299,Ware,Georgia,1761.0
+13301,Warren,Georgia,2021.0
+13303,Washington,Georgia,2112.0
+13305,Wayne,Georgia,2117.0
+13311,White,Georgia,1959.0
+13313,Whitfield,Georgia,1554.0
+13317,Wilkes,Georgia,1920.0
+13319,Wilkinson,Georgia,1961.0
+13321,Worth,Georgia,1766.0
+15001,Hawaii,Hawaii,2203.0
+15003,Honolulu,Hawaii,2853.0
+15007,Kauai,Hawaii,2823.0
+15009,Maui,Hawaii,2753.0
+16001,Ada,Idaho,879.0
+16003,Adams,Idaho,1848.0
+16005,Bannock,Idaho,1335.0
+16007,Bear Lake,Idaho,1485.0
+16009,Benewah,Idaho,1672.0
+16011,Bingham,Idaho,1333.0
+16013,Blaine,Idaho,1787.0
+16015,Boise,Idaho,1429.0
+16017,Bonner,Idaho,1744.0
+16019,Bonneville,Idaho,1374.0
+16021,Boundary,Idaho,1588.0
+16023,Butte,Idaho,1565.0
+16027,Canyon,Idaho,1229.0
+16029,Caribou,Idaho,1634.0
+16031,Cassia,Idaho,1484.0
+16035,Clearwater,Idaho,1464.0
+16037,Custer,Idaho,1935.0
+16039,Elmore,Idaho,1402.0
+16041,Franklin,Idaho,1490.0
+16043,Fremont,Idaho,1672.0
+16045,Gem,Idaho,1455.0
+16047,Gooding,Idaho,1357.0
+16049,Idaho,Idaho,1682.0
+16051,Jefferson,Idaho,1615.0
+16053,Jerome,Idaho,1363.0
+16055,Kootenai,Idaho,1277.0
+16057,Latah,Idaho,1348.0
+16059,Lemhi,Idaho,1473.0
+16061,Lewis,Idaho,1770.0
+16063,Lincoln,Idaho,1641.0
+16065,Madison,Idaho,1587.0
+16067,Minidoka,Idaho,1371.0
+16069,Nez Perce,Idaho,1308.0
+16071,Oneida,Idaho,1924.0
+16073,Owyhee,Idaho,1614.0
+16075,Payette,Idaho,1395.0
+16077,Power,Idaho,1566.0
+16079,Shoshone,Idaho,1587.0
+16081,Teton,Idaho,2057.0
+16083,Twin Falls,Idaho,1280.0
+16085,Valley,Idaho,2163.0
+16087,Washington,Idaho,1603.0
+17001,Adams,Illinois,1825.0
+17005,Bond,Illinois,2502.0
+17007,Boone,Illinois,2377.0
+17011,Bureau,Illinois,2222.0
+17015,Carroll,Illinois,2143.0
+17017,Cass,Illinois,2357.0
+17019,Champaign,Illinois,2097.0
+17021,Christian,Illinois,2102.0
+17023,Clark,Illinois,2016.0
+17025,Clay,Illinois,2755.0
+17027,Clinton,Illinois,2306.0
+17029,Coles,Illinois,1909.0
+17031,Cook,Illinois,3063.0
+17033,Crawford,Illinois,2104.0
+17035,Cumberland,Illinois,2188.0
+17037,DeKalb,Illinois,2107.0
+17039,De Witt,Illinois,2018.0
+17041,Douglas,Illinois,2242.0
+17043,DuPage,Illinois,2404.0
+17045,Edgar,Illinois,2120.0
+17049,Effingham,Illinois,2277.0
+17051,Fayette,Illinois,2355.0
+17053,Ford,Illinois,2122.0
+17055,Franklin,Illinois,2508.0
+17057,Fulton,Illinois,1743.0
+17061,Greene,Illinois,2351.0
+17063,Grundy,Illinois,2481.0
+17067,Hancock,Illinois,2140.0
+17073,Henry,Illinois,2170.0
+17075,Iroquois,Illinois,2050.0
+17077,Jackson,Illinois,2589.0
+17081,Jefferson,Illinois,2389.0
+17083,Jersey,Illinois,2190.0
+17085,Jo Daviess,Illinois,2086.0
+17087,Johnson,Illinois,2335.0
+17089,Kane,Illinois,2414.0
+17091,Kankakee,Illinois,2185.0
+17093,Kendall,Illinois,2561.0
+17095,Knox,Illinois,1798.0
+17097,Lake,Illinois,2946.0
+17099,LaSalle,Illinois,2202.0
+17101,Lawrence,Illinois,1826.0
+17103,Lee,Illinois,2186.0
+17105,Livingston,Illinois,1965.0
+17107,Logan,Illinois,2002.0
+17109,McDonough,Illinois,2042.0
+17111,McHenry,Illinois,2419.0
+17113,McLean,Illinois,2307.0
+17115,Macon,Illinois,2029.0
+17117,Macoupin,Illinois,2278.0
+17119,Madison,Illinois,2247.0
+17121,Marion,Illinois,2296.0
+17123,Marshall,Illinois,2237.0
+17125,Mason,Illinois,1996.0
+17127,Massac,Illinois,2417.0
+17129,Menard,Illinois,2424.0
+17131,Mercer,Illinois,2114.0
+17133,Monroe,Illinois,2659.0
+17135,Montgomery,Illinois,2240.0
+17137,Morgan,Illinois,2306.0
+17139,Moultrie,Illinois,2145.0
+17141,Ogle,Illinois,2439.0
+17143,Peoria,Illinois,2116.0
+17145,Perry,Illinois,2361.0
+17147,Piatt,Illinois,2223.0
+17155,Putnam,Illinois,2463.0
+17157,Randolph,Illinois,2272.0
+17159,Richland,Illinois,2091.0
+17161,Rock Island,Illinois,1911.0
+17163,St. Clair,Illinois,2542.0
+17165,Saline,Illinois,2343.0
+17167,Sangamon,Illinois,2159.0
+17173,Shelby,Illinois,2289.0
+17177,Stephenson,Illinois,2200.0
+17179,Tazewell,Illinois,1987.0
+17181,Union,Illinois,2426.0
+17183,Vermilion,Illinois,1832.0
+17187,Warren,Illinois,1956.0
+17189,Washington,Illinois,2586.0
+17193,White,Illinois,2267.0
+17195,Whiteside,Illinois,1965.0
+17197,Will,Illinois,2601.0
+17199,Williamson,Illinois,2667.0
+17201,Winnebago,Illinois,1993.0
+17203,Woodford,Illinois,2234.0
+18001,Adams,Indiana,1550.0
+18003,Allen,Indiana,1570.0
+18005,Bartholomew,Indiana,1844.0
+18007,Benton,Indiana,2144.0
+18009,Blackford,Indiana,1689.0
+18011,Boone,Indiana,2235.0
+18013,Brown,Indiana,2265.0
+18015,Carroll,Indiana,1953.0
+18017,Cass,Indiana,1736.0
+18019,Clark,Indiana,2070.0
+18021,Clay,Indiana,1977.0
+18023,Clinton,Indiana,1915.0
+18025,Crawford,Indiana,2157.0
+18027,Daviess,Indiana,1977.0
+18029,Dearborn,Indiana,2135.0
+18031,Decatur,Indiana,1791.0
+18033,DeKalb,Indiana,1537.0
+18035,Delaware,Indiana,1688.0
+18037,Dubois,Indiana,2076.0
+18039,Elkhart,Indiana,1594.0
+18041,Fayette,Indiana,1756.0
+18043,Floyd,Indiana,1996.0
+18045,Fountain,Indiana,1778.0
+18047,Franklin,Indiana,2127.0
+18049,Fulton,Indiana,1742.0
+18051,Gibson,Indiana,2045.0
+18053,Grant,Indiana,1670.0
+18055,Greene,Indiana,2012.0
+18057,Hamilton,Indiana,2446.0
+18059,Hancock,Indiana,2142.0
+18061,Harrison,Indiana,2002.0
+18063,Hendricks,Indiana,2223.0
+18065,Henry,Indiana,2008.0
+18067,Howard,Indiana,1647.0
+18069,Huntington,Indiana,1706.0
+18071,Jackson,Indiana,1776.0
+18073,Jasper,Indiana,1815.0
+18075,Jay,Indiana,1764.0
+18077,Jefferson,Indiana,1935.0
+18079,Jennings,Indiana,1854.0
+18081,Johnson,Indiana,2059.0
+18083,Knox,Indiana,2024.0
+18085,Kosciusko,Indiana,1743.0
+18087,LaGrange,Indiana,1725.0
+18089,Lake,Indiana,1905.0
+18091,LaPorte,Indiana,1873.0
+18093,Lawrence,Indiana,1963.0
+18095,Madison,Indiana,1709.0
+18097,Marion,Indiana,2095.0
+18099,Marshall,Indiana,1820.0
+18101,Martin,Indiana,2073.0
+18103,Miami,Indiana,1850.0
+18105,Monroe,Indiana,2037.0
+18107,Montgomery,Indiana,1867.0
+18109,Morgan,Indiana,2267.0
+18111,Newton,Indiana,1831.0
+18113,Noble,Indiana,1612.0
+18115,Ohio,Indiana,1874.0
+18117,Orange,Indiana,2054.0
+18119,Owen,Indiana,2301.0
+18121,Parke,Indiana,2070.0
+18123,Perry,Indiana,1783.0
+18125,Pike,Indiana,2017.0
+18127,Porter,Indiana,2040.0
+18129,Posey,Indiana,2076.0
+18131,Pulaski,Indiana,2144.0
+18133,Putnam,Indiana,2127.0
+18135,Randolph,Indiana,1803.0
+18137,Ripley,Indiana,1876.0
+18139,Rush,Indiana,1937.0
+18141,St. Joseph,Indiana,1713.0
+18143,Scott,Indiana,1975.0
+18145,Shelby,Indiana,1949.0
+18147,Spencer,Indiana,2026.0
+18149,Starke,Indiana,1851.0
+18151,Steuben,Indiana,1693.0
+18153,Sullivan,Indiana,2311.0
+18155,Switzerland,Indiana,2071.0
+18157,Tippecanoe,Indiana,1714.0
+18159,Tipton,Indiana,2031.0
+18161,Union,Indiana,2045.0
+18163,Vanderburgh,Indiana,1806.0
+18165,Vermillion,Indiana,1915.0
+18167,Vigo,Indiana,1932.0
+18169,Wabash,Indiana,1600.0
+18171,Warren,Indiana,1816.0
+18173,Warrick,Indiana,2203.0
+18175,Washington,Indiana,2095.0
+18177,Wayne,Indiana,1614.0
+18179,Wells,Indiana,1715.0
+18181,White,Indiana,1741.0
+18183,Whitley,Indiana,1789.0
+19001,Adair,Iowa,2349.0
+19005,Allamakee,Iowa,2082.0
+19007,Appanoose,Iowa,2283.0
+19009,Audubon,Iowa,2588.0
+19011,Benton,Iowa,2345.0
+19013,Black Hawk,Iowa,2000.0
+19015,Boone,Iowa,2545.0
+19017,Bremer,Iowa,2259.0
+19019,Buchanan,Iowa,2175.0
+19021,Buena Vista,Iowa,2240.0
+19023,Butler,Iowa,2250.0
+19025,Calhoun,Iowa,2112.0
+19027,Carroll,Iowa,2460.0
+19029,Cass,Iowa,2312.0
+19031,Cedar,Iowa,2383.0
+19033,Cerro Gordo,Iowa,1870.0
+19035,Cherokee,Iowa,2658.0
+19037,Chickasaw,Iowa,2133.0
+19039,Clarke,Iowa,2055.0
+19041,Clay,Iowa,2239.0
+19043,Clayton,Iowa,2366.0
+19045,Clinton,Iowa,2018.0
+19047,Crawford,Iowa,2197.0
+19049,Dallas,Iowa,2598.0
+19051,Davis,Iowa,2415.0
+19053,Decatur,Iowa,2629.0
+19055,Delaware,Iowa,2342.0
+19057,Des Moines,Iowa,1811.0
+19059,Dickinson,Iowa,2364.0
+19061,Dubuque,Iowa,1990.0
+19063,Emmet,Iowa,2153.0
+19065,Fayette,Iowa,2098.0
+19067,Floyd,Iowa,1996.0
+19069,Franklin,Iowa,1917.0
+19071,Fremont,Iowa,3174.0
+19073,Greene,Iowa,2282.0
+19075,Grundy,Iowa,2302.0
+19077,Guthrie,Iowa,2598.0
+19079,Hamilton,Iowa,2355.0
+19081,Hancock,Iowa,2109.0
+19083,Hardin,Iowa,2382.0
+19085,Harrison,Iowa,2837.0
+19087,Henry,Iowa,2166.0
+19091,Humboldt,Iowa,2442.0
+19095,Iowa,Iowa,2403.0
+19097,Jackson,Iowa,2158.0
+19099,Jasper,Iowa,2322.0
+19101,Jefferson,Iowa,2243.0
+19103,Johnson,Iowa,2299.0
+19105,Jones,Iowa,2335.0
+19107,Keokuk,Iowa,2530.0
+19109,Kossuth,Iowa,2316.0
+19111,Lee,Iowa,2312.0
+19113,Linn,Iowa,2041.0
+19115,Louisa,Iowa,2283.0
+19117,Lucas,Iowa,2950.0
+19119,Lyon,Iowa,2605.0
+19121,Madison,Iowa,2804.0
+19123,Mahaska,Iowa,2162.0
+19125,Marion,Iowa,2301.0
+19127,Marshall,Iowa,1960.0
+19129,Mills,Iowa,2790.0
+19131,Mitchell,Iowa,1845.0
+19133,Monona,Iowa,2566.0
+19135,Monroe,Iowa,2418.0
+19137,Montgomery,Iowa,2899.0
+19139,Muscatine,Iowa,2013.0
+19141,O'Brien,Iowa,2485.0
+19145,Page,Iowa,2428.0
+19147,Palo Alto,Iowa,2538.0
+19149,Plymouth,Iowa,2325.0
+19151,Pocahontas,Iowa,2709.0
+19153,Polk,Iowa,2175.0
+19155,Pottawattamie,Iowa,2493.0
+19157,Poweshiek,Iowa,2347.0
+19161,Sac,Iowa,2434.0
+19163,Scott,Iowa,2006.0
+19165,Shelby,Iowa,2844.0
+19167,Sioux,Iowa,2348.0
+19169,Story,Iowa,2390.0
+19171,Tama,Iowa,2198.0
+19173,Taylor,Iowa,2655.0
+19175,Union,Iowa,2349.0
+19179,Wapello,Iowa,1971.0
+19181,Warren,Iowa,2495.0
+19183,Washington,Iowa,2401.0
+19185,Wayne,Iowa,2559.0
+19187,Webster,Iowa,2083.0
+19189,Winnebago,Iowa,2299.0
+19191,Winneshiek,Iowa,2073.0
+19193,Woodbury,Iowa,2187.0
+19195,Worth,Iowa,2098.0
+19197,Wright,Iowa,2205.0
+20009,Barton,Kansas,2632.0
+20015,Butler,Kansas,2990.0
+20029,Cloud,Kansas,2360.0
+20041,Dickinson,Kansas,2576.0
+20045,Douglas,Kansas,2644.0
+20051,Ellis,Kansas,2942.0
+20055,Finney,Kansas,2889.0
+20057,Ford,Kansas,2565.0
+20059,Franklin,Kansas,2380.0
+20061,Geary,Kansas,2494.0
+20067,Grant,Kansas,2559.0
+20077,Harper,Kansas,2448.0
+20079,Harvey,Kansas,2434.0
+20085,Jackson,Kansas,2481.0
+20087,Jefferson,Kansas,2732.0
+20091,Johnson,Kansas,2930.0
+20095,Kingman,Kansas,2689.0
+20103,Leavenworth,Kansas,2718.0
+20111,Lyon,Kansas,2313.0
+20117,Marshall,Kansas,2259.0
+20121,Miami,Kansas,2671.0
+20139,Osage,Kansas,2628.0
+20143,Ottawa,Kansas,2594.0
+20155,Reno,Kansas,2274.0
+20169,Saline,Kansas,2164.0
+20173,Sedgwick,Kansas,2742.0
+20175,Seward,Kansas,2592.0
+20177,Shawnee,Kansas,2401.0
+20191,Sumner,Kansas,2615.0
+20209,Wyandotte,Kansas,2464.0
+21001,Adair,Kentucky,2224.0
+21003,Allen,Kentucky,2625.0
+21005,Anderson,Kentucky,2017.0
+21007,Ballard,Kentucky,2902.0
+21009,Barren,Kentucky,2156.0
+21013,Bell,Kentucky,1778.0
+21015,Boone,Kentucky,1954.0
+21017,Bourbon,Kentucky,2463.0
+21019,Boyd,Kentucky,2123.0
+21021,Boyle,Kentucky,3307.0
+21023,Bracken,Kentucky,2035.0
+21027,Breckinridge,Kentucky,2215.0
+21029,Bullitt,Kentucky,2276.0
+21031,Butler,Kentucky,2099.0
+21033,Caldwell,Kentucky,2324.0
+21035,Calloway,Kentucky,2756.0
+21037,Campbell,Kentucky,2907.0
+21041,Carroll,Kentucky,2083.0
+21043,Carter,Kentucky,1869.0
+21045,Casey,Kentucky,2052.0
+21047,Christian,Kentucky,2452.0
+21049,Clark,Kentucky,1889.0
+21055,Crittenden,Kentucky,2203.0
+21059,Daviess,Kentucky,2252.0
+21061,Edmonson,Kentucky,2115.0
+21067,Fayette,Kentucky,2696.0
+21069,Fleming,Kentucky,1949.0
+21071,Floyd,Kentucky,2094.0
+21073,Franklin,Kentucky,1954.0
+21077,Gallatin,Kentucky,2105.0
+21079,Garrard,Kentucky,1880.0
+21081,Grant,Kentucky,2170.0
+21083,Graves,Kentucky,2578.0
+21085,Grayson,Kentucky,2292.0
+21087,Green,Kentucky,2240.0
+21089,Greenup,Kentucky,2087.0
+21091,Hancock,Kentucky,2252.0
+21093,Hardin,Kentucky,2431.0
+21095,Harlan,Kentucky,1761.0
+21097,Harrison,Kentucky,1801.0
+21099,Hart,Kentucky,2061.0
+21101,Henderson,Kentucky,2359.0
+21103,Henry,Kentucky,2138.0
+21107,Hopkins,Kentucky,2405.0
+21111,Jefferson,Kentucky,2029.0
+21113,Jessamine,Kentucky,3182.0
+21115,Johnson,Kentucky,2761.0
+21117,Kenton,Kentucky,2332.0
+21121,Knox,Kentucky,2362.0
+21123,Larue,Kentucky,2266.0
+21125,Laurel,Kentucky,2107.0
+21127,Lawrence,Kentucky,2202.0
+21135,Lewis,Kentucky,1995.0
+21137,Lincoln,Kentucky,1663.0
+21139,Livingston,Kentucky,2230.0
+21141,Logan,Kentucky,2151.0
+21143,Lyon,Kentucky,2809.0
+21145,McCracken,Kentucky,2655.0
+21147,McCreary,Kentucky,2073.0
+21149,McLean,Kentucky,2387.0
+21151,Madison,Kentucky,1904.0
+21155,Marion,Kentucky,1886.0
+21157,Marshall,Kentucky,2599.0
+21161,Mason,Kentucky,1530.0
+21163,Meade,Kentucky,2290.0
+21167,Mercer,Kentucky,2300.0
+21169,Metcalfe,Kentucky,2062.0
+21173,Montgomery,Kentucky,2532.0
+21177,Muhlenberg,Kentucky,2501.0
+21179,Nelson,Kentucky,2207.0
+21181,Nicholas,Kentucky,1777.0
+21183,Ohio,Kentucky,2137.0
+21185,Oldham,Kentucky,2631.0
+21187,Owen,Kentucky,2133.0
+21191,Pendleton,Kentucky,2059.0
+21195,Pike,Kentucky,2504.0
+21199,Pulaski,Kentucky,2256.0
+21203,Rockcastle,Kentucky,1778.0
+21207,Russell,Kentucky,1854.0
+21209,Scott,Kentucky,2158.0
+21211,Shelby,Kentucky,2315.0
+21213,Simpson,Kentucky,2011.0
+21215,Spencer,Kentucky,2146.0
+21217,Taylor,Kentucky,2193.0
+21219,Todd,Kentucky,2475.0
+21221,Trigg,Kentucky,2677.0
+21223,Trimble,Kentucky,2216.0
+21225,Union,Kentucky,2345.0
+21227,Warren,Kentucky,2163.0
+21229,Washington,Kentucky,2020.0
+21231,Wayne,Kentucky,1919.0
+21233,Webster,Kentucky,2375.0
+21235,Whitley,Kentucky,2349.0
+21239,Woodford,Kentucky,1940.0
+22001,Acadia,Louisiana,2929.0
+22003,Allen,Louisiana,2084.0
+22005,Ascension,Louisiana,2674.0
+22007,Assumption,Louisiana,4361.0
+22009,Avoyelles,Louisiana,2039.0
+22011,Beauregard,Louisiana,1787.0
+22013,Bienville,Louisiana,1601.0
+22015,Bossier,Louisiana,2250.0
+22017,Caddo,Louisiana,1497.0
+22019,Calcasieu,Louisiana,3314.0
+22023,Cameron,Louisiana,3577.0
+22025,Catahoula,Louisiana,2741.0
+22027,Claiborne,Louisiana,2066.0
+22029,Concordia,Louisiana,1846.0
+22031,De Soto,Louisiana,1804.0
+22033,East Baton Rouge,Louisiana,2402.0
+22037,East Feliciana,Louisiana,2881.0
+22039,Evangeline,Louisiana,2316.0
+22041,Franklin,Louisiana,1959.0
+22043,Grant,Louisiana,1396.0
+22045,Iberia,Louisiana,3723.0
+22047,Iberville,Louisiana,2685.0
+22049,Jackson,Louisiana,2036.0
+22051,Jefferson,Louisiana,5150.0
+22053,Jefferson Davis,Louisiana,2835.0
+22055,Lafayette,Louisiana,2577.0
+22057,Lafourche,Louisiana,3591.0
+22059,LaSalle,Louisiana,1738.0
+22061,Lincoln,Louisiana,1862.0
+22063,Livingston,Louisiana,2608.0
+22067,Morehouse,Louisiana,1814.0
+22069,Natchitoches,Louisiana,2181.0
+22071,Orleans,Louisiana,6445.0
+22073,Ouachita,Louisiana,1824.0
+22075,Plaquemines,Louisiana,6032.0
+22077,Pointe Coupee,Louisiana,2901.0
+22079,Rapides,Louisiana,1732.0
+22081,Red River,Louisiana,2009.0
+22083,Richland,Louisiana,1994.0
+22085,Sabine,Louisiana,2001.0
+22087,St. Bernard,Louisiana,3898.0
+22089,St. Charles,Louisiana,4852.0
+22091,St. Helena,Louisiana,2649.0
+22093,St. James,Louisiana,3364.0
+22095,St. John the Baptist,Louisiana,4412.0
+22097,St. Landry,Louisiana,2519.0
+22099,St. Martin,Louisiana,2766.0
+22101,St. Mary,Louisiana,4252.0
+22103,St. Tammany,Louisiana,4551.0
+22105,Tangipahoa,Louisiana,2655.0
+22109,Terrebonne,Louisiana,4172.0
+22111,Union,Louisiana,1971.0
+22113,Vermilion,Louisiana,3570.0
+22115,Vernon,Louisiana,1698.0
+22117,Washington,Louisiana,2744.0
+22119,Webster,Louisiana,1795.0
+22121,West Baton Rouge,Louisiana,2359.0
+22123,West Carroll,Louisiana,1705.0
+22125,West Feliciana,Louisiana,2784.0
+23001,Androscoggin,Maine,1253.0
+23003,Aroostook,Maine,1334.0
+23005,Cumberland,Maine,1431.0
+23007,Franklin,Maine,1388.0
+23009,Hancock,Maine,1607.0
+23011,Kennebec,Maine,1348.0
+23013,Knox,Maine,1828.0
+23015,Lincoln,Maine,1772.0
+23017,Oxford,Maine,1596.0
+23019,Penobscot,Maine,1205.0
+23021,Piscataquis,Maine,1358.0
+23023,Sagadahoc,Maine,1538.0
+23025,Somerset,Maine,1436.0
+23027,Waldo,Maine,1671.0
+23029,Washington,Maine,1793.0
+23031,York,Maine,1422.0
+24001,Allegany,Maryland,1755.0
+24003,Anne Arundel,Maryland,2224.0
+24005,Baltimore,Maryland,1990.0
+24009,Calvert,Maryland,2394.0
+24011,Caroline,Maryland,1816.0
+24013,Carroll,Maryland,2103.0
+24015,Cecil,Maryland,1633.0
+24017,Charles,Maryland,2438.0
+24019,Dorchester,Maryland,1921.0
+24021,Frederick,Maryland,2116.0
+24023,Garrett,Maryland,1998.0
+24025,Harford,Maryland,2189.0
+24027,Howard,Maryland,2774.0
+24029,Kent,Maryland,1848.0
+24031,Montgomery,Maryland,2788.0
+24033,Prince George's,Maryland,2328.0
+24035,Queen Anne's,Maryland,2056.0
+24037,St. Mary's,Maryland,2178.0
+24039,Somerset,Maryland,2230.0
+24041,Talbot,Maryland,3096.0
+24043,Washington,Maryland,1966.0
+24045,Wicomico,Maryland,2171.0
+24047,Worcester,Maryland,2142.0
+24510,Baltimore,Maryland,2085.0
+25001,Barnstable,Massachusetts,2897.0
+25003,Berkshire,Massachusetts,1848.0
+25005,Bristol,Massachusetts,2403.0
+25007,Dukes,Massachusetts,3976.0
+25009,Essex,Massachusetts,2596.0
+25011,Franklin,Massachusetts,2076.0
+25013,Hampden,Massachusetts,1886.0
+25015,Hampshire,Massachusetts,2064.0
+25017,Middlesex,Massachusetts,2460.0
+25019,Nantucket,Massachusetts,3622.0
+25021,Norfolk,Massachusetts,2656.0
+25023,Plymouth,Massachusetts,2930.0
+25025,Suffolk,Massachusetts,2714.0
+25027,Worcester,Massachusetts,2204.0
+26001,Alcona,Michigan,1604.0
+26003,Alger,Michigan,1596.0
+26005,Allegan,Michigan,3064.0
+26007,Alpena,Michigan,1770.0
+26009,Antrim,Michigan,1875.0
+26011,Arenac,Michigan,2084.0
+26015,Barry,Michigan,2635.0
+26017,Bay,Michigan,1664.0
+26021,Berrien,Michigan,2159.0
+26027,Cass,Michigan,2283.0
+26029,Charlevoix,Michigan,2049.0
+26031,Cheboygan,Michigan,1764.0
+26033,Chippewa,Michigan,2830.0
+26035,Clare,Michigan,1812.0
+26037,Clinton,Michigan,2473.0
+26039,Crawford,Michigan,1860.0
+26041,Delta,Michigan,1869.0
+26043,Dickinson,Michigan,1524.0
+26045,Eaton,Michigan,2010.0
+26047,Emmet,Michigan,1679.0
+26049,Genesee,Michigan,2517.0
+26051,Gladwin,Michigan,2741.0
+26055,Grand Traverse,Michigan,2095.0
+26057,Gratiot,Michigan,3158.0
+26059,Hillsdale,Michigan,2119.0
+26061,Houghton,Michigan,1556.0
+26063,Huron,Michigan,1822.0
+26065,Ingham,Michigan,1783.0
+26067,Ionia,Michigan,2114.0
+26069,Iosco,Michigan,2078.0
+26071,Iron,Michigan,1741.0
+26073,Isabella,Michigan,2016.0
+26075,Jackson,Michigan,2195.0
+26077,Kalamazoo,Michigan,1866.0
+26079,Kalkaska,Michigan,1939.0
+26081,Kent,Michigan,1815.0
+26085,Lake,Michigan,1567.0
+26087,Lapeer,Michigan,2034.0
+26089,Leelanau,Michigan,2067.0
+26091,Lenawee,Michigan,2148.0
+26093,Livingston,Michigan,2675.0
+26095,Luce,Michigan,1696.0
+26097,Mackinac,Michigan,2019.0
+26099,Macomb,Michigan,2069.0
+26101,Manistee,Michigan,2306.0
+26103,Marquette,Michigan,1940.0
+26109,Menominee,Michigan,2475.0
+26111,Midland,Michigan,2137.0
+26113,Missaukee,Michigan,1919.0
+26115,Monroe,Michigan,2454.0
+26117,Montcalm,Michigan,2478.0
+26121,Muskegon,Michigan,2045.0
+26123,Newaygo,Michigan,2249.0
+26125,Oakland,Michigan,2559.0
+26127,Oceana,Michigan,1956.0
+26129,Ogemaw,Michigan,2245.0
+26135,Oscoda,Michigan,1677.0
+26139,Ottawa,Michigan,1858.0
+26141,Presque Isle,Michigan,1856.0
+26143,Roscommon,Michigan,1807.0
+26145,Saginaw,Michigan,2670.0
+26147,St. Clair,Michigan,2293.0
+26149,St. Joseph,Michigan,2345.0
+26151,Sanilac,Michigan,2278.0
+26155,Shiawassee,Michigan,2553.0
+26157,Tuscola,Michigan,2389.0
+26159,Van Buren,Michigan,2660.0
+26161,Washtenaw,Michigan,2975.0
+26163,Wayne,Michigan,2386.0
+27001,Aitkin,Minnesota,2461.0
+27003,Anoka,Minnesota,2903.0
+27005,Becker,Minnesota,2707.0
+27007,Beltrami,Minnesota,2428.0
+27009,Benton,Minnesota,2701.0
+27011,Big Stone,Minnesota,2228.0
+27013,Blue Earth,Minnesota,2355.0
+27015,Brown,Minnesota,2345.0
+27017,Carlton,Minnesota,2371.0
+27019,Carver,Minnesota,3386.0
+27021,Cass,Minnesota,2522.0
+27023,Chippewa,Minnesota,2598.0
+27025,Chisago,Minnesota,3031.0
+27027,Clay,Minnesota,2318.0
+27029,Clearwater,Minnesota,2617.0
+27031,Cook,Minnesota,2546.0
+27033,Cottonwood,Minnesota,2253.0
+27035,Crow Wing,Minnesota,2596.0
+27037,Dakota,Minnesota,3184.0
+27039,Dodge,Minnesota,2413.0
+27041,Douglas,Minnesota,2549.0
+27043,Faribault,Minnesota,2522.0
+27045,Fillmore,Minnesota,2318.0
+27047,Freeborn,Minnesota,2173.0
+27049,Goodhue,Minnesota,2792.0
+27051,Grant,Minnesota,2832.0
+27053,Hennepin,Minnesota,3071.0
+27055,Houston,Minnesota,2359.0
+27057,Hubbard,Minnesota,2594.0
+27059,Isanti,Minnesota,2888.0
+27061,Itasca,Minnesota,2304.0
+27063,Jackson,Minnesota,2791.0
+27065,Kanabec,Minnesota,2821.0
+27067,Kandiyohi,Minnesota,2693.0
+27071,Koochiching,Minnesota,2145.0
+27073,Lac qui Parle,Minnesota,2994.0
+27075,Lake,Minnesota,2945.0
+27077,Lake of the Woods,Minnesota,2688.0
+27079,Le Sueur,Minnesota,2713.0
+27081,Lincoln,Minnesota,2470.0
+27083,Lyon,Minnesota,2391.0
+27085,McLeod,Minnesota,2598.0
+27087,Mahnomen,Minnesota,2907.0
+27089,Marshall,Minnesota,2345.0
+27091,Martin,Minnesota,2220.0
+27093,Meeker,Minnesota,2659.0
+27095,Mille Lacs,Minnesota,2726.0
+27097,Morrison,Minnesota,2598.0
+27099,Mower,Minnesota,2133.0
+27101,Murray,Minnesota,2734.0
+27103,Nicollet,Minnesota,2520.0
+27105,Nobles,Minnesota,2980.0
+27107,Norman,Minnesota,2083.0
+27109,Olmsted,Minnesota,2542.0
+27111,Otter Tail,Minnesota,2612.0
+27113,Pennington,Minnesota,1985.0
+27115,Pine,Minnesota,2535.0
+27117,Pipestone,Minnesota,2761.0
+27119,Polk,Minnesota,2426.0
+27121,Pope,Minnesota,2823.0
+27123,Ramsey,Minnesota,2790.0
+27125,Red Lake,Minnesota,2491.0
+27127,Redwood,Minnesota,2588.0
+27129,Renville,Minnesota,2757.0
+27131,Rice,Minnesota,2845.0
+27133,Rock,Minnesota,2372.0
+27135,Roseau,Minnesota,2403.0
+27137,St. Louis,Minnesota,2062.0
+27139,Scott,Minnesota,3247.0
+27141,Sherburne,Minnesota,3062.0
+27143,Sibley,Minnesota,2576.0
+27145,Stearns,Minnesota,2497.0
+27147,Steele,Minnesota,2540.0
+27149,Stevens,Minnesota,2768.0
+27151,Swift,Minnesota,2761.0
+27153,Todd,Minnesota,2457.0
+27157,Wabasha,Minnesota,2562.0
+27159,Wadena,Minnesota,2800.0
+27161,Waseca,Minnesota,2231.0
+27163,Washington,Minnesota,3284.0
+27165,Watonwan,Minnesota,2461.0
+27167,Wilkin,Minnesota,2664.0
+27169,Winona,Minnesota,2322.0
+27171,Wright,Minnesota,3102.0
+27173,Yellow Medicine,Minnesota,2530.0
+28001,Adams,Mississippi,2693.0
+28003,Alcorn,Mississippi,2568.0
+28005,Amite,Mississippi,2944.0
+28007,Attala,Mississippi,2370.0
+28009,Benton,Mississippi,2435.0
+28011,Bolivar,Mississippi,2407.0
+28013,Calhoun,Mississippi,2440.0
+28015,Carroll,Mississippi,3584.0
+28017,Chickasaw,Mississippi,1797.0
+28023,Clarke,Mississippi,2228.0
+28025,Clay,Mississippi,3100.0
+28027,Coahoma,Mississippi,2846.0
+28029,Copiah,Mississippi,2444.0
+28031,Covington,Mississippi,3147.0
+28033,DeSoto,Mississippi,2154.0
+28035,Forrest,Mississippi,2470.0
+28039,George,Mississippi,2875.0
+28041,Greene,Mississippi,2785.0
+28043,Grenada,Mississippi,2762.0
+28045,Hancock,Mississippi,4035.0
+28047,Harrison,Mississippi,3597.0
+28049,Hinds,Mississippi,2489.0
+28057,Itawamba,Mississippi,2087.0
+28059,Jackson,Mississippi,4089.0
+28061,Jasper,Mississippi,2728.0
+28065,Jefferson Davis,Mississippi,2710.0
+28067,Jones,Mississippi,2246.0
+28069,Kemper,Mississippi,2664.0
+28071,Lafayette,Mississippi,3138.0
+28073,Lamar,Mississippi,2789.0
+28075,Lauderdale,Mississippi,2369.0
+28077,Lawrence,Mississippi,2860.0
+28079,Leake,Mississippi,2416.0
+28081,Lee,Mississippi,1992.0
+28083,Leflore,Mississippi,2639.0
+28085,Lincoln,Mississippi,2882.0
+28087,Lowndes,Mississippi,2102.0
+28089,Madison,Mississippi,2562.0
+28091,Marion,Mississippi,2976.0
+28093,Marshall,Mississippi,2385.0
+28095,Monroe,Mississippi,2195.0
+28099,Neshoba,Mississippi,2334.0
+28101,Newton,Mississippi,2481.0
+28105,Oktibbeha,Mississippi,2083.0
+28107,Panola,Mississippi,2403.0
+28109,Pearl River,Mississippi,2942.0
+28111,Perry,Mississippi,2647.0
+28113,Pike,Mississippi,2634.0
+28115,Pontotoc,Mississippi,2068.0
+28117,Prentiss,Mississippi,2078.0
+28121,Rankin,Mississippi,2289.0
+28123,Scott,Mississippi,2713.0
+28127,Simpson,Mississippi,2874.0
+28129,Smith,Mississippi,2487.0
+28131,Stone,Mississippi,2918.0
+28133,Sunflower,Mississippi,2539.0
+28137,Tate,Mississippi,2327.0
+28139,Tippah,Mississippi,2463.0
+28141,Tishomingo,Mississippi,1970.0
+28143,Tunica,Mississippi,2666.0
+28145,Union,Mississippi,2167.0
+28147,Walthall,Mississippi,3845.0
+28149,Warren,Mississippi,2486.0
+28151,Washington,Mississippi,2529.0
+28153,Wayne,Mississippi,2459.0
+28159,Winston,Mississippi,2444.0
+28161,Yalobusha,Mississippi,2419.0
+28163,Yazoo,Mississippi,2703.0
+29001,Adair,Missouri,1645.0
+29003,Andrew,Missouri,2021.0
+29007,Audrain,Missouri,1613.0
+29009,Barry,Missouri,2132.0
+29011,Barton,Missouri,2093.0
+29013,Bates,Missouri,2403.0
+29015,Benton,Missouri,2254.0
+29019,Boone,Missouri,2061.0
+29021,Buchanan,Missouri,1866.0
+29023,Butler,Missouri,2077.0
+29025,Caldwell,Missouri,2304.0
+29027,Callaway,Missouri,1979.0
+29029,Camden,Missouri,2339.0
+29031,Cape Girardeau,Missouri,2110.0
+29037,Cass,Missouri,2599.0
+29039,Cedar,Missouri,2005.0
+29043,Christian,Missouri,2293.0
+29047,Clay,Missouri,2565.0
+29049,Clinton,Missouri,2456.0
+29051,Cole,Missouri,2066.0
+29053,Cooper,Missouri,1938.0
+29055,Crawford,Missouri,2155.0
+29059,Dallas,Missouri,2260.0
+29061,Daviess,Missouri,1894.0
+29063,DeKalb,Missouri,1988.0
+29065,Dent,Missouri,2132.0
+29071,Franklin,Missouri,2149.0
+29073,Gasconade,Missouri,2078.0
+29075,Gentry,Missouri,2166.0
+29077,Greene,Missouri,2156.0
+29079,Grundy,Missouri,1752.0
+29081,Harrison,Missouri,2094.0
+29083,Henry,Missouri,2203.0
+29087,Holt,Missouri,2114.0
+29089,Howard,Missouri,1995.0
+29091,Howell,Missouri,1977.0
+29093,Iron,Missouri,2461.0
+29095,Jackson,Missouri,2691.0
+29097,Jasper,Missouri,2112.0
+29099,Jefferson,Missouri,2139.0
+29101,Johnson,Missouri,2294.0
+29105,Laclede,Missouri,2196.0
+29107,Lafayette,Missouri,2282.0
+29109,Lawrence,Missouri,2120.0
+29113,Lincoln,Missouri,2199.0
+29117,Livingston,Missouri,1812.0
+29119,McDonald,Missouri,2310.0
+29121,Macon,Missouri,1880.0
+29123,Madison,Missouri,1733.0
+29125,Maries,Missouri,2362.0
+29127,Marion,Missouri,1694.0
+29131,Miller,Missouri,2365.0
+29133,Mississippi,Missouri,1897.0
+29135,Moniteau,Missouri,2156.0
+29137,Monroe,Missouri,2037.0
+29139,Montgomery,Missouri,2215.0
+29141,Morgan,Missouri,2142.0
+29143,New Madrid,Missouri,2234.0
+29145,Newton,Missouri,2210.0
+29147,Nodaway,Missouri,2014.0
+29151,Osage,Missouri,2324.0
+29157,Perry,Missouri,1772.0
+29159,Pettis,Missouri,1870.0
+29161,Phelps,Missouri,2221.0
+29163,Pike,Missouri,2092.0
+29165,Platte,Missouri,2771.0
+29167,Polk,Missouri,2277.0
+29169,Pulaski,Missouri,2125.0
+29173,Ralls,Missouri,1809.0
+29175,Randolph,Missouri,1915.0
+29177,Ray,Missouri,2369.0
+29183,St. Charles,Missouri,2631.0
+29185,St. Clair,Missouri,2216.0
+29186,Ste. Genevieve,Missouri,2152.0
+29187,St. Francois,Missouri,2006.0
+29189,St. Louis,Missouri,2430.0
+29195,Saline,Missouri,2088.0
+29201,Scott,Missouri,2028.0
+29207,Stoddard,Missouri,2062.0
+29209,Stone,Missouri,2299.0
+29213,Taney,Missouri,2318.0
+29215,Texas,Missouri,2211.0
+29217,Vernon,Missouri,2032.0
+29219,Warren,Missouri,2284.0
+29221,Washington,Missouri,2244.0
+29225,Webster,Missouri,2186.0
+29510,St. Louis,Missouri,2125.0
+30001,Beaverhead,Montana,2050.0
+30003,Big Horn,Montana,2281.0
+30005,Blaine,Montana,2032.0
+30007,Broadwater,Montana,2395.0
+30009,Carbon,Montana,2678.0
+30013,Cascade,Montana,2196.0
+30015,Chouteau,Montana,2242.0
+30017,Custer,Montana,2705.0
+30021,Dawson,Montana,2320.0
+30023,Deer Lodge,Montana,1732.0
+30025,Fallon,Montana,3012.0
+30027,Fergus,Montana,2162.0
+30029,Flathead,Montana,1966.0
+30031,Gallatin,Montana,2836.0
+30035,Glacier,Montana,2249.0
+30039,Granite,Montana,2235.0
+30041,Hill,Montana,2258.0
+30043,Jefferson,Montana,2611.0
+30047,Lake,Montana,2200.0
+30049,Lewis and Clark,Montana,2421.0
+30053,Lincoln,Montana,2183.0
+30057,Madison,Montana,2462.0
+30061,Mineral,Montana,2391.0
+30063,Missoula,Montana,2232.0
+30065,Musselshell,Montana,2991.0
+30067,Park,Montana,2399.0
+30071,Phillips,Montana,2311.0
+30073,Pondera,Montana,1949.0
+30077,Powell,Montana,2034.0
+30081,Ravalli,Montana,2370.0
+30083,Richland,Montana,2740.0
+30087,Rosebud,Montana,2825.0
+30089,Sanders,Montana,2177.0
+30091,Sheridan,Montana,2799.0
+30093,Silver Bow,Montana,1908.0
+30095,Stillwater,Montana,2906.0
+30097,Sweet Grass,Montana,2371.0
+30099,Teton,Montana,2212.0
+30101,Toole,Montana,1858.0
+30105,Valley,Montana,2460.0
+30111,Yellowstone,Montana,2914.0
+31001,Adams,Nebraska,3106.0
+31013,Box Butte,Nebraska,3011.0
+31019,Buffalo,Nebraska,3427.0
+31021,Burt,Nebraska,3371.0
+31023,Butler,Nebraska,2760.0
+31025,Cass,Nebraska,3351.0
+31027,Cedar,Nebraska,3005.0
+31031,Cherry,Nebraska,2681.0
+31033,Cheyenne,Nebraska,3040.0
+31035,Clay,Nebraska,3176.0
+31037,Colfax,Nebraska,3548.0
+31039,Cuming,Nebraska,3021.0
+31041,Custer,Nebraska,2930.0
+31043,Dakota,Nebraska,2916.0
+31045,Dawes,Nebraska,3158.0
+31047,Dawson,Nebraska,3439.0
+31051,Dixon,Nebraska,2883.0
+31053,Dodge,Nebraska,3231.0
+31055,Douglas,Nebraska,3305.0
+31059,Fillmore,Nebraska,2800.0
+31063,Frontier,Nebraska,3260.0
+31065,Furnas,Nebraska,3819.0
+31067,Gage,Nebraska,3072.0
+31079,Hall,Nebraska,2978.0
+31081,Hamilton,Nebraska,2930.0
+31083,Harlan,Nebraska,3962.0
+31089,Holt,Nebraska,2998.0
+31093,Howard,Nebraska,3593.0
+31095,Jefferson,Nebraska,2473.0
+31097,Johnson,Nebraska,3415.0
+31099,Kearney,Nebraska,3455.0
+31101,Keith,Nebraska,2993.0
+31105,Kimball,Nebraska,3296.0
+31107,Knox,Nebraska,2476.0
+31109,Lancaster,Nebraska,3076.0
+31111,Lincoln,Nebraska,2987.0
+31119,Madison,Nebraska,3079.0
+31121,Merrick,Nebraska,2532.0
+31123,Morrill,Nebraska,2826.0
+31127,Nemaha,Nebraska,2769.0
+31131,Otoe,Nebraska,2967.0
+31137,Phelps,Nebraska,3172.0
+31139,Pierce,Nebraska,3186.0
+31141,Platte,Nebraska,3270.0
+31143,Polk,Nebraska,2980.0
+31145,Red Willow,Nebraska,3273.0
+31147,Richardson,Nebraska,2757.0
+31151,Saline,Nebraska,3239.0
+31153,Sarpy,Nebraska,3273.0
+31155,Saunders,Nebraska,3590.0
+31157,Scotts Bluff,Nebraska,3106.0
+31159,Seward,Nebraska,3290.0
+31167,Stanton,Nebraska,3412.0
+31169,Thayer,Nebraska,3229.0
+31173,Thurston,Nebraska,3230.0
+31177,Washington,Nebraska,3708.0
+31179,Wayne,Nebraska,3126.0
+31185,York,Nebraska,2962.0
+32001,Churchill,Nevada,1243.0
+32003,Clark,Nevada,1333.0
+32005,Douglas,Nevada,1450.0
+32007,Elko,Nevada,1544.0
+32013,Humboldt,Nevada,1301.0
+32015,Lander,Nevada,1850.0
+32017,Lincoln,Nevada,1270.0
+32019,Lyon,Nevada,1234.0
+32021,Mineral,Nevada,1665.0
+32023,Nye,Nevada,1684.0
+32027,Pershing,Nevada,1374.0
+32029,Storey,Nevada,1270.0
+32031,Washoe,Nevada,1333.0
+32033,White Pine,Nevada,1212.0
+32510,Carson City,Nevada,1278.0
+33001,Belknap,New Hampshire,1803.0
+33003,Carroll,New Hampshire,2001.0
+33005,Cheshire,New Hampshire,1729.0
+33007,Coos,New Hampshire,1759.0
+33009,Grafton,New Hampshire,2018.0
+33011,Hillsborough,New Hampshire,1948.0
+33013,Merrimack,New Hampshire,2211.0
+33015,Rockingham,New Hampshire,2531.0
+33017,Strafford,New Hampshire,1782.0
+33019,Sullivan,New Hampshire,2349.0
+34001,Atlantic,New Jersey,2011.0
+34003,Bergen,New Jersey,2415.0
+34005,Burlington,New Jersey,1983.0
+34007,Camden,New Jersey,1880.0
+34009,Cape May,New Jersey,2305.0
+34011,Cumberland,New Jersey,1667.0
+34013,Essex,New Jersey,2543.0
+34015,Gloucester,New Jersey,1810.0
+34017,Hudson,New Jersey,2430.0
+34019,Hunterdon,New Jersey,2088.0
+34021,Mercer,New Jersey,2187.0
+34023,Middlesex,New Jersey,1946.0
+34025,Monmouth,New Jersey,2883.0
+34027,Morris,New Jersey,1874.0
+34029,Ocean,New Jersey,2142.0
+34031,Passaic,New Jersey,2169.0
+34033,Salem,New Jersey,2017.0
+34035,Somerset,New Jersey,2177.0
+34037,Sussex,New Jersey,1830.0
+34039,Union,New Jersey,2127.0
+34041,Warren,New Jersey,1710.0
+35001,Bernalillo,New Mexico,1651.0
+35005,Chaves,New Mexico,2560.0
+35006,Cibola,New Mexico,1698.0
+35007,Colfax,New Mexico,2724.0
+35009,Curry,New Mexico,2942.0
+35013,Doña Ana,New Mexico,1587.0
+35015,Eddy,New Mexico,2944.0
+35017,Grant,New Mexico,1554.0
+35025,Lea,New Mexico,3097.0
+35027,Lincoln,New Mexico,2477.0
+35028,Los Alamos,New Mexico,2202.0
+35029,Luna,New Mexico,1698.0
+35031,McKinley,New Mexico,1873.0
+35035,Otero,New Mexico,1985.0
+35037,Quay,New Mexico,2105.0
+35039,Rio Arriba,New Mexico,2366.0
+35041,Roosevelt,New Mexico,3304.0
+35043,Sandoval,New Mexico,1649.0
+35045,San Juan,New Mexico,1418.0
+35047,San Miguel,New Mexico,2575.0
+35049,Santa Fe,New Mexico,2056.0
+35051,Sierra,New Mexico,1635.0
+35053,Socorro,New Mexico,1836.0
+35055,Taos,New Mexico,2127.0
+35057,Torrance,New Mexico,1983.0
+35059,Union,New Mexico,3418.0
+35061,Valencia,New Mexico,2113.0
+36001,Albany,New York,1343.0
+36003,Allegany,New York,1206.0
+36005,Bronx,New York,2566.0
+36007,Broome,New York,1088.0
+36009,Cattaraugus,New York,1301.0
+36011,Cayuga,New York,1645.0
+36013,Chautauqua,New York,1043.0
+36015,Chemung,New York,1015.0
+36017,Chenango,New York,1374.0
+36019,Clinton,New York,1273.0
+36021,Columbia,New York,1530.0
+36023,Cortland,New York,1254.0
+36025,Delaware,New York,1381.0
+36027,Dutchess,New York,1459.0
+36029,Erie,New York,1333.0
+36031,Essex,New York,1318.0
+36033,Franklin,New York,1216.0
+36035,Fulton,New York,1814.0
+36037,Genesee,New York,1312.0
+36039,Greene,New York,1418.0
+36041,Hamilton,New York,1414.0
+36043,Herkimer,New York,1333.0
+36045,Jefferson,New York,1757.0
+36047,Kings,New York,2891.0
+36049,Lewis,New York,1314.0
+36051,Livingston,New York,1130.0
+36053,Madison,New York,1364.0
+36055,Monroe,New York,1447.0
+36057,Montgomery,New York,1736.0
+36059,Nassau,New York,3993.0
+36061,New York,New York,3789.0
+36063,Niagara,New York,1552.0
+36065,Oneida,New York,1747.0
+36067,Onondaga,New York,1224.0
+36069,Ontario,New York,1445.0
+36071,Orange,New York,1681.0
+36073,Orleans,New York,1239.0
+36075,Oswego,New York,1413.0
+36077,Otsego,New York,1378.0
+36079,Putnam,New York,2020.0
+36081,Queens,New York,2201.0
+36083,Rensselaer,New York,1218.0
+36085,Richmond,New York,2183.0
+36087,Rockland,New York,2112.0
+36089,St. Lawrence,New York,1275.0
+36091,Saratoga,New York,1485.0
+36093,Schenectady,New York,1186.0
+36095,Schoharie,New York,1283.0
+36097,Schuyler,New York,1376.0
+36099,Seneca,New York,1088.0
+36101,Steuben,New York,1462.0
+36103,Suffolk,New York,2864.0
+36105,Sullivan,New York,1546.0
+36107,Tioga,New York,1275.0
+36109,Tompkins,New York,1742.0
+36111,Ulster,New York,1548.0
+36113,Warren,New York,1193.0
+36115,Washington,New York,1240.0
+36117,Wayne,New York,1050.0
+36119,Westchester,New York,3888.0
+36121,Wyoming,New York,1153.0
+36123,Yates,New York,1183.0
+37001,Alamance,North Carolina,1860.0
+37003,Alexander,North Carolina,1839.0
+37005,Alleghany,North Carolina,1720.0
+37007,Anson,North Carolina,1768.0
+37009,Ashe,North Carolina,2091.0
+37011,Avery,North Carolina,1715.0
+37013,Beaufort,North Carolina,2517.0
+37015,Bertie,North Carolina,2053.0
+37017,Bladen,North Carolina,2412.0
+37019,Brunswick,North Carolina,3522.0
+37021,Buncombe,North Carolina,1516.0
+37023,Burke,North Carolina,1651.0
+37025,Cabarrus,North Carolina,1729.0
+37027,Caldwell,North Carolina,1497.0
+37029,Camden,North Carolina,3365.0
+37031,Carteret,North Carolina,4218.0
+37033,Caswell,North Carolina,1445.0
+37035,Catawba,North Carolina,1570.0
+37037,Chatham,North Carolina,2059.0
+37039,Cherokee,North Carolina,1674.0
+37041,Chowan,North Carolina,2887.0
+37043,Clay,North Carolina,1947.0
+37045,Cleveland,North Carolina,1488.0
+37047,Columbus,North Carolina,2467.0
+37049,Craven,North Carolina,2656.0
+37051,Cumberland,North Carolina,2193.0
+37053,Currituck,North Carolina,3374.0
+37055,Dare,North Carolina,4960.0
+37057,Davidson,North Carolina,1437.0
+37059,Davie,North Carolina,1572.0
+37061,Duplin,North Carolina,2162.0
+37063,Durham,North Carolina,1799.0
+37065,Edgecombe,North Carolina,1958.0
+37067,Forsyth,North Carolina,1543.0
+37069,Franklin,North Carolina,1931.0
+37071,Gaston,North Carolina,2080.0
+37073,Gates,North Carolina,2061.0
+37075,Graham,North Carolina,2089.0
+37077,Granville,North Carolina,1726.0
+37079,Greene,North Carolina,1915.0
+37081,Guilford,North Carolina,1594.0
+37083,Halifax,North Carolina,1689.0
+37085,Harnett,North Carolina,2013.0
+37087,Haywood,North Carolina,1784.0
+37089,Henderson,North Carolina,1979.0
+37091,Hertford,North Carolina,1762.0
+37093,Hoke,North Carolina,2025.0
+37097,Iredell,North Carolina,2345.0
+37099,Jackson,North Carolina,1630.0
+37101,Johnston,North Carolina,1696.0
+37103,Jones,North Carolina,2497.0
+37105,Lee,North Carolina,2271.0
+37107,Lenoir,North Carolina,2103.0
+37109,Lincoln,North Carolina,2095.0
+37111,McDowell,North Carolina,1746.0
+37113,Macon,North Carolina,1622.0
+37115,Madison,North Carolina,1888.0
+37117,Martin,North Carolina,2052.0
+37119,Mecklenburg,North Carolina,2238.0
+37121,Mitchell,North Carolina,1697.0
+37123,Montgomery,North Carolina,1997.0
+37125,Moore,North Carolina,2154.0
+37127,Nash,North Carolina,2128.0
+37129,New Hanover,North Carolina,3670.0
+37131,Northampton,North Carolina,2443.0
+37133,Onslow,North Carolina,2510.0
+37135,Orange,North Carolina,2003.0
+37137,Pamlico,North Carolina,3218.0
+37139,Pasquotank,North Carolina,2393.0
+37141,Pender,North Carolina,3646.0
+37143,Perquimans,North Carolina,2740.0
+37145,Person,North Carolina,1514.0
+37147,Pitt,North Carolina,2206.0
+37149,Polk,North Carolina,1948.0
+37151,Randolph,North Carolina,1638.0
+37153,Richmond,North Carolina,2097.0
+37155,Robeson,North Carolina,2278.0
+37157,Rockingham,North Carolina,1328.0
+37159,Rowan,North Carolina,1994.0
+37161,Rutherford,North Carolina,1814.0
+37163,Sampson,North Carolina,2117.0
+37165,Scotland,North Carolina,2105.0
+37167,Stanly,North Carolina,1572.0
+37169,Stokes,North Carolina,1395.0
+37171,Surry,North Carolina,1613.0
+37173,Swain,North Carolina,1854.0
+37175,Transylvania,North Carolina,1968.0
+37179,Union,North Carolina,1822.0
+37181,Vance,North Carolina,1602.0
+37183,Wake,North Carolina,2071.0
+37185,Warren,North Carolina,1826.0
+37187,Washington,North Carolina,2516.0
+37189,Watauga,North Carolina,1744.0
+37191,Wayne,North Carolina,2018.0
+37193,Wilkes,North Carolina,1600.0
+37195,Wilson,North Carolina,1626.0
+37197,Yadkin,North Carolina,1748.0
+37199,Yancey,North Carolina,1742.0
+38003,Barnes,North Dakota,2003.0
+38009,Bottineau,North Dakota,2114.0
+38011,Bowman,North Dakota,2463.0
+38015,Burleigh,North Dakota,2525.0
+38017,Cass,North Dakota,2036.0
+38021,Dickey,North Dakota,2231.0
+38025,Dunn,North Dakota,2254.0
+38035,Grand Forks,North Dakota,2046.0
+38049,McHenry,North Dakota,2189.0
+38053,McKenzie,North Dakota,1883.0
+38055,McLean,North Dakota,2194.0
+38057,Mercer,North Dakota,3211.0
+38059,Morton,North Dakota,2400.0
+38061,Mountrail,North Dakota,1788.0
+38067,Pembina,North Dakota,1871.0
+38069,Pierce,North Dakota,1853.0
+38071,Ramsey,North Dakota,2196.0
+38073,Ransom,North Dakota,2137.0
+38077,Richland,North Dakota,2247.0
+38089,Stark,North Dakota,2574.0
+38093,Stutsman,North Dakota,2187.0
+38097,Traill,North Dakota,2173.0
+38099,Walsh,North Dakota,1770.0
+38101,Ward,North Dakota,2039.0
+38105,Williams,North Dakota,2173.0
+39001,Adams,Ohio,1980.0
+39003,Allen,Ohio,1643.0
+39005,Ashland,Ohio,1615.0
+39007,Ashtabula,Ohio,1596.0
+39009,Athens,Ohio,1951.0
+39011,Auglaize,Ohio,1683.0
+39013,Belmont,Ohio,1472.0
+39015,Brown,Ohio,1764.0
+39017,Butler,Ohio,1942.0
+39019,Carroll,Ohio,1728.0
+39021,Champaign,Ohio,1761.0
+39023,Clark,Ohio,1511.0
+39025,Clermont,Ohio,1902.0
+39027,Clinton,Ohio,2058.0
+39029,Columbiana,Ohio,1555.0
+39031,Coshocton,Ohio,1599.0
+39033,Crawford,Ohio,1663.0
+39035,Cuyahoga,Ohio,1445.0
+39037,Darke,Ohio,1871.0
+39039,Defiance,Ohio,1938.0
+39041,Delaware,Ohio,2262.0
+39043,Erie,Ohio,1532.0
+39045,Fairfield,Ohio,1779.0
+39047,Fayette,Ohio,1676.0
+39049,Franklin,Ohio,1990.0
+39051,Fulton,Ohio,1984.0
+39053,Gallia,Ohio,2088.0
+39055,Geauga,Ohio,1997.0
+39057,Greene,Ohio,2045.0
+39059,Guernsey,Ohio,1696.0
+39061,Hamilton,Ohio,1861.0
+39063,Hancock,Ohio,1673.0
+39065,Hardin,Ohio,1758.0
+39067,Harrison,Ohio,1620.0
+39069,Henry,Ohio,1790.0
+39071,Highland,Ohio,1891.0
+39073,Hocking,Ohio,1877.0
+39075,Holmes,Ohio,1563.0
+39077,Huron,Ohio,1506.0
+39079,Jackson,Ohio,2112.0
+39081,Jefferson,Ohio,1397.0
+39083,Knox,Ohio,2383.0
+39085,Lake,Ohio,1348.0
+39087,Lawrence,Ohio,1678.0
+39089,Licking,Ohio,2028.0
+39091,Logan,Ohio,1732.0
+39093,Lorain,Ohio,1396.0
+39095,Lucas,Ohio,1454.0
+39097,Madison,Ohio,2102.0
+39099,Mahoning,Ohio,1483.0
+39101,Marion,Ohio,1646.0
+39103,Medina,Ohio,1517.0
+39105,Meigs,Ohio,1914.0
+39107,Mercer,Ohio,1738.0
+39109,Miami,Ohio,1531.0
+39111,Monroe,Ohio,1731.0
+39113,Montgomery,Ohio,1711.0
+39115,Morgan,Ohio,1708.0
+39117,Morrow,Ohio,2431.0
+39119,Muskingum,Ohio,1677.0
+39121,Noble,Ohio,1545.0
+39123,Ottawa,Ohio,1632.0
+39125,Paulding,Ohio,1681.0
+39127,Perry,Ohio,1802.0
+39129,Pickaway,Ohio,1988.0
+39131,Pike,Ohio,1984.0
+39133,Portage,Ohio,1483.0
+39135,Preble,Ohio,1973.0
+39137,Putnam,Ohio,2017.0
+39139,Richland,Ohio,1593.0
+39141,Ross,Ohio,1728.0
+39143,Sandusky,Ohio,1578.0
+39145,Scioto,Ohio,1712.0
+39147,Seneca,Ohio,1635.0
+39149,Shelby,Ohio,1814.0
+39151,Stark,Ohio,1412.0
+39153,Summit,Ohio,1637.0
+39155,Trumbull,Ohio,1548.0
+39157,Tuscarawas,Ohio,1461.0
+39159,Union,Ohio,1846.0
+39161,Van Wert,Ohio,1596.0
+39163,Vinton,Ohio,2012.0
+39165,Warren,Ohio,3626.0
+39167,Washington,Ohio,1682.0
+39169,Wayne,Ohio,1666.0
+39171,Williams,Ohio,1428.0
+39173,Wood,Ohio,1902.0
+39175,Wyandot,Ohio,1588.0
+40005,Atoka,Oklahoma,3131.0
+40007,Beaver,Oklahoma,3109.0
+40009,Beckham,Oklahoma,2839.0
+40011,Blaine,Oklahoma,2636.0
+40013,Bryan,Oklahoma,2887.0
+40015,Caddo,Oklahoma,2725.0
+40017,Canadian,Oklahoma,3122.0
+40019,Carter,Oklahoma,2773.0
+40021,Cherokee,Oklahoma,2698.0
+40023,Choctaw,Oklahoma,2335.0
+40027,Cleveland,Oklahoma,3312.0
+40031,Comanche,Oklahoma,3110.0
+40033,Cotton,Oklahoma,3273.0
+40035,Craig,Oklahoma,2490.0
+40037,Creek,Oklahoma,2878.0
+40039,Custer,Oklahoma,3255.0
+40041,Delaware,Oklahoma,2650.0
+40047,Garfield,Oklahoma,2726.0
+40049,Garvin,Oklahoma,2846.0
+40051,Grady,Oklahoma,3411.0
+40055,Greer,Oklahoma,2661.0
+40061,Haskell,Oklahoma,3003.0
+40063,Hughes,Oklahoma,3224.0
+40065,Jackson,Oklahoma,3222.0
+40069,Johnston,Oklahoma,2725.0
+40071,Kay,Oklahoma,2438.0
+40073,Kingfisher,Oklahoma,3433.0
+40075,Kiowa,Oklahoma,2576.0
+40077,Latimer,Oklahoma,2672.0
+40079,Le Flore,Oklahoma,2605.0
+40081,Lincoln,Oklahoma,3003.0
+40083,Logan,Oklahoma,4061.0
+40085,Love,Oklahoma,2578.0
+40087,McClain,Oklahoma,3559.0
+40089,McCurtain,Oklahoma,3117.0
+40091,McIntosh,Oklahoma,2590.0
+40093,Major,Oklahoma,2856.0
+40095,Marshall,Oklahoma,2734.0
+40097,Mayes,Oklahoma,2711.0
+40099,Murray,Oklahoma,2930.0
+40101,Muskogee,Oklahoma,2556.0
+40103,Noble,Oklahoma,3080.0
+40105,Nowata,Oklahoma,2249.0
+40109,Oklahoma,Oklahoma,3381.0
+40111,Okmulgee,Oklahoma,2760.0
+40113,Osage,Oklahoma,2693.0
+40115,Ottawa,Oklahoma,2301.0
+40117,Pawnee,Oklahoma,3375.0
+40119,Payne,Oklahoma,3009.0
+40121,Pittsburg,Oklahoma,2580.0
+40123,Pontotoc,Oklahoma,3018.0
+40125,Pottawatomie,Oklahoma,2881.0
+40131,Rogers,Oklahoma,2776.0
+40133,Seminole,Oklahoma,2884.0
+40135,Sequoyah,Oklahoma,2584.0
+40137,Stephens,Oklahoma,2806.0
+40139,Texas,Oklahoma,2708.0
+40141,Tillman,Oklahoma,2603.0
+40143,Tulsa,Oklahoma,2663.0
+40145,Wagoner,Oklahoma,2872.0
+40147,Washington,Oklahoma,2347.0
+40149,Washita,Oklahoma,2677.0
+40151,Woods,Oklahoma,2716.0
+40153,Woodward,Oklahoma,2944.0
+41001,Baker,Oregon,1404.0
+41003,Benton,Oregon,1228.0
+41005,Clackamas,Oregon,1473.0
+41007,Clatsop,Oregon,1501.0
+41009,Columbia,Oregon,1419.0
+41011,Coos,Oregon,1336.0
+41013,Crook,Oregon,1473.0
+41015,Curry,Oregon,1546.0
+41017,Deschutes,Oregon,1578.0
+41019,Douglas,Oregon,1272.0
+41021,Gilliam,Oregon,1677.0
+41025,Harney,Oregon,1613.0
+41027,Hood River,Oregon,1497.0
+41029,Jackson,Oregon,1237.0
+41031,Jefferson,Oregon,1408.0
+41033,Josephine,Oregon,1486.0
+41035,Klamath,Oregon,1293.0
+41037,Lake,Oregon,1557.0
+41039,Lane,Oregon,1188.0
+41041,Lincoln,Oregon,1456.0
+41043,Linn,Oregon,1113.0
+41045,Malheur,Oregon,1523.0
+41047,Marion,Oregon,1250.0
+41049,Morrow,Oregon,1547.0
+41051,Multnomah,Oregon,1277.0
+41053,Polk,Oregon,1274.0
+41057,Tillamook,Oregon,1513.0
+41059,Umatilla,Oregon,1388.0
+41061,Union,Oregon,1323.0
+41063,Wallowa,Oregon,1883.0
+41065,Wasco,Oregon,1427.0
+41067,Washington,Oregon,1308.0
+41071,Yamhill,Oregon,1235.0
+42001,Adams,Pennsylvania,1126.0
+42003,Allegheny,Pennsylvania,1541.0
+42005,Armstrong,Pennsylvania,1105.0
+42007,Beaver,Pennsylvania,1303.0
+42009,Bedford,Pennsylvania,1003.0
+42011,Berks,Pennsylvania,1479.0
+42013,Blair,Pennsylvania,1091.0
+42015,Bradford,Pennsylvania,1084.0
+42017,Bucks,Pennsylvania,2234.0
+42019,Butler,Pennsylvania,1368.0
+42021,Cambria,Pennsylvania,1042.0
+42025,Carbon,Pennsylvania,1326.0
+42027,Centre,Pennsylvania,1158.0
+42029,Chester,Pennsylvania,1878.0
+42031,Clarion,Pennsylvania,1316.0
+42033,Clearfield,Pennsylvania,1114.0
+42035,Clinton,Pennsylvania,1127.0
+42037,Columbia,Pennsylvania,1354.0
+42039,Crawford,Pennsylvania,1626.0
+42041,Cumberland,Pennsylvania,1407.0
+42043,Dauphin,Pennsylvania,1213.0
+42045,Delaware,Pennsylvania,2380.0
+42047,Elk,Pennsylvania,1300.0
+42049,Erie,Pennsylvania,1137.0
+42051,Fayette,Pennsylvania,1326.0
+42053,Forest,Pennsylvania,1314.0
+42055,Franklin,Pennsylvania,1033.0
+42057,Fulton,Pennsylvania,1091.0
+42059,Greene,Pennsylvania,1297.0
+42061,Huntingdon,Pennsylvania,1151.0
+42063,Indiana,Pennsylvania,1247.0
+42065,Jefferson,Pennsylvania,1004.0
+42067,Juniata,Pennsylvania,963.0
+42069,Lackawanna,Pennsylvania,1510.0
+42071,Lancaster,Pennsylvania,1205.0
+42073,Lawrence,Pennsylvania,1260.0
+42075,Lebanon,Pennsylvania,1358.0
+42077,Lehigh,Pennsylvania,1379.0
+42079,Luzerne,Pennsylvania,1271.0
+42081,Lycoming,Pennsylvania,987.0
+42083,McKean,Pennsylvania,1098.0
+42085,Mercer,Pennsylvania,1239.0
+42087,Mifflin,Pennsylvania,1086.0
+42089,Monroe,Pennsylvania,1516.0
+42091,Montgomery,Pennsylvania,2019.0
+42093,Montour,Pennsylvania,1397.0
+42095,Northampton,Pennsylvania,1293.0
+42097,Northumberland,Pennsylvania,1064.0
+42099,Perry,Pennsylvania,1225.0
+42101,Philadelphia,Pennsylvania,1500.0
+42103,Pike,Pennsylvania,1426.0
+42105,Potter,Pennsylvania,1330.0
+42107,Schuylkill,Pennsylvania,1333.0
+42109,Snyder,Pennsylvania,1118.0
+42111,Somerset,Pennsylvania,1240.0
+42113,Sullivan,Pennsylvania,1563.0
+42115,Susquehanna,Pennsylvania,1400.0
+42117,Tioga,Pennsylvania,1039.0
+42119,Union,Pennsylvania,1368.0
+42121,Venango,Pennsylvania,1172.0
+42123,Warren,Pennsylvania,1356.0
+42125,Washington,Pennsylvania,1398.0
+42127,Wayne,Pennsylvania,1606.0
+42129,Westmoreland,Pennsylvania,1389.0
+42131,Wyoming,Pennsylvania,1448.0
+42133,York,Pennsylvania,1217.0
+44001,Bristol,Rhode Island,3377.0
+44003,Kent,Rhode Island,2445.0
+44005,Newport,Rhode Island,2892.0
+44007,Providence,Rhode Island,2082.0
+44009,Washington,Rhode Island,2797.0
+45001,Abbeville,South Carolina,1691.0
+45003,Aiken,South Carolina,1731.0
+45007,Anderson,South Carolina,1586.0
+45009,Bamberg,South Carolina,2019.0
+45011,Barnwell,South Carolina,1733.0
+45013,Beaufort,South Carolina,3409.0
+45015,Berkeley,South Carolina,2278.0
+45017,Calhoun,South Carolina,1944.0
+45019,Charleston,South Carolina,3877.0
+45021,Cherokee,South Carolina,1488.0
+45023,Chester,South Carolina,1631.0
+45025,Chesterfield,South Carolina,1856.0
+45027,Clarendon,South Carolina,1961.0
+45029,Colleton,South Carolina,2221.0
+45031,Darlington,South Carolina,1870.0
+45033,Dillon,South Carolina,1988.0
+45035,Dorchester,South Carolina,2473.0
+45037,Edgefield,South Carolina,1902.0
+45039,Fairfield,South Carolina,1883.0
+45041,Florence,South Carolina,1858.0
+45043,Georgetown,South Carolina,3381.0
+45045,Greenville,South Carolina,1606.0
+45047,Greenwood,South Carolina,1448.0
+45049,Hampton,South Carolina,1946.0
+45051,Horry,South Carolina,2524.0
+45053,Jasper,South Carolina,2353.0
+45055,Kershaw,South Carolina,1724.0
+45057,Lancaster,South Carolina,1714.0
+45059,Laurens,South Carolina,1451.0
+45061,Lee,South Carolina,1876.0
+45063,Lexington,South Carolina,1541.0
+45065,McCormick,South Carolina,1936.0
+45067,Marion,South Carolina,2125.0
+45069,Marlboro,South Carolina,1634.0
+45071,Newberry,South Carolina,1691.0
+45073,Oconee,South Carolina,1668.0
+45075,Orangeburg,South Carolina,1991.0
+45077,Pickens,South Carolina,1457.0
+45079,Richland,South Carolina,1748.0
+45081,Saluda,South Carolina,1829.0
+45083,Spartanburg,South Carolina,1503.0
+45085,Sumter,South Carolina,1834.0
+45087,Union,South Carolina,1438.0
+45089,Williamsburg,South Carolina,2303.0
+45091,York,South Carolina,1769.0
+46011,Brookings,South Dakota,2381.0
+46013,Brown,South Dakota,2398.0
+46027,Clay,South Dakota,2977.0
+46029,Codington,South Dakota,2397.0
+46033,Custer,South Dakota,3333.0
+46035,Davison,South Dakota,2931.0
+46047,Fall River,South Dakota,3227.0
+46079,Lake,South Dakota,3204.0
+46081,Lawrence,South Dakota,3109.0
+46083,Lincoln,South Dakota,3726.0
+46093,Meade,South Dakota,3501.0
+46099,Minnehaha,South Dakota,2847.0
+46101,Moody,South Dakota,3057.0
+46103,Pennington,South Dakota,3134.0
+46115,Spink,South Dakota,2627.0
+46117,Stanley,South Dakota,3342.0
+46123,Tripp,South Dakota,2536.0
+46125,Turner,South Dakota,3359.0
+46127,Union,South Dakota,3088.0
+47001,Anderson,Tennessee,1694.0
+47003,Bedford,Tennessee,1864.0
+47005,Benton,Tennessee,2081.0
+47007,Bledsoe,Tennessee,2066.0
+47009,Blount,Tennessee,1842.0
+47011,Bradley,Tennessee,1657.0
+47013,Campbell,Tennessee,1693.0
+47015,Cannon,Tennessee,2155.0
+47017,Carroll,Tennessee,2028.0
+47019,Carter,Tennessee,1525.0
+47021,Cheatham,Tennessee,2118.0
+47023,Chester,Tennessee,1990.0
+47025,Claiborne,Tennessee,1900.0
+47027,Clay,Tennessee,1910.0
+47029,Cocke,Tennessee,1631.0
+47031,Coffee,Tennessee,1976.0
+47033,Crockett,Tennessee,2142.0
+47035,Cumberland,Tennessee,1725.0
+47037,Davidson,Tennessee,2007.0
+47039,Decatur,Tennessee,2301.0
+47041,DeKalb,Tennessee,2026.0
+47043,Dickson,Tennessee,1937.0
+47045,Dyer,Tennessee,2222.0
+47047,Fayette,Tennessee,2614.0
+47049,Fentress,Tennessee,1904.0
+47051,Franklin,Tennessee,2027.0
+47053,Gibson,Tennessee,2325.0
+47055,Giles,Tennessee,1837.0
+47057,Grainger,Tennessee,1690.0
+47059,Greene,Tennessee,1739.0
+47061,Grundy,Tennessee,2037.0
+47063,Hamblen,Tennessee,1402.0
+47065,Hamilton,Tennessee,2375.0
+47069,Hardeman,Tennessee,2336.0
+47071,Hardin,Tennessee,2334.0
+47073,Hawkins,Tennessee,1456.0
+47075,Haywood,Tennessee,2024.0
+47077,Henderson,Tennessee,2072.0
+47079,Henry,Tennessee,2129.0
+47081,Hickman,Tennessee,2016.0
+47083,Houston,Tennessee,2025.0
+47085,Humphreys,Tennessee,2216.0
+47087,Jackson,Tennessee,2071.0
+47089,Jefferson,Tennessee,1696.0
+47091,Johnson,Tennessee,1880.0
+47093,Knox,Tennessee,1652.0
+47097,Lauderdale,Tennessee,2040.0
+47099,Lawrence,Tennessee,1927.0
+47101,Lewis,Tennessee,2054.0
+47103,Lincoln,Tennessee,2455.0
+47105,Loudon,Tennessee,1679.0
+47107,McMinn,Tennessee,1892.0
+47109,McNairy,Tennessee,2122.0
+47111,Macon,Tennessee,1914.0
+47113,Madison,Tennessee,2079.0
+47115,Marion,Tennessee,1895.0
+47117,Marshall,Tennessee,1789.0
+47119,Maury,Tennessee,1904.0
+47121,Meigs,Tennessee,2118.0
+47123,Monroe,Tennessee,1925.0
+47125,Montgomery,Tennessee,1883.0
+47127,Moore,Tennessee,2032.0
+47129,Morgan,Tennessee,1948.0
+47131,Obion,Tennessee,2157.0
+47133,Overton,Tennessee,1792.0
+47135,Perry,Tennessee,2306.0
+47139,Polk,Tennessee,2149.0
+47141,Putnam,Tennessee,1830.0
+47143,Rhea,Tennessee,1805.0
+47145,Roane,Tennessee,1871.0
+47147,Robertson,Tennessee,2111.0
+47149,Rutherford,Tennessee,2502.0
+47151,Scott,Tennessee,1977.0
+47153,Sequatchie,Tennessee,2369.0
+47155,Sevier,Tennessee,1750.0
+47157,Shelby,Tennessee,2334.0
+47159,Smith,Tennessee,1957.0
+47161,Stewart,Tennessee,2330.0
+47163,Sullivan,Tennessee,1430.0
+47165,Sumner,Tennessee,2014.0
+47167,Tipton,Tennessee,2194.0
+47169,Trousdale,Tennessee,2116.0
+47171,Unicoi,Tennessee,1451.0
+47173,Union,Tennessee,1687.0
+47175,Van Buren,Tennessee,2190.0
+47177,Warren,Tennessee,1945.0
+47179,Washington,Tennessee,1914.0
+47181,Wayne,Tennessee,2124.0
+47183,Weakley,Tennessee,1969.0
+47185,White,Tennessee,1859.0
+47187,Williamson,Tennessee,2685.0
+47189,Wilson,Tennessee,2083.0
+48001,Anderson,Texas,1764.0
+48003,Andrews,Texas,2055.0
+48005,Angelina,Texas,1860.0
+48007,Aransas,Texas,3006.0
+48009,Archer,Texas,2332.0
+48013,Atascosa,Texas,1869.0
+48015,Austin,Texas,2160.0
+48017,Bailey,Texas,2342.0
+48019,Bandera,Texas,1851.0
+48021,Bastrop,Texas,1952.0
+48025,Bee,Texas,1870.0
+48027,Bell,Texas,1722.0
+48029,Bexar,Texas,1535.0
+48031,Blanco,Texas,1856.0
+48035,Bosque,Texas,2196.0
+48037,Bowie,Texas,2015.0
+48039,Brazoria,Texas,2460.0
+48041,Brazos,Texas,1806.0
+48043,Brewster,Texas,1717.0
+48049,Brown,Texas,1979.0
+48051,Burleson,Texas,1832.0
+48053,Burnet,Texas,2101.0
+48055,Caldwell,Texas,1892.0
+48057,Calhoun,Texas,2324.0
+48059,Callahan,Texas,2214.0
+48061,Cameron,Texas,1908.0
+48063,Camp,Texas,1905.0
+48065,Carson,Texas,2625.0
+48067,Cass,Texas,2087.0
+48071,Chambers,Texas,2381.0
+48073,Cherokee,Texas,1934.0
+48077,Clay,Texas,2400.0
+48085,Collin,Texas,2851.0
+48089,Colorado,Texas,2263.0
+48091,Comal,Texas,1684.0
+48093,Comanche,Texas,2738.0
+48097,Cooke,Texas,2727.0
+48099,Coryell,Texas,1789.0
+48103,Crane,Texas,2200.0
+48111,Dallam,Texas,3048.0
+48113,Dallas,Texas,2153.0
+48115,Dawson,Texas,2385.0
+48117,Deaf Smith,Texas,2446.0
+48121,Denton,Texas,2826.0
+48123,DeWitt,Texas,1916.0
+48133,Eastland,Texas,2371.0
+48135,Ector,Texas,2568.0
+48139,Ellis,Texas,2176.0
+48141,El Paso,Texas,1429.0
+48143,Erath,Texas,2352.0
+48145,Falls,Texas,2030.0
+48147,Fannin,Texas,2553.0
+48149,Fayette,Texas,2255.0
+48157,Fort Bend,Texas,2710.0
+48159,Franklin,Texas,2635.0
+48161,Freestone,Texas,2230.0
+48163,Frio,Texas,2664.0
+48165,Gaines,Texas,2562.0
+48167,Galveston,Texas,2537.0
+48171,Gillespie,Texas,2208.0
+48175,Goliad,Texas,2475.0
+48177,Gonzales,Texas,1912.0
+48179,Gray,Texas,2316.0
+48181,Grayson,Texas,2080.0
+48183,Gregg,Texas,1692.0
+48185,Grimes,Texas,2083.0
+48187,Guadalupe,Texas,1643.0
+48189,Hale,Texas,1962.0
+48193,Hamilton,Texas,2332.0
+48199,Hardin,Texas,2241.0
+48201,Harris,Texas,2308.0
+48203,Harrison,Texas,1800.0
+48205,Hartley,Texas,2491.0
+48209,Hays,Texas,1815.0
+48213,Henderson,Texas,2180.0
+48215,Hidalgo,Texas,1632.0
+48217,Hill,Texas,2132.0
+48219,Hockley,Texas,2178.0
+48221,Hood,Texas,2437.0
+48223,Hopkins,Texas,2354.0
+48225,Houston,Texas,1905.0
+48227,Howard,Texas,2114.0
+48231,Hunt,Texas,2104.0
+48233,Hutchinson,Texas,2238.0
+48237,Jack,Texas,2876.0
+48239,Jackson,Texas,2784.0
+48241,Jasper,Texas,1993.0
+48245,Jefferson,Texas,2215.0
+48249,Jim Wells,Texas,2204.0
+48251,Johnson,Texas,2182.0
+48253,Jones,Texas,2318.0
+48255,Karnes,Texas,2334.0
+48257,Kaufman,Texas,2196.0
+48259,Kendall,Texas,2265.0
+48265,Kerr,Texas,1892.0
+48273,Kleberg,Texas,1867.0
+48277,Lamar,Texas,2328.0
+48279,Lamb,Texas,2767.0
+48281,Lampasas,Texas,1996.0
+48285,Lavaca,Texas,2233.0
+48287,Lee,Texas,1971.0
+48289,Leon,Texas,2458.0
+48291,Liberty,Texas,2571.0
+48293,Limestone,Texas,1841.0
+48297,Live Oak,Texas,2057.0
+48299,Llano,Texas,1796.0
+48303,Lubbock,Texas,2160.0
+48305,Lynn,Texas,2744.0
+48307,McCulloch,Texas,1895.0
+48309,McLennan,Texas,1560.0
+48313,Madison,Texas,2080.0
+48315,Marion,Texas,2017.0
+48317,Martin,Texas,3272.0
+48321,Matagorda,Texas,2437.0
+48323,Maverick,Texas,1322.0
+48325,Medina,Texas,2107.0
+48329,Midland,Texas,2450.0
+48331,Milam,Texas,1720.0
+48335,Mitchell,Texas,2318.0
+48337,Montague,Texas,2885.0
+48339,Montgomery,Texas,2383.0
+48341,Moore,Texas,2417.0
+48343,Morris,Texas,2499.0
+48347,Nacogdoches,Texas,1796.0
+48349,Navarro,Texas,2060.0
+48351,Newton,Texas,1712.0
+48353,Nolan,Texas,2479.0
+48355,Nueces,Texas,2129.0
+48357,Ochiltree,Texas,2581.0
+48361,Orange,Texas,2497.0
+48363,Palo Pinto,Texas,2617.0
+48365,Panola,Texas,1745.0
+48367,Parker,Texas,2588.0
+48369,Parmer,Texas,2463.0
+48371,Pecos,Texas,2036.0
+48373,Polk,Texas,2129.0
+48375,Potter,Texas,2247.0
+48379,Rains,Texas,2400.0
+48381,Randall,Texas,2367.0
+48387,Red River,Texas,2532.0
+48391,Refugio,Texas,3157.0
+48395,Robertson,Texas,2137.0
+48397,Rockwall,Texas,2809.0
+48399,Runnels,Texas,2186.0
+48401,Rusk,Texas,1762.0
+48407,San Jacinto,Texas,2120.0
+48409,San Patricio,Texas,2317.0
+48415,Scurry,Texas,1988.0
+48419,Shelby,Texas,2060.0
+48423,Smith,Texas,1992.0
+48425,Somervell,Texas,2256.0
+48427,Starr,Texas,1736.0
+48429,Stephens,Texas,2638.0
+48437,Swisher,Texas,2842.0
+48439,Tarrant,Texas,2137.0
+48441,Taylor,Texas,2087.0
+48445,Terry,Texas,2072.0
+48449,Titus,Texas,1998.0
+48451,Tom Green,Texas,1674.0
+48453,Travis,Texas,1573.0
+48455,Trinity,Texas,2168.0
+48457,Tyler,Texas,2049.0
+48459,Upshur,Texas,1902.0
+48463,Uvalde,Texas,2005.0
+48465,Val Verde,Texas,1436.0
+48467,Van Zandt,Texas,2361.0
+48469,Victoria,Texas,2153.0
+48471,Walker,Texas,2264.0
+48473,Waller,Texas,2231.0
+48475,Ward,Texas,1969.0
+48477,Washington,Texas,2210.0
+48479,Webb,Texas,1270.0
+48481,Wharton,Texas,2427.0
+48485,Wichita,Texas,2090.0
+48487,Wilbarger,Texas,2381.0
+48489,Willacy,Texas,2306.0
+48491,Williamson,Texas,1620.0
+48493,Wilson,Texas,2067.0
+48497,Wise,Texas,2708.0
+48499,Wood,Texas,1948.0
+48501,Yoakum,Texas,2499.0
+48503,Young,Texas,2555.0
+48505,Zapata,Texas,1171.0
+49001,Beaver,Utah,1247.0
+49003,Box Elder,Utah,1585.0
+49005,Cache,Utah,1323.0
+49007,Carbon,Utah,1449.0
+49011,Davis,Utah,1387.0
+49013,Duchesne,Utah,1651.0
+49019,Grand,Utah,1210.0
+49021,Iron,Utah,1385.0
+49023,Juab,Utah,1613.0
+49025,Kane,Utah,1616.0
+49027,Millard,Utah,1803.0
+49029,Morgan,Utah,1666.0
+49035,Salt Lake,Utah,1445.0
+49037,San Juan,Utah,1666.0
+49039,Sanpete,Utah,1540.0
+49041,Sevier,Utah,1425.0
+49043,Summit,Utah,2758.0
+49045,Tooele,Utah,1345.0
+49047,Uintah,Utah,1478.0
+49049,Utah,Utah,1396.0
+49051,Wasatch,Utah,1980.0
+49053,Washington,Utah,1306.0
+49057,Weber,Utah,1433.0
+50001,Addison,Vermont,1610.0
+50003,Bennington,Vermont,1752.0
+50005,Caledonia,Vermont,1685.0
+50007,Chittenden,Vermont,1526.0
+50011,Franklin,Vermont,1680.0
+50013,Grand Isle,Vermont,1925.0
+50015,Lamoille,Vermont,1741.0
+50017,Orange,Vermont,1558.0
+50019,Orleans,Vermont,1484.0
+50021,Rutland,Vermont,1477.0
+50023,Washington,Vermont,1468.0
+50025,Windham,Vermont,1729.0
+50027,Windsor,Vermont,1581.0
+51001,Accomack,Virginia,1937.0
+51003,Albemarle,Virginia,1879.0
+51005,Alleghany,Virginia,1314.0
+51007,Amelia,Virginia,1672.0
+51009,Amherst,Virginia,1251.0
+51011,Appomattox,Virginia,1375.0
+51013,Arlington,Virginia,2671.0
+51015,Augusta,Virginia,1379.0
+51017,Bath,Virginia,1489.0
+51019,Bedford,Virginia,1655.0
+51021,Bland,Virginia,1351.0
+51023,Botetourt,Virginia,1438.0
+51025,Brunswick,Virginia,1538.0
+51029,Buckingham,Virginia,1576.0
+51031,Campbell,Virginia,1398.0
+51033,Caroline,Virginia,1617.0
+51035,Carroll,Virginia,1121.0
+51036,Charles City,Virginia,2047.0
+51037,Charlotte,Virginia,1569.0
+51041,Chesterfield,Virginia,2008.0
+51043,Clarke,Virginia,2102.0
+51045,Craig,Virginia,1627.0
+51047,Culpeper,Virginia,1800.0
+51049,Cumberland,Virginia,1600.0
+51053,Dinwiddie,Virginia,1781.0
+51057,Essex,Virginia,1665.0
+51059,Fairfax,Virginia,2346.0
+51061,Fauquier,Virginia,2075.0
+51063,Floyd,Virginia,1594.0
+51065,Fluvanna,Virginia,1574.0
+51067,Franklin,Virginia,1624.0
+51069,Frederick,Virginia,1590.0
+51071,Giles,Virginia,1534.0
+51073,Gloucester,Virginia,1940.0
+51075,Goochland,Virginia,2220.0
+51077,Grayson,Virginia,1175.0
+51079,Greene,Virginia,1659.0
+51081,Greensville,Virginia,1638.0
+51083,Halifax,Virginia,1714.0
+51085,Hanover,Virginia,1914.0
+51087,Henrico,Virginia,1754.0
+51089,Henry,Virginia,1379.0
+51091,Highland,Virginia,1553.0
+51093,Isle of Wight,Virginia,2377.0
+51095,James City,Virginia,1864.0
+51097,King and Queen,Virginia,1773.0
+51099,King George,Virginia,1952.0
+51101,King William,Virginia,1764.0
+51103,Lancaster,Virginia,2127.0
+51105,Lee,Virginia,1586.0
+51107,Loudoun,Virginia,2625.0
+51109,Louisa,Virginia,1815.0
+51111,Lunenburg,Virginia,1751.0
+51113,Madison,Virginia,1572.0
+51115,Mathews,Virginia,2372.0
+51117,Mecklenburg,Virginia,1726.0
+51119,Middlesex,Virginia,1875.0
+51121,Montgomery,Virginia,1852.0
+51125,Nelson,Virginia,1730.0
+51127,New Kent,Virginia,1631.0
+51131,Northampton,Virginia,2114.0
+51133,Northumberland,Virginia,1887.0
+51135,Nottoway,Virginia,1552.0
+51137,Orange,Virginia,1642.0
+51139,Page,Virginia,1632.0
+51141,Patrick,Virginia,1369.0
+51143,Pittsylvania,Virginia,1434.0
+51145,Powhatan,Virginia,1858.0
+51147,Prince Edward,Virginia,1565.0
+51149,Prince George,Virginia,2003.0
+51153,Prince William,Virginia,2075.0
+51155,Pulaski,Virginia,1400.0
+51157,Rappahannock,Virginia,2020.0
+51159,Richmond,Virginia,1670.0
+51161,Roanoke,Virginia,1599.0
+51163,Rockbridge,Virginia,1437.0
+51165,Rockingham,Virginia,1316.0
+51167,Russell,Virginia,1579.0
+51169,Scott,Virginia,1570.0
+51171,Shenandoah,Virginia,1576.0
+51173,Smyth,Virginia,1356.0
+51175,Southampton,Virginia,1846.0
+51177,Spotsylvania,Virginia,1820.0
+51179,Stafford,Virginia,2232.0
+51181,Surry,Virginia,1990.0
+51183,Sussex,Virginia,1927.0
+51185,Tazewell,Virginia,1546.0
+51187,Warren,Virginia,1736.0
+51191,Washington,Virginia,1639.0
+51193,Westmoreland,Virginia,2030.0
+51195,Wise,Virginia,1634.0
+51197,Wythe,Virginia,1527.0
+51199,York,Virginia,2453.0
+51510,Alexandria,Virginia,2559.0
+51520,Bristol,Virginia,1763.0
+51530,Buena Vista,Virginia,1303.0
+51540,Charlottesville,Virginia,1825.0
+51550,Chesapeake,Virginia,2271.0
+51570,Colonial Heights,Virginia,1720.0
+51580,Covington,Virginia,1301.0
+51590,Danville,Virginia,1318.0
+51595,Emporia,Virginia,1620.0
+51600,Fairfax,Virginia,2213.0
+51610,Falls Church,Virginia,3331.0
+51620,Franklin,Virginia,1600.0
+51630,Fredericksburg,Virginia,1835.0
+51640,Galax,Virginia,971.0
+51650,Hampton,Virginia,2364.0
+51660,Harrisonburg,Virginia,1315.0
+51670,Hopewell,Virginia,1813.0
+51678,Lexington,Virginia,1356.0
+51680,Lynchburg,Virginia,1308.0
+51683,Manassas,Virginia,1899.0
+51685,Manassas Park,Virginia,2033.0
+51690,Martinsville,Virginia,1408.0
+51700,Newport News,Virginia,2029.0
+51710,Norfolk,Virginia,2271.0
+51720,Norton,Virginia,2112.0
+51730,Petersburg,Virginia,1815.0
+51735,Poquoson,Virginia,3328.0
+51740,Portsmouth,Virginia,2062.0
+51750,Radford,Virginia,1395.0
+51760,Richmond,Virginia,1823.0
+51770,Roanoke,Virginia,1511.0
+51775,Salem,Virginia,1389.0
+51790,Staunton,Virginia,1407.0
+51800,Suffolk,Virginia,2485.0
+51810,Virginia Beach,Virginia,2430.0
+51820,Waynesboro,Virginia,1330.0
+51830,Williamsburg,Virginia,2034.0
+51840,Winchester,Virginia,1588.0
+53001,Adams,Washington,1861.0
+53003,Asotin,Washington,1533.0
+53005,Benton,Washington,2024.0
+53007,Chelan,Washington,1845.0
+53009,Clallam,Washington,1448.0
+53011,Clark,Washington,1515.0
+53013,Columbia,Washington,2085.0
+53015,Cowlitz,Washington,1573.0
+53017,Douglas,Washington,1619.0
+53019,Ferry,Washington,2299.0
+53021,Franklin,Washington,1602.0
+53023,Garfield,Washington,2241.0
+53025,Grant,Washington,1802.0
+53027,Grays Harbor,Washington,1588.0
+53029,Island,Washington,1782.0
+53031,Jefferson,Washington,1758.0
+53033,King,Washington,1837.0
+53035,Kitsap,Washington,1543.0
+53037,Kittitas,Washington,1942.0
+53039,Klickitat,Washington,2072.0
+53041,Lewis,Washington,1817.0
+53043,Lincoln,Washington,2215.0
+53045,Mason,Washington,1667.0
+53047,Okanogan,Washington,2314.0
+53049,Pacific,Washington,1697.0
+53051,Pend Oreille,Washington,2150.0
+53053,Pierce,Washington,1681.0
+53055,San Juan,Washington,2397.0
+53057,Skagit,Washington,1775.0
+53059,Skamania,Washington,1838.0
+53061,Snohomish,Washington,1769.0
+53063,Spokane,Washington,1572.0
+53065,Stevens,Washington,1982.0
+53067,Thurston,Washington,1612.0
+53069,Wahkiakum,Washington,1970.0
+53071,Walla Walla,Washington,1615.0
+53073,Whatcom,Washington,1682.0
+53075,Whitman,Washington,1684.0
+53077,Yakima,Washington,1728.0
+54001,Barbour,West Virginia,1432.0
+54003,Berkeley,West Virginia,1391.0
+54005,Boone,West Virginia,1686.0
+54009,Brooke,West Virginia,1274.0
+54011,Cabell,West Virginia,1344.0
+54019,Fayette,West Virginia,1303.0
+54025,Greenbrier,West Virginia,1218.0
+54027,Hampshire,West Virginia,1371.0
+54029,Hancock,West Virginia,1101.0
+54031,Hardy,West Virginia,1592.0
+54033,Harrison,West Virginia,1283.0
+54035,Jackson,West Virginia,1407.0
+54037,Jefferson,West Virginia,1688.0
+54039,Kanawha,West Virginia,1354.0
+54041,Lewis,West Virginia,1398.0
+54045,Logan,West Virginia,1818.0
+54049,Marion,West Virginia,1182.0
+54051,Marshall,West Virginia,1176.0
+54053,Mason,West Virginia,1297.0
+54055,Mercer,West Virginia,1254.0
+54057,Mineral,West Virginia,1235.0
+54061,Monongalia,West Virginia,1397.0
+54065,Morgan,West Virginia,1450.0
+54067,Nicholas,West Virginia,1319.0
+54069,Ohio,West Virginia,1327.0
+54073,Pleasants,West Virginia,1084.0
+54077,Preston,West Virginia,1532.0
+54079,Putnam,West Virginia,1419.0
+54081,Raleigh,West Virginia,1432.0
+54083,Randolph,West Virginia,1429.0
+54087,Roane,West Virginia,1678.0
+54091,Taylor,West Virginia,1355.0
+54097,Upshur,West Virginia,1404.0
+54099,Wayne,West Virginia,1305.0
+54103,Wetzel,West Virginia,1249.0
+54107,Wood,West Virginia,1229.0
+55001,Adams,Wisconsin,1632.0
+55003,Ashland,Wisconsin,1519.0
+55005,Barron,Wisconsin,1709.0
+55007,Bayfield,Wisconsin,1541.0
+55009,Brown,Wisconsin,1319.0
+55011,Buffalo,Wisconsin,1823.0
+55013,Burnett,Wisconsin,1726.0
+55015,Calumet,Wisconsin,1482.0
+55017,Chippewa,Wisconsin,1642.0
+55019,Clark,Wisconsin,1757.0
+55021,Columbia,Wisconsin,1730.0
+55023,Crawford,Wisconsin,1608.0
+55025,Dane,Wisconsin,1790.0
+55027,Dodge,Wisconsin,1442.0
+55029,Door,Wisconsin,1339.0
+55031,Douglas,Wisconsin,1517.0
+55033,Dunn,Wisconsin,1854.0
+55035,Eau Claire,Wisconsin,1546.0
+55037,Florence,Wisconsin,1797.0
+55039,Fond du Lac,Wisconsin,1397.0
+55041,Forest,Wisconsin,1612.0
+55043,Grant,Wisconsin,1805.0
+55045,Green,Wisconsin,1725.0
+55047,Green Lake,Wisconsin,1461.0
+55049,Iowa,Wisconsin,1709.0
+55051,Iron,Wisconsin,1491.0
+55053,Jackson,Wisconsin,1893.0
+55055,Jefferson,Wisconsin,1500.0
+55057,Juneau,Wisconsin,1723.0
+55059,Kenosha,Wisconsin,1344.0
+55061,Kewaunee,Wisconsin,1310.0
+55063,La Crosse,Wisconsin,1681.0
+55065,Lafayette,Wisconsin,1555.0
+55067,Langlade,Wisconsin,1521.0
+55069,Lincoln,Wisconsin,1559.0
+55071,Manitowoc,Wisconsin,1476.0
+55073,Marathon,Wisconsin,1470.0
+55075,Marinette,Wisconsin,1448.0
+55077,Marquette,Wisconsin,1686.0
+55079,Milwaukee,Wisconsin,1494.0
+55081,Monroe,Wisconsin,1762.0
+55083,Oconto,Wisconsin,1522.0
+55085,Oneida,Wisconsin,1604.0
+55087,Outagamie,Wisconsin,1427.0
+55089,Ozaukee,Wisconsin,1563.0
+55093,Pierce,Wisconsin,1997.0
+55095,Polk,Wisconsin,1794.0
+55097,Portage,Wisconsin,1653.0
+55099,Price,Wisconsin,1640.0
+55101,Racine,Wisconsin,1593.0
+55103,Richland,Wisconsin,1635.0
+55105,Rock,Wisconsin,1510.0
+55107,Rusk,Wisconsin,1470.0
+55109,St. Croix,Wisconsin,1936.0
+55111,Sauk,Wisconsin,1520.0
+55113,Sawyer,Wisconsin,1824.0
+55115,Shawano,Wisconsin,1404.0
+55117,Sheboygan,Wisconsin,1186.0
+55121,Trempealeau,Wisconsin,1728.0
+55123,Vernon,Wisconsin,1782.0
+55125,Vilas,Wisconsin,1506.0
+55127,Walworth,Wisconsin,1590.0
+55129,Washburn,Wisconsin,1717.0
+55131,Washington,Wisconsin,1404.0
+55133,Waukesha,Wisconsin,1597.0
+55135,Waupaca,Wisconsin,1551.0
+55137,Waushara,Wisconsin,1577.0
+55139,Winnebago,Wisconsin,1285.0
+55141,Wood,Wisconsin,1517.0
+56001,Albany,Wyoming,2680.0
+56003,Big Horn,Wyoming,1783.0
+56005,Campbell,Wyoming,2769.0
+56007,Carbon,Wyoming,1744.0
+56009,Converse,Wyoming,2619.0
+56013,Fremont,Wyoming,2011.0
+56015,Goshen,Wyoming,2853.0
+56017,Hot Springs,Wyoming,1832.0
+56019,Johnson,Wyoming,2395.0
+56021,Laramie,Wyoming,3183.0
+56023,Lincoln,Wyoming,2082.0
+56025,Natrona,Wyoming,2224.0
+56029,Park,Wyoming,2048.0
+56031,Platte,Wyoming,2864.0
+56033,Sheridan,Wyoming,2604.0
+56035,Sublette,Wyoming,2028.0
+56037,Sweetwater,Wyoming,1288.0
+56039,Teton,Wyoming,5106.0
+56041,Uinta,Wyoming,1638.0
+56043,Washakie,Wyoming,2087.0
+56045,Weston,Wyoming,2728.0
